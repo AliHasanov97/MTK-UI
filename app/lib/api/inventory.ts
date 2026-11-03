@@ -374,3 +374,86 @@ export function recordIssue(accessToken: string, request: RecordIssueRequest) {
     }),
   }).then((e) => e.data);
 }
+
+/* ------------------------------------------------------------------ */
+/* Çıxarış sənədləri                                                   */
+/* ------------------------------------------------------------------ */
+
+export type IssueListItem = {
+  id: string;
+  issueNumber: string;
+  issueDate: string;
+  note: string | null;
+  lineCount: number;
+  createdAt: string;
+};
+
+export type SearchIssuesResult = {
+  issues: IssueListItem[];
+  totalCount: number;
+  page: number;
+  pageSize: number;
+};
+
+export type IssueLineDto = {
+  id: string;
+  nomenclatureId: string;
+  nomenclatureCode: string | null;
+  nomenclatureName: string | null;
+  unit: number | null;
+  quantity: number;
+  notes: string | null;
+};
+
+export type IssueResponse = {
+  id: string;
+  issueNumber: string;
+  issueDate: string;
+  note: string | null;
+  lineCount: number;
+  createdAt: string;
+  lines: IssueLineDto[];
+};
+
+export type CreateIssueLine = {
+  nomenclatureId: string;
+  quantity: number;
+  notes?: string | null;
+};
+
+export type CreateIssueRequest = {
+  issueDate: string | null;
+  note?: string | null;
+  lines: CreateIssueLine[];
+};
+
+export type CreateIssueResult = {
+  id: string;
+  issueNumber: string;
+  issueDate: string;
+  lineCount: number;
+  transactionIds: string[];
+};
+
+export function searchIssues(accessToken: string, params: SearchParams = {}) {
+  return apiFetch<Envelope<SearchIssuesResult>>(
+    "api/warehouse/issues/search",
+    accessToken,
+    { method: "POST", body: searchBody(params) },
+  ).then((e) => e.data);
+}
+
+export function getIssue(accessToken: string, id: string) {
+  return apiFetch<Envelope<IssueResponse>>(
+    `api/warehouse/issues/${id}`,
+    accessToken,
+  ).then((e) => e.data);
+}
+
+export function createIssue(accessToken: string, request: CreateIssueRequest) {
+  return apiFetch<Envelope<CreateIssueResult>>(
+    "api/warehouse/issues",
+    accessToken,
+    { method: "POST", body: JSON.stringify(request) },
+  ).then((e) => e.data);
+}

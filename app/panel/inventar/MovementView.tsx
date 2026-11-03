@@ -12,6 +12,7 @@ import {
   UNIT_LABELS,
   categoryFromOrdinal,
   getAllStock,
+  getIssue,
   recordIssue,
   searchNomenclatures,
   searchTransactions,
@@ -43,12 +44,18 @@ function isThisMonth(iso: string) {
  * orada qəbul edilir, anbara isə GoodsReceivedIntegrationEvent ilə düşür. Çıxarış
  * isə yenə buradan yaradılır.
  */
-export function MovementView({ transactionType }: { transactionType: TransactionTypeKey }) {
+export function MovementView({
+  transactionType,
+  disableCreate = false,
+}: {
+  transactionType: TransactionTypeKey;
+  disableCreate?: boolean;
+}) {
   const auth = useAuth();
   const router = useRouter();
   const canManage = useCanDoEverything();
   const isReceipt = transactionType === "Receipt";
-  const canCreate = canManage && !isReceipt;
+  const canCreate = canManage && !isReceipt && !disableCreate;
 
   const [rows, setRows] = useState<TransactionDto[] | null>(null);
   const [nomenclatures, setNomenclatures] = useState<NomenclatureListItem[]>([]);
@@ -60,6 +67,7 @@ export function MovementView({ transactionType }: { transactionType: Transaction
   const [reloadKey, setReloadKey] = useState(0);
   const [formOpen, setFormOpen] = useState(false);
   const [invoiceNumbers, setInvoiceNumbers] = useState<Record<string, string | null>>({});
+  const [issueNumbers, setIssueNumbers] = useState<Record<string, string | null>>({});
 
   useEffect(() => {
     if (auth.status !== "authenticated") return;
@@ -133,6 +141,23 @@ export function MovementView({ transactionType }: { transactionType: Transaction
     })).then((entries) => setInvoiceNumbers((current) => ({ ...current, ...Object.fromEntries(entries) })));
   }, [auth, isReceipt, pageRows, invoiceNumbers]);
 
+  // Issue document numbers are looked up only for the issues on the visible page.
+  useEffect(() => {
+    if (isReceipt || auth.status !== "authenticated" || pageRows.length === 0) return;
+    const issueIds = [...new Set(pageRows.flatMap((row) =>
+      (row.referenceType === "WarehouseIssue" && row.referenceId ? [row.referenceId] : []),
+    ))].filter((id) => !(id in issueNumbers));
+    if (issueIds.length === 0) return;
+    Promise.all(issueIds.map(async (id) => {
+      try {
+        const issue = await getIssue(auth.accessToken, id);
+        return [id, issue.issueNumber] as const;
+      } catch {
+        return [id, null] as const;
+      }
+    })).then((entries) => setIssueNumbers((current) => ({ ...current, ...Object.fromEntries(entries) })));
+  }, [auth, isReceipt, pageRows, issueNumbers]);
+
   if (auth.status !== "authenticated") return null;
 
   if (error && !rows) {
@@ -148,7 +173,7 @@ export function MovementView({ transactionType }: { transactionType: Transaction
   const monthRows = allRows.filter((r) => isThisMonth(r.transactionDate));
   const materialCount = new Set(allRows.map((r) => r.nomenclatureId)).size;
   const receiptTotal = allRows.reduce((sum, r) => sum + (r.unitPrice ?? 0) * r.quantity, 0);
-  const columnCount = isReceipt ? 9 : 6;
+  const columnCount = isReceipt ? 9 : 7;
 
   return (
     <div>
@@ -221,6 +246,7 @@ export function MovementView({ transactionType }: { transactionType: Transaction
                   <th>Kod</th>
                   <th>Material</th>
                   {isReceipt && <th>Qaimə</th>}
+                  {!isReceipt && <th>Sənəd</th>}
                   <th className="vendor-th-amount">Miqdar</th>
                   {isReceipt && <th className="vendor-th-amount">Vahid qiymət</th>}
                   {isReceipt && <th className="vendor-th-amount">Ümumi</th>}
@@ -253,6 +279,21 @@ export function MovementView({ transactionType }: { transactionType: Transaction
                         {n && <span className="vendor-cell-sub">{NOMENCLATURE_CATEGORY_LABELS[categoryFromOrdinal(n.category)]}</span>}
                       </td>
                       {isReceipt && <td>{r.referenceId ? <Link className="owner-link" href={`/panel/maliyye-emeliyyatlari/salinmalar/${r.referenceId}`} onClick={(event) => event.stopPropagation()}>{invoiceNumbers[r.referenceId] ?? "Qaiməyə bax"}</Link> : "—"}</td>}
+                      {!isReceipt && (
+                        <td>
+                          {r.referenceType === "WarehouseIssue" && r.referenceId ? (
+                            <Link
+                              className="owner-link"
+                              href={`/panel/inventar/cixarislar/${r.referenceId}`}
+                              onClick={(event) => event.stopPropagation()}
+                            >
+                              {issueNumbers[r.referenceId] ?? "Sənədə bax"}
+                            </Link>
+                          ) : (
+                            "—"
+                          )}
+                        </td>
+                      )}
                       <td className="vendor-amount">
                         <strong>{formatQuantity(r.quantity)}</strong> {unit}
                       </td>

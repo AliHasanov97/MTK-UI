@@ -1,6 +1,6 @@
 import { RequireRole } from "../../../components/auth/RequireRole";
 import { ROLES } from "../../../lib/auth/roleConstants";
-import { MovementView } from "../MovementView";
+import { CixarislarView } from "./CixarislarView";
 
 export default function CixarislarPage() {
   return (
@@ -10,12 +10,12 @@ export default function CixarislarPage() {
           <div>
             <h1>Çıxarışlar</h1>
             <p className="panel-page-lead">
-              Anbardan mal çıxarışı. Kifayət qədər qalıq yoxdursa, çıxarış qeydə alınmır.
+              Çıxarış sənədləri və anbar jurnalı. Sənəd yaradılan kimi stok azalır.
             </p>
           </div>
           <span className="ledger-badge">Çıxarış</span>
         </div>
-        <MovementView transactionType="Issue" />
+        <CixarislarView />
       </div>
     </RequireRole>
   );

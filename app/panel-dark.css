@@ -101,6 +101,7 @@ html[data-theme=dark][data-area=panel] .purchase-entry-table-wrap{border:1px sol
 html[data-theme=dark][data-area=panel] .purchase-entry-table input{border:1px solid #29332e;background:#16231e;color:inherit}
 html[data-theme=dark][data-area=panel] .purchase-entry-table input:focus{outline:2px solid color-mix(in srgb,var(--green) 25%,transparent);border-color:var(--green)}
 html[data-theme=dark][data-area=panel] .purchase-entry-table tfoot th{background:#151b19}
+html[data-theme=dark][data-area=panel] .purchase-line-name small{color:#a4ada9}
 html[data-theme=dark][data-area=panel] .purchase-nomenclature-options{border:1px solid #29332e;background:#16231e}
 html[data-theme=dark][data-area=panel] .purchase-nomenclature-options button{border:0;border-bottom:1px solid #1d2321;background:transparent}
 html[data-theme=dark][data-area=panel] .purchase-nomenclature-options button:hover,html[data-theme=dark][data-area=panel] .purchase-nomenclature-options button[aria-selected=true]{background:#17231e}

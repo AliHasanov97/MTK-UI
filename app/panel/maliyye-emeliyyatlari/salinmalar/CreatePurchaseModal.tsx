@@ -1,10 +1,16 @@
 "use client";
 
-import { useEffect, useRef, useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import { createPortal } from "react-dom";
 import { useAuth } from "../../../lib/auth/AuthContext";
 import { ApiError } from "../../../lib/api/client";
-import { searchNomenclatures, type NomenclatureListItem } from "../../../lib/api/inventory";
+import {
+  UNIT_LABELS,
+  getAllStock,
+  searchNomenclatures,
+  unitFromOrdinal,
+  type NomenclatureListItem,
+} from "../../../lib/api/inventory";
 import {
   createPurchase,
   updatePurchase,
@@ -14,13 +20,10 @@ import {
 import { searchVendors, type VendorListResult } from "../../../lib/api/vendors";
 import { Modal } from "../../Modal";
 import { DateInput } from "../../../components/DateInput";
-
-type PurchaseLineDraft = {
-  nomenclatureId: string;
-  nomenclatureSearch: string;
-  quantity: string;
-  unitPrice: string;
-};
+import {
+  BulkNomenclaturePicker,
+  type BulkNomenclatureLine,
+} from "../../BulkNomenclaturePicker";
 
 function errorMessage(error: unknown) {
   if (error instanceof ApiError) {
@@ -28,10 +31,6 @@ function errorMessage(error: unknown) {
     return `Backend xətası (${error.status}): ${error.message}`;
   }
   return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
-function emptyLine(): PurchaseLineDraft {
-  return { nomenclatureId: "", nomenclatureSearch: "", quantity: "", unitPrice: "" };
 }
 
 const money = (amount: number) =>
@@ -49,24 +48,24 @@ export function CreatePurchaseModal({
   const auth = useAuth();
   const [vendors, setVendors] = useState<VendorListResult[] | null>(purchase ? [] : null);
   const [nomenclatures, setNomenclatures] = useState<NomenclatureListItem[] | null>(null);
+  const [stock, setStock] = useState<Record<string, number>>({});
   const [vendorId, setVendorId] = useState(purchase?.vendorId ?? "");
   const [purchaseDate, setPurchaseDate] = useState(
     () => purchase?.purchaseDate.slice(0, 10) ?? new Date().toISOString().slice(0, 10),
   );
   const [note, setNote] = useState(purchase?.note ?? "");
-  const [lines, setLines] = useState<PurchaseLineDraft[]>(() =>
+  const [lines, setLines] = useState<BulkNomenclatureLine[]>(() =>
     purchase?.lines?.map((line) => ({
       nomenclatureId: line.nomenclatureId,
-      nomenclatureSearch: [line.nomenclatureCode, line.nomenclatureName]
-        .filter(Boolean)
-        .join(" — "),
+      name: line.nomenclatureName ?? "",
+      code: line.nomenclatureCode ?? "",
+      unit: null,
       quantity: String(line.quantity),
       unitPrice: String(line.unitPrice),
+      notes: "",
     })) ?? [],
   );
-  const [activeLine, setActiveLine] = useState<number | null>(null);
-  const [pickerPosition, setPickerPosition] = useState<{ top: number; left: number; width: number; maxHeight: number } | null>(null);
-  const nomenclatureInputs = useRef<(HTMLInputElement | null)[]>([]);
+  const [pickerOpen, setPickerOpen] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
 
@@ -82,48 +81,40 @@ export function CreatePurchaseModal({
     searchNomenclatures(auth.accessToken, { pageSize: 500 })
       .then((result) => setNomenclatures(result.nomenclatures.filter((item) => item.isActive)))
       .catch((err: unknown) => setError(errorMessage(err)));
+
+    getAllStock(auth.accessToken, 1, 500)
+      .then((items) =>
+        setStock(Object.fromEntries(items.map((item) => [item.nomenclatureId, item.quantityOnHand]))),
+      )
+      .catch(() => setStock({}));
   }, [auth, purchase]);
-
-  useEffect(() => {
-    if (activeLine === null) return;
-    const updatePickerPosition = () => {
-      const input = nomenclatureInputs.current[activeLine];
-      if (!input) return;
-      const rect = input.getBoundingClientRect();
-      const viewportWidth = window.innerWidth;
-      const viewportHeight = window.innerHeight;
-      const width = Math.min(Math.max(rect.width, 280), viewportWidth - 16);
-      const left = Math.max(8, Math.min(rect.left, viewportWidth - width - 8));
-      const below = viewportHeight - rect.bottom - 12;
-      const above = rect.top - 12;
-      const openBelow = below >= 180 || below >= above;
-      const available = Math.max(80, (openBelow ? below : above) - 8);
-      const maxHeight = Math.min(360, available);
-      const top = openBelow ? rect.bottom + 4 : Math.max(8, rect.top - maxHeight - 4);
-      setPickerPosition({ top, left, width, maxHeight });
-    };
-
-    updatePickerPosition();
-    window.addEventListener("resize", updatePickerPosition);
-    window.addEventListener("scroll", updatePickerPosition, true);
-    return () => {
-      window.removeEventListener("resize", updatePickerPosition);
-      window.removeEventListener("scroll", updatePickerPosition, true);
-    };
-  }, [activeLine, lines.length]);
 
   if (auth.status !== "authenticated") return null;
   const accessToken = auth.accessToken;
+  const nomenclatureById = new Map((nomenclatures ?? []).map((item) => [item.id, item]));
   const total = lines.reduce((sum, line) => {
     const quantity = Number(line.quantity);
     const unitPrice = Number(line.unitPrice);
     return sum + (Number.isFinite(quantity * unitPrice) ? quantity * unitPrice : 0);
   }, 0);
 
-  function updateLine(index: number, patch: Partial<PurchaseLineDraft>) {
+  function updateLine(index: number, patch: Partial<BulkNomenclatureLine>) {
     setLines((current) => current.map((line, lineIndex) =>
       lineIndex === index ? { ...line, ...patch } : line,
     ));
+  }
+
+  function lineName(line: BulkNomenclatureLine) {
+    return line.name || nomenclatureById.get(line.nomenclatureId)?.name || "—";
+  }
+
+  function lineCode(line: BulkNomenclatureLine) {
+    return line.code || nomenclatureById.get(line.nomenclatureId)?.code || "";
+  }
+
+  function lineUnit(line: BulkNomenclatureLine) {
+    const unit = line.unit ?? nomenclatureById.get(line.nomenclatureId)?.unit ?? null;
+    return unit === null ? "—" : UNIT_LABELS[unitFromOrdinal(unit)];
   }
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
@@ -137,7 +128,7 @@ export function CreatePurchaseModal({
       return;
     }
     if (lines.length === 0) {
-      setError("Ən azı bir sətir əlavə edin.");
+      setError("Ən azı bir nomenklatura əlavə edin.");
       return;
     }
 
@@ -240,15 +231,17 @@ export function CreatePurchaseModal({
           <div className="form-section-head">
             <div>
               <h3>Satınalma sətirləri</h3>
-              <p className="panel-page-lead">Məhsulları cədvələ əlavə edib miqdar və qiyməti daxil edin.</p>
+              <p className="panel-page-lead">
+                Nomenklaturaları toplu şəkildə seçib miqdar və vahid qiyməti daxil edin.
+              </p>
             </div>
             <button
               type="button"
               className="panel-btn panel-btn-sm"
               disabled={!nomenclatures}
-              onClick={() => setLines((current) => [...current, emptyLine()])}
+              onClick={() => setPickerOpen(true)}
             >
-              + Sətir əlavə et
+              + Nomenklatura əlavə et
             </button>
           </div>
 
@@ -260,6 +253,7 @@ export function CreatePurchaseModal({
                 <thead>
                   <tr>
                     <th>Nomenklatura</th>
+                    <th>Ölçü vahidi</th>
                     <th className="vendor-th-amount">Miqdar</th>
                     <th className="vendor-th-amount">Vahid qiymət</th>
                     <th className="vendor-th-amount">Məbləğ</th>
@@ -268,85 +262,21 @@ export function CreatePurchaseModal({
                 </thead>
                 <tbody>
                   {lines.map((line, index) => {
-                    const queryParts = line.nomenclatureSearch
-                      .split("—")
-                      .map((part) => part.trim().toLowerCase())
-                      .filter(Boolean);
-                    const query = queryParts.at(-1) ?? "";
-                    const matches = nomenclatures
-                      .filter((item) =>
-                        !query ||
-                        item.name.toLowerCase().includes(query) ||
-                        item.code.toLowerCase().includes(query),
-                      );
-                    const maxVisibleOptions = Math.max(1, Math.floor(((pickerPosition?.maxHeight ?? 360) - 42) / 42));
-                    const filteredNomenclatures = matches.slice(0, maxVisibleOptions);
                     const lineTotal = Number(line.quantity) * Number(line.unitPrice);
 
                     return (
-                      <tr key={index}>
+                      <tr key={`${line.nomenclatureId}-${index}`}>
                         <td>
-                          <div className="purchase-nomenclature-picker">
-                            <input
-                              type="search"
-                              role="combobox"
-                              aria-label={`Sətir ${index + 1} nomenklaturası`}
-                              aria-expanded={activeLine === index}
-                              aria-controls={`nomenclature-options-${index}`}
-                              autoComplete="off"
-                              placeholder="Ad və ya kod ilə axtar…"
-                              value={line.nomenclatureSearch}
-                              ref={(element) => { nomenclatureInputs.current[index] = element; }}
-                              onFocus={() => { setPickerPosition(null); setActiveLine(index); }}
-                              onBlur={() => { setActiveLine(null); setPickerPosition(null); }}
-                              onChange={(event) => {
-                                updateLine(index, {
-                                  nomenclatureId: "",
-                                  nomenclatureSearch: event.target.value,
-                                });
-                                setActiveLine(index);
-                              }}
-                            />
-                            {activeLine === index && pickerPosition && createPortal(
-                              <div
-                                className="purchase-nomenclature-options"
-                                id={`nomenclature-options-${index}`}
-                                role="listbox"
-                                style={{ position: "fixed", top: pickerPosition.top, left: pickerPosition.left, width: pickerPosition.width, maxHeight: pickerPosition.maxHeight, zIndex: 1100 }}
-                              >
-                                {filteredNomenclatures.length > 0 ? filteredNomenclatures.map((item) => (
-                                  <button
-                                    type="button"
-                                    role="option"
-                                    aria-selected={line.nomenclatureId === item.id}
-                                    key={item.id}
-                                    onPointerDown={(event) => event.preventDefault()}
-                                    onClick={() => {
-                                      updateLine(index, {
-                                        nomenclatureId: item.id,
-                                        nomenclatureSearch: `${item.code} — ${item.name}`,
-                                      });
-                                      setActiveLine(null);
-                                    }}
-                                  >
-                                    <strong>{item.name}</strong>
-                                    <span>{item.code}</span>
-                                  </button>
-                                )) : (
-                                  <p>Nomenklatura tapılmadı.</p>
-                                )}
-                                {matches.length > filteredNomenclatures.length && (
-                                  <p className="purchase-options-more">Daha çox nəticə üçün axtarışı dəqiqləşdirin.</p>
-                                )}
-                              </div>,
-                              document.body,
-                            )}
+                          <div className="purchase-line-name">
+                            <strong title={lineName(line)}>{lineName(line)}</strong>
+                            {lineCode(line) && <small>{lineCode(line)}</small>}
                           </div>
                         </td>
+                        <td>{lineUnit(line)}</td>
                         <td>
                           <input
                             className="purchase-line-number"
-                            aria-label={`Sətir ${index + 1} miqdarı`}
+                            aria-label={`${lineName(line)} miqdarı`}
                             type="number"
                             min="0.01"
                             step="0.01"
@@ -358,7 +288,7 @@ export function CreatePurchaseModal({
                         <td>
                           <input
                             className="purchase-line-number"
-                            aria-label={`Sətir ${index + 1} vahid qiyməti`}
+                            aria-label={`${lineName(line)} vahid qiyməti`}
                             type="number"
                             min="0"
                             step="0.01"
@@ -374,10 +304,9 @@ export function CreatePurchaseModal({
                           <button
                             type="button"
                             className="panel-btn panel-btn-sm panel-btn-danger"
-                            aria-label={`Sətir ${index + 1}-i sil`}
+                            aria-label={`${lineName(line)} sətrini sil`}
                             onClick={() => {
                               setLines((current) => current.filter((_, lineIndex) => lineIndex !== index));
-                              setActiveLine(null);
                             }}
                           >
                             Sil
@@ -387,12 +316,17 @@ export function CreatePurchaseModal({
                     );
                   })}
                   {lines.length === 0 && (
-                    <tr><td colSpan={5}>Satınalmaya əlavə edilmiş nomenklatura yoxdur.</td></tr>
+                    <tr>
+                      <td colSpan={6}>
+                        Satınalmaya əlavə edilmiş nomenklatura yoxdur — «Nomenklatura əlavə et»
+                        düyməsi ilə seçin.
+                      </td>
+                    </tr>
                   )}
                 </tbody>
                 <tfoot>
                   <tr>
-                    <th colSpan={3}>Yekun məbləğ</th>
+                    <th colSpan={4}>Yekun məbləğ</th>
                     <th className="vendor-amount">{money(total)}</th>
                     <th></th>
                   </tr>
@@ -413,6 +347,24 @@ export function CreatePurchaseModal({
           </button>
         </div>
       </form>
+
+      {pickerOpen && nomenclatures && createPortal(
+        <BulkNomenclaturePicker
+          title="Satınalma üçün nomenklatura seç"
+          nomenclatures={nomenclatures}
+          stock={stock}
+          selected={lines}
+          showUnitPrice
+          applyLabel="Əlavə et"
+          onClose={() => setPickerOpen(false)}
+          onApply={(nextLines) => {
+            setLines(nextLines);
+            setPickerOpen(false);
+            setError(null);
+          }}
+        />,
+        document.body,
+      )}
     </Modal>
   );
 }
