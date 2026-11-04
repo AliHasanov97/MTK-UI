@@ -6,6 +6,7 @@ import { Modal } from "../Modal";
 import { LaborCaseSelect } from "./LaborCaseSelect";
 import { hrErrorMessage } from "./shared";
 import { DateInput } from "../../components/DateInput";
+import { FormActions } from "../shared/ui/FormActions";
 
 /** Vakansiyaya müraciətin işə qəbul əmrinə çevrilməsi əlavə məlumat (müqavilə müddəti və əsası) tələb edir. */
 export function ConvertJobApplicationModal({
@@ -72,14 +73,7 @@ export function ConvertJobApplicationModal({
           <LaborCaseSelect cases={cases} articles={articles} value={caseId} onChange={setCaseId} />
         </div>
         {error && <p className="form-error">{error}</p>}
-        <div className="form-actions">
-          <button type="button" className="panel-btn" onClick={onClose}>
-            Ləğv et
-          </button>
-          <button type="submit" className="panel-btn panel-btn-primary" disabled={saving}>
-            {saving ? "Saxlanılır…" : "Əmrə çevir"}
-          </button>
-        </div>
+        <FormActions onCancel={onClose} saving={saving} submitLabel="Əmrə çevir" />
       </form>
     </Modal>
   );

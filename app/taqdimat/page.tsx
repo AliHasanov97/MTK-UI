@@ -5,6 +5,7 @@ import { PageHero } from "../components/PageHero";
 import { LoginButton } from "../components/LoginButton";
 import { VideoExperience } from "../components/VideoExperience";
 import { getGuide } from "../guides";
+import { absoluteUrl } from "../lib/site";
 import {
   VIDEO_DESCRIPTION,
   VIDEO_EMBED_URL,
@@ -15,10 +16,12 @@ import {
 } from "../video";
 
 export const metadata: Metadata = {
-  title: "Video təqdimat — MTK idarəetmə sistemi",
+  title: "Video təqdimat",
   description:
     "MTK idarəetmə sisteminin 24 dəqiqəlik tam təqdimatı: binalar, maliyyə, inventar, HR, müraciətlər, rollar və audit.",
+  alternates: { canonical: "/taqdimat" },
   openGraph: {
+    url: "/taqdimat",
     title: "MTK idarəetmə sistemi — 24 dəqiqəlik video təqdimat",
     description:
       "Binalar, maliyyə, inventar, HR və sakin müraciətləri — bütün modullar bir videoda.",
@@ -59,8 +62,7 @@ const videoSchema = {
   inLanguage: "az",
   isFamilyFriendly: true,
   publisher: {
-    "@type": "Organization",
-    name: "MTK",
+    "@id": absoluteUrl("/#organization"),
   },
 };
 

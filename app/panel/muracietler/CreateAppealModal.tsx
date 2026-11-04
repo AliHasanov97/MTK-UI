@@ -1,38 +1,27 @@
 "use client";
 
 import { useState } from "react";
-import { useAuth } from "../../lib/auth/AuthContext";
-import { ApiError } from "../../lib/api/client";
 import { createAppeal, AppealCategory, APPEAL_CATEGORY_LABELS } from "../../lib/api/appeals";
 import { Modal } from "../Modal";
+import { createErrorMessages } from "../shared/errors";
+import { useAccessToken } from "../shared/hooks/useAccessToken";
 
 const TITLE_MAX = 200;
 const DESCRIPTION_MAX = 2000;
-
-function errorMessage(err: unknown) {
-  if (err instanceof ApiError) {
-    if (err.status === 401 || err.status === 403) return "Müraciət göndərməyə icazəniz yoxdur.";
-    try {
-      const body = JSON.parse(err.message) as { error?: string };
-      if (body.error) return body.error;
-    } catch {
-      /* mətn JSON deyil */
-    }
-    return `Backend xətası (${err.status}): ${err.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
+const errorMessage = createErrorMessages({
+  denied: "Müraciət göndərməyə icazəniz yoxdur.",
+  parseJsonBody: true,
+});
 export function CreateAppealModal({ onClose, onCreated }: { onClose: () => void; onCreated: (id: string) => void }) {
-  const auth = useAuth();
+  const authToken = useAccessToken();
   const [category, setCategory] = useState<AppealCategory>(AppealCategory.Maintenance);
   const [title, setTitle] = useState("");
   const [description, setDescription] = useState("");
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
-  if (auth.status !== "authenticated") return null;
-  const accessToken = auth.accessToken;
+  if (!authToken) return null;
+  const accessToken = authToken;
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();

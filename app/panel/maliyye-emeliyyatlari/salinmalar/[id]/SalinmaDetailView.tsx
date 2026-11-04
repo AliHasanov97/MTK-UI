@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { ApiError, saveBlobAsFile } from "../../../../lib/api/client";
 import {
   cancelPurchase,
   getPurchase,
@@ -11,6 +10,7 @@ import {
   receivePurchase,
   type PurchaseResponse,
 } from "../../../../lib/api/purchases-client";
+import { saveBlobAsFile } from "../../../../lib/api/client";
 import { useAuth } from "../../../../lib/auth/AuthContext";
 import { hasAnyRole, ROLES } from "../../../../lib/auth/roleConstants";
 import { dateOnly } from "../../../../lib/format";
@@ -18,16 +18,12 @@ import { SignedDocumentsPanel } from "../../../SignedDocuments";
 import { CreatePurchaseModal } from "../CreatePurchaseModal";
 import { useConfirm } from "../../../../components/ConfirmDialog";
 import { EntityLink, entityHref } from "../../../EntityLinks";
-
-function errorMessage(error: unknown) {
-  if (error instanceof ApiError) {
-    if (error.status === 404) return "Satınalma tapılmadı.";
-    if (error.status === 401 || error.status === 403) return "Bu əməliyyata baxmaq üçün icazəniz yoxdur.";
-    return `Məlumat yüklənmədi (${error.status}): ${error.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
+import { createErrorMessages } from "../../../shared/errors";
+const errorMessage = createErrorMessages({
+  denied: "Bu əməliyyata baxmaq üçün icazəniz yoxdur.",
+  notFound: "Satınalma tapılmadı.",
+  statusPrefix: "Məlumat yüklənmədi",
+});
 const money = (amount: number) =>
   `${amount.toLocaleString("az-AZ", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} ₼`;
 

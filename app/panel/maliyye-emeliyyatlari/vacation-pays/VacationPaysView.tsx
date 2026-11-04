@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import { useAuth } from "../../../lib/auth/AuthContext";
-import { ApiError } from "../../../lib/api/client";
 import {
   searchVacationPays,
   payVacationPay,
@@ -17,19 +16,10 @@ import { QueryComparisonType } from "../../../lib/api/buildings";
 import { Modal } from "../../Modal";
 import { DateInput } from "../../../components/DateInput";
 import { EntityLink, entityHref } from "../../EntityLinks";
+import { errorMessage } from "../../shared/errors";
+import { Pagination } from "../../shared/ui/Pagination";
 
 const PAGE_SIZE = 20;
-
-function errorMessage(err: unknown) {
-  if (err instanceof ApiError) {
-    if (err.status === 401 || err.status === 403) {
-      return "Bu əməliyyat üçün icazəniz yoxdur.";
-    }
-    return `Backend xətası (${err.status}): ${err.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
 function formatDate(iso: string | null): string {
   if (!iso) return "—";
   const date = new Date(iso);
@@ -334,29 +324,7 @@ export function VacationPaysView() {
           </div>
 
           {/* PAGINATION */}
-          <div className="panel-pagination">
-            <span>
-              Cəmi {result.totalCount} ödəniş — səhifə {result.page + 1}/{totalPages}
-            </span>
-            <div style={{ display: "flex", gap: 8 }}>
-              <button
-                type="button"
-                className="panel-btn panel-btn-sm"
-                disabled={pageNumber <= 1}
-                onClick={() => setPageNumber((p) => Math.max(1, p - 1))}
-              >
-                Əvvəlki
-              </button>
-              <button
-                type="button"
-                className="panel-btn panel-btn-sm"
-                disabled={pageNumber >= totalPages}
-                onClick={() => setPageNumber((p) => p + 1)}
-              >
-                Növbəti
-              </button>
-            </div>
-          </div>
+          <Pagination page={pageNumber} pageCount={totalPages} onChange={setPageNumber} label={<>Cəmi {result.totalCount} ödəniş — səhifə {result.page + 1}/{totalPages}</>} />
         </>
       )}
 

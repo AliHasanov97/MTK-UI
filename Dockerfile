@@ -37,6 +37,11 @@ COPY --from=builder /app/public ./public
 COPY --from=builder --chown=nextjs:nodejs /app/.next/standalone ./
 COPY --from=builder --chown=nextjs:nodejs /app/.next/static ./.next/static
 
+# CSP `proxy.ts` API hostunu runtime-da oxuyur — dəyər build arg-dan gəlir,
+# Dokploy runtime env-i də eyni dəyəri verə bilər.
+ARG NEXT_PUBLIC_API_URL
+ENV NEXT_PUBLIC_API_URL=$NEXT_PUBLIC_API_URL
+
 USER nextjs
 
 EXPOSE 3000

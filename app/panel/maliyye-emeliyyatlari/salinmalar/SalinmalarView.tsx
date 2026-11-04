@@ -3,7 +3,6 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useAuth } from "../../../lib/auth/AuthContext";
 import { useCanDoEverything } from "../../../lib/auth/roles";
 import { dateOnly } from "../../../lib/format";
 import {
@@ -13,23 +12,18 @@ import {
   type SearchPurchasesResult,
   type PurchaseResponse,
 } from "../../../lib/api/purchases-client";
-import { ApiError } from "../../../lib/api/client";
 import { CreatePurchaseModal } from "./CreatePurchaseModal";
 import { useConfirm } from "../../../components/ConfirmDialog";
 import { EntityLink, entityHref } from "../../EntityLinks";
+import { errorMessage } from "../../shared/errors";
+import { Pagination } from "../../shared/ui/Pagination";
+import { useDebouncedValue } from "../../shared/hooks/useDebouncedValue";
+import { useAccessToken } from "../../shared/hooks/useAccessToken";
+import { TableActions } from "../../shared/ui/TableActions";
 
 const PAGE_SIZE = 12;
-
-function errorMessage(err: unknown) {
-  if (err instanceof ApiError) {
-    if (err.status === 401 || err.status === 403) return "Bu əməliyyat üçün icazəniz yoxdur.";
-    return `Backend xətası (${err.status}): ${err.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
 export function SalinmalarView() {
-  const auth = useAuth();
+  const authToken = useAccessToken();
   const confirm = useConfirm();
   const canManage = useCanDoEverything();
   const router = useRouter();
@@ -37,16 +31,12 @@ export function SalinmalarView() {
   const [totalCount, setTotalCount] = useState(0);
   const [error, setError] = useState<string | null>(null);
   const [searchInput, setSearchInput] = useState("");
-  const [searchTerm, setSearchTerm] = useState("");
   const [pageNumber, setPageNumber] = useState(1);
   const [reloadKey, setReloadKey] = useState(0);
   const [createOpen, setCreateOpen] = useState(false);
   const [cancellingId, setCancellingId] = useState<string | null>(null);
 
-  useEffect(() => {
-    const timer = setTimeout(() => setSearchTerm(searchInput.trim()), 350);
-    return () => clearTimeout(timer);
-  }, [searchInput]);
+  const searchTerm = useDebouncedValue(searchInput.trim(), 350);
 
   const filterSignature = JSON.stringify(searchTerm);
   const [prevFilterSignature, setPrevFilterSignature] = useState(filterSignature);
@@ -56,8 +46,8 @@ export function SalinmalarView() {
   }
 
   useEffect(() => {
-    if (auth.status !== "authenticated") return;
-    searchPurchases(auth.accessToken, {
+    if (!authToken) return;
+    searchPurchases(authToken, {
       searchTerm: searchTerm || undefined,
       page: pageNumber - 1,
       pageSize: PAGE_SIZE,
@@ -68,10 +58,10 @@ export function SalinmalarView() {
         setError(null);
       })
       .catch((err) => setError(errorMessage(err)));
-  }, [auth, searchTerm, pageNumber, reloadKey]);
+  }, [authToken, searchTerm, pageNumber, reloadKey]);
 
-  if (auth.status !== "authenticated") return null;
-  const accessToken = auth.accessToken;
+  if (!authToken) return null;
+  const accessToken = authToken;
 
   if (error && !purchases) {
     return (
@@ -159,7 +149,7 @@ export function SalinmalarView() {
                     </span>
                   </td>
                   <td>
-                    <div className="data-table-actions">
+                    <TableActions>
                       <Link className="panel-btn panel-btn-sm" href={`/panel/maliyye-emeliyyatlari/salinmalar/${p.id}`}>
                         {canManage && p.status === 0 ? "Redaktə" : "Detal"}
                       </Link>
@@ -173,35 +163,13 @@ export function SalinmalarView() {
                           {cancellingId === p.id ? "Ləğv edilir…" : "Ləğv et"}
                         </button>
                       )}
-                    </div>
+                    </TableActions>
                   </td>
                 </tr>
               ))}
             </tbody>
           </table>
-          <div className="panel-pagination">
-            <span>
-              Cəmi {totalCount} salınma — səhifə {pageNumber}/{pageCount}
-            </span>
-            <div style={{ display: "flex", gap: 8 }}>
-              <button
-                type="button"
-                className="panel-btn panel-btn-sm"
-                disabled={pageNumber <= 1}
-                onClick={() => setPageNumber((p) => Math.max(1, p - 1))}
-              >
-                Əvvəlki
-              </button>
-              <button
-                type="button"
-                className="panel-btn panel-btn-sm"
-                disabled={pageNumber >= pageCount}
-                onClick={() => setPageNumber((p) => p + 1)}
-              >
-                Növbəti
-              </button>
-            </div>
-          </div>
+          <Pagination page={pageNumber} pageCount={pageCount} onChange={setPageNumber} label={<>Cəmi {totalCount} salınma — səhifə {pageNumber}/{pageCount}</>} />
         </div>
       )}
 

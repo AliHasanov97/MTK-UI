@@ -1,10 +1,10 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { useAuth } from "../../../lib/auth/AuthContext";
 import { downloadTimesheet, getTimesheet, type Timesheet } from "../../../lib/api/hr";
 import { hrErrorMessage } from "../shared";
 import { EntityLink, entityHref } from "../../EntityLinks";
+import { useAccessToken } from "../../shared/hooks/useAccessToken";
 
 const pad = (n: number) => String(n).padStart(2, "0");
 
@@ -80,7 +80,7 @@ function shiftMonth(year: number, month: number, delta: number) {
 }
 
 export function DavamiyyetView() {
-  const auth = useAuth();
+  const authToken = useAccessToken();
   const now = new Date();
   const [period, setPeriod] = useState({ year: now.getFullYear(), month: now.getMonth() + 1 });
   const [sheet, setSheet] = useState<Timesheet | null>(null);
@@ -88,17 +88,17 @@ export function DavamiyyetView() {
   const [exporting, setExporting] = useState(false);
 
   useEffect(() => {
-    if (auth.status !== "authenticated") return;
-    getTimesheet(auth.accessToken, period.year, period.month)
+    if (!authToken) return;
+    getTimesheet(authToken, period.year, period.month)
       .then((res) => {
         setSheet(res);
         setError(null);
       })
       .catch((err) => setError(hrErrorMessage(err)));
-  }, [auth, period]);
+  }, [authToken, period]);
 
-  if (auth.status !== "authenticated") return null;
-  const accessToken = auth.accessToken;
+  if (!authToken) return null;
+  const accessToken = authToken;
 
   function go(delta: number) {
     setSheet(null);

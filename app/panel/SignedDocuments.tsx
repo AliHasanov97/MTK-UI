@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { ApiError } from "../lib/api/client";
 import {
   deleteFileAttachment,
   downloadFileAttachment,
@@ -13,14 +12,7 @@ import {
 } from "../lib/api/fileAttachments";
 import { formatDateTime } from "../lib/format";
 import { useConfirm } from "../components/ConfirmDialog";
-
-function errorMessage(err: unknown) {
-  if (err instanceof ApiError) {
-    if (err.status === 401 || err.status === 403) return "Bu əməliyyat üçün icazəniz yoxdur.";
-    return `Backend xətası (${err.status}): ${err.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
+import { errorMessage } from "./shared/errors";
 
 function formatSize(bytes: number): string {
   if (bytes < 1024) return `${bytes} B`;

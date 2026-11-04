@@ -4,8 +4,16 @@ import { PageHero } from "../components/PageHero";
 import { About, Faq } from "../components/Sections";
 import { Stats } from "../components/Stats";
 import { Closing } from "../components/Closing";
+import { pageMetadata } from "../lib/seo";
 
-export const metadata: Metadata = { title: "Haqqımızda" };
+export function generateMetadata(): Promise<Metadata> {
+  return pageMetadata({
+    title: "Haqqımızda",
+    description:
+      "MTK-nın missiyası, dəyərləri və idarəetmə yanaşması: şəffaflıq, dəqiqlik, sadəlik və hesabatlılıq — bir ortaq məlumat bazasında.",
+    path: "/haqqimizda",
+  });
+}
 
 export default function AboutPage() {
   return (

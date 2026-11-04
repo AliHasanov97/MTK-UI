@@ -2,8 +2,6 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
-import { useAuth } from "../../lib/auth/AuthContext";
-import { ApiError } from "../../lib/api/client";
 import {
   ARTICLE_STATUS_LABELS,
   deleteArticle,
@@ -19,20 +17,18 @@ import {
 import { Modal } from "../Modal";
 import { ArticleFormModal } from "./ArticleFormModal";
 import "./articles.css";
+import { createErrorMessages } from "../shared/errors";
+import { Pagination } from "../shared/ui/Pagination";
+import { useAccessToken } from "../shared/hooks/useAccessToken";
+import { TableActions } from "../shared/ui/TableActions";
 
 const PAGE_SIZE = 10;
 const STATUSES: ArticleStatus[] = ["Draft", "Published", "Archived"];
-
-function errorMessage(err: unknown) {
-  if (err instanceof ApiError) {
-    if (err.status === 401 || err.status === 403) return "Bu bölməyə icazəniz yoxdur.";
-    return `Backend xətası (${err.status}): ${err.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
+const errorMessage = createErrorMessages({
+  denied: "Bu bölməyə icazəniz yoxdur.",
+});
 export function ArticlesAdminView() {
-  const auth = useAuth();
+  const authToken = useAccessToken();
   const [status, setStatus] = useState<ArticleStatus | "">("");
   const [searchInput, setSearchInput] = useState("");
   const [searchTerm, setSearchTerm] = useState("");
@@ -44,7 +40,7 @@ export function ArticlesAdminView() {
   const [busy, setBusy] = useState(false);
   const [reload, setReload] = useState(0);
 
-  const accessToken = auth.status === "authenticated" ? auth.accessToken : null;
+  const accessToken = !!authToken ? authToken : null;
 
   // Axtarış sahəsi: yazmağı dayandırandan sonra sorğu göndərilir.
   useEffect(() => {
@@ -74,8 +70,8 @@ export function ArticlesAdminView() {
 
   const refresh = useCallback(() => setReload((n) => n + 1), []);
 
-  if (auth.status !== "authenticated") return null;
-  const token = auth.accessToken;
+  if (!authToken) return null;
+  const token = authToken;
 
   async function runAction(action: () => Promise<unknown>) {
     setBusy(true);
@@ -190,7 +186,7 @@ export function ArticlesAdminView() {
                   <td>{a.publishedAt ? formatArticleDate(a.publishedAt) : "—"}</td>
                   <td>{a.viewCount}</td>
                   <td>
-                    <div className="data-table-actions">
+                    <TableActions>
                       {a.status === "Published" && (
                         <Link className="panel-btn panel-btn-sm" href={`/xeberler/${a.id}`} target="_blank" rel="noopener noreferrer">
                           Bax
@@ -207,25 +203,13 @@ export function ArticlesAdminView() {
                       <button type="button" className="panel-btn panel-btn-sm art-danger" disabled={busy} onClick={() => setToDelete(a)}>
                         Sil
                       </button>
-                    </div>
+                    </TableActions>
                   </td>
                 </tr>
               ))}
             </tbody>
           </table>
-          <div className="panel-pagination">
-            <span>
-              Cəmi {result.totalCount} xəbər — səhifə {result.page}/{Math.max(1, result.pageCount)}
-            </span>
-            <div style={{ display: "flex", gap: 8 }}>
-              <button type="button" className="panel-btn panel-btn-sm" disabled={page <= 1} onClick={() => setPage((p) => Math.max(1, p - 1))}>
-                Əvvəlki
-              </button>
-              <button type="button" className="panel-btn panel-btn-sm" disabled={page >= result.pageCount} onClick={() => setPage((p) => p + 1)}>
-                Növbəti
-              </button>
-            </div>
-          </div>
+          <Pagination page={page} pageCount={result.pageCount} onChange={setPage} label={<>Cəmi {result.totalCount} xəbər — səhifə {result.page}/{Math.max(1, result.pageCount)}</>} />
         </div>
       )}
 

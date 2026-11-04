@@ -33,6 +33,11 @@ import { formatDateTime } from "../../../lib/format";
 import { errorMessage, formatMoney, formatQuantity } from "../shared";
 import { useConfirm } from "../../../components/ConfirmDialog";
 import { EntityLink, entityHref } from "../../EntityLinks";
+import { Pagination } from "../../shared/ui/Pagination";
+import { useDebouncedValue } from "../../shared/hooks/useDebouncedValue";
+import { FormActions } from "../../shared/ui/FormActions";
+import { TableActions } from "../../shared/ui/TableActions";
+import { StatusBadge } from "../../shared/ui/StatusBadge";
 
 const PAGE_SIZE = 10;
 
@@ -44,7 +49,6 @@ export function MateriallarView() {
   const [totalCount, setTotalCount] = useState(0);
   const [error, setError] = useState<string | null>(null);
   const [searchInput, setSearchInput] = useState("");
-  const [searchTerm, setSearchTerm] = useState("");
   const [pageNumber, setPageNumber] = useState(1);
   const [reloadKey, setReloadKey] = useState(0);
   const [formOpen, setFormOpen] = useState(false);
@@ -52,10 +56,7 @@ export function MateriallarView() {
   const [workingId, setWorkingId] = useState<string | null>(null);
   const [historyItem, setHistoryItem] = useState<NomenclatureListItem | null>(null);
 
-  useEffect(() => {
-    const timer = setTimeout(() => setSearchTerm(searchInput.trim()), 350);
-    return () => clearTimeout(timer);
-  }, [searchInput]);
+  const searchTerm = useDebouncedValue(searchInput.trim(), 350);
 
   // A new search term restarts pagination from the first page.
   const filterSignature = JSON.stringify(searchTerm);
@@ -193,17 +194,13 @@ export function MateriallarView() {
                     <td>{NOMENCLATURE_CATEGORY_LABELS[categoryFromOrdinal(item.category)]}</td>
                     <td>{UNIT_LABELS[unitFromOrdinal(item.unit)]}</td>
                     <td>
-                      <span
-                        className={`vendor-status ${
-                          item.isActive ? "vendor-status-active" : "vendor-status-suspended"
-                        }`}
-                      >
+                      <StatusBadge status={item.isActive ? "active" : "suspended"}>
                         {item.isActive ? "Aktiv" : "Deaktiv"}
-                      </span>
+                      </StatusBadge>
                     </td>
                     <td>
                       {canManage && (
-                        <div className="data-table-actions">
+                        <TableActions>
                           <button
                             type="button"
                             className="panel-btn panel-btn-sm"
@@ -228,7 +225,7 @@ export function MateriallarView() {
                           >
                             Sil
                           </button>
-                        </div>
+                        </TableActions>
                       )}
                     </td>
                   </tr>
@@ -236,29 +233,7 @@ export function MateriallarView() {
               </tbody>
             </table>
           </div>
-          <div className="panel-pagination">
-            <span>
-              Səhifə {pageNumber}/{pageCount}
-            </span>
-            <div style={{ display: "flex", gap: 8 }}>
-              <button
-                type="button"
-                className="panel-btn panel-btn-sm"
-                disabled={pageNumber <= 1}
-                onClick={() => setPageNumber((p) => Math.max(1, p - 1))}
-              >
-                Əvvəlki
-              </button>
-              <button
-                type="button"
-                className="panel-btn panel-btn-sm"
-                disabled={pageNumber >= pageCount}
-                onClick={() => setPageNumber((p) => p + 1)}
-              >
-                Növbəti
-              </button>
-            </div>
-          </div>
+          <Pagination page={pageNumber} pageCount={pageCount} onChange={setPageNumber} label={<>Səhifə {pageNumber}/{pageCount}</>} />
         </div>
       )}
 
@@ -495,14 +470,7 @@ function NomenclatureFormModal({
             onChange={(e) => setDescription(e.target.value)}
           />
         </div>
-        <div className="form-actions">
-          <button type="button" className="panel-btn" onClick={onClose}>
-            Ləğv et
-          </button>
-          <button type="submit" className="panel-btn panel-btn-primary" disabled={saving}>
-            {saving ? "Saxlanılır…" : nomenclature ? "Saxla" : "Yarat"}
-          </button>
-        </div>
+        <FormActions onCancel={onClose} saving={saving} submitLabel={nomenclature ? "Saxla" : "Yarat"} />
       </form>
     </Modal>
   );

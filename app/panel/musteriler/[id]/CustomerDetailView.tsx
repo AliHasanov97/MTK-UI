@@ -2,9 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
-import { useAuth } from "../../../lib/auth/AuthContext";
 import { useCanDoEverything, useCanPay } from "../../../lib/auth/roles";
-import { ApiError } from "../../../lib/api/client";
 import { formatDateTime } from "../../../lib/format";
 import { QueryComparisonType } from "../../../lib/api/buildings";
 import {
@@ -29,27 +27,21 @@ import {
 } from "../../../lib/api/customerCharges";
 import { VENDOR_CHARGE_STATUS_LABELS, vendorChargeStatusFromOrdinal } from "../../../lib/api/vendorCharges";
 import type { PaymentResponse } from "../../../lib/api/payments";
-import { PaymentsTable, lastPaymentDate, useCreatedBy } from "../../binalar/finance";
-import { CreateChargeModal, ReceivePaymentModal } from "../MusterilerView";
+import { PaymentsTable, lastPaymentDate, useCreatedBy } from "../../shared/finance";
+import { CreateChargeModal } from "../CreateChargeModal";
+import { ReceivePaymentModal } from "../ReceivePaymentModal";
 import { useConfirm } from "../../../components/ConfirmDialog";
+import { createErrorMessages } from "../../shared/errors";
+import { formatMoney } from "../../shared/format";
+import { StatusBadge } from "../../shared/ui/StatusBadge";
+import { useAccessToken } from "../../shared/hooks/useAccessToken";
 
-const money = new Intl.NumberFormat("az-AZ", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-const formatMoney = (n: number) => `${money.format(n)} ₼`;
 const dateOnly = (iso: string) => iso.slice(0, 10);
 
-function errorMessage(err: unknown) {
-  if (err instanceof ApiError) {
-    if (err.status === 401 || err.status === 403) {
-      return "Bu əməliyyat üçün icazəniz yoxdur (401/403).";
-    }
-    if (err.status === 404) {
-      return "Müştəri tapılmadı.";
-    }
-    return `Backend xətası (${err.status}): ${err.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
+const errorMessage = createErrorMessages({
+  denied: "Bu əməliyyat üçün icazəniz yoxdur (401/403).",
+  notFound: "Müştəri tapılmadı.",
+});
 function initials(name: string) {
   const parts = name.trim().split(/\s+/);
   return parts
@@ -59,7 +51,7 @@ function initials(name: string) {
 }
 
 export function CustomerDetailView({ customerId }: { customerId: string }) {
-  const auth = useAuth();
+  const authToken = useAccessToken();
   const confirm = useConfirm();
   const canMakePayments = useCanPay();
   const canManage = useCanDoEverything();
@@ -74,25 +66,25 @@ export function CustomerDetailView({ customerId }: { customerId: string }) {
   const [chargeOpen, setChargeOpen] = useState(false);
   const [workingId, setWorkingId] = useState<string | null>(null);
   const [reloadKey, setReloadKey] = useState(0);
-  const createdBy = useCreatedBy(auth.status === "authenticated" ? auth.accessToken : "", "Customer", customerId);
+  const createdBy = useCreatedBy(!!authToken ? authToken : "", "Customer", customerId);
 
   const load = useCallback(() => {
-    if (auth.status !== "authenticated") return;
-    getCustomer(auth.accessToken, customerId)
+    if (!authToken) return;
+    getCustomer(authToken, customerId)
       .then((res) => {
         setCustomer(res);
         setError(null);
       })
       .catch((err) => setError(errorMessage(err)));
-  }, [auth, customerId]);
+  }, [authToken, customerId]);
 
   useEffect(() => {
     load();
   }, [load]);
 
   const loadRelated = useCallback(() => {
-    if (auth.status !== "authenticated") return;
-    const token = auth.accessToken;
+    if (!authToken) return;
+    const token = authToken;
 
     // Hər bölmə ayrıca yüklənir: biri uğursuz olsa digərləri yenə də görünür, xəta isə gizlədilmir.
     Promise.allSettled([
@@ -120,7 +112,7 @@ export function CustomerDetailView({ customerId }: { customerId: string }) {
 
       setRelatedError(failures.length > 0 ? failures.join(" · ") : null);
     });
-  }, [auth, customerId]);
+  }, [authToken, customerId]);
 
   useEffect(() => {
     loadRelated();
@@ -128,8 +120,8 @@ export function CustomerDetailView({ customerId }: { customerId: string }) {
 
   const reload = useCallback(() => setReloadKey((k) => k + 1), []);
 
-  if (auth.status !== "authenticated") return null;
-  const accessToken = auth.accessToken;
+  if (!authToken) return null;
+  const accessToken = authToken;
 
   if (error) {
     return (
@@ -209,9 +201,9 @@ export function CustomerDetailView({ customerId }: { customerId: string }) {
               </button>
             </>
           )}
-          <span className={`vendor-status ${customer.isActive ? "vendor-status-active" : "vendor-status-suspended"}`}>
+          <StatusBadge status={customer.isActive ? "active" : "suspended"}>
             {customer.isActive ? "Aktiv" : "Dayandırılıb"}
-          </span>
+          </StatusBadge>
         </div>
         <div className="owner-hero-stats">
           <div className="owner-hero-stat">

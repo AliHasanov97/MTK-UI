@@ -50,8 +50,9 @@ function render(nodes: BBNode[], keyPrefix = ""): ReactNode[] {
       }
       case "img": {
         const src = safeUrl(nodesToText(node.children));
+        const alt = node.arg?.trim() ?? "";
         // eslint-disable-next-line @next/next/no-img-element
-        return src ? <img key={key} src={src} alt="" loading="lazy" /> : null;
+        return src ? <img key={key} src={src} alt={alt} loading="lazy" decoding="async" /> : null;
       }
       default:
         return <span key={key}>{children}</span>;

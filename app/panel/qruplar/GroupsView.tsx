@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import { useAuth } from "../../lib/auth/AuthContext";
-import { ApiError } from "../../lib/api/client";
 import {
   addUserToGroup,
   assignRolesToGroup,
@@ -22,17 +21,12 @@ import {
 } from "../../lib/api/identity";
 import { Modal } from "../Modal";
 import { SearchableSelect } from "../SearchableSelect";
-
-function errorMessage(err: unknown) {
-  if (err instanceof ApiError) {
-    if (err.status === 401 || err.status === 403) {
-      return "Bu əməliyyat üçün icazəniz yoxdur (401/403).";
-    }
-    return `Backend xətası (${err.status}): ${err.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
+import { createErrorMessages } from "../shared/errors";
+import { FormActions } from "../shared/ui/FormActions";
+import { TableActions } from "../shared/ui/TableActions";
+const errorMessage = createErrorMessages({
+  denied: "Bu əməliyyat üçün icazəniz yoxdur (401/403).",
+});
 export function GroupsView() {
   const auth = useAuth();
   const [groups, setGroups] = useState<Group[] | null>(null);
@@ -109,7 +103,7 @@ export function GroupsView() {
                   <td>{group.name}</td>
                   <td>{group.description ?? "—"}</td>
                   <td>
-                    <div className="data-table-actions">
+                    <TableActions>
                       <button
                         type="button"
                         className="panel-btn panel-btn-sm"
@@ -124,7 +118,7 @@ export function GroupsView() {
                       >
                         Sil
                       </button>
-                    </div>
+                    </TableActions>
                   </td>
                 </tr>
               ))}
@@ -204,14 +198,7 @@ function CreateGroupModal({ onClose, onSaved }: { onClose: () => void; onSaved: 
             onChange={(e) => setDescription(e.target.value)}
           />
         </div>
-        <div className="form-actions">
-          <button type="button" className="panel-btn" onClick={onClose}>
-            Ləğv et
-          </button>
-          <button type="submit" className="panel-btn panel-btn-primary" disabled={saving}>
-            {saving ? "Saxlanılır…" : "Saxla"}
-          </button>
-        </div>
+        <FormActions onCancel={onClose} saving={saving} submitLabel="Saxla" />
       </form>
     </Modal>
   );

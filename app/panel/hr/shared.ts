@@ -1,5 +1,5 @@
 import { ApiError } from "../../lib/api/client";
-import { errorMessage } from "../inventar/shared";
+import { errorMessage } from "../shared/errors";
 
 /**
  * HR backend-i biznes və yoxlama xətalarını `{ error, code }` formatında 400/404 ilə qaytarır —

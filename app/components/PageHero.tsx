@@ -1,5 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { JsonLd } from "./JsonLd";
+import { breadcrumbSchema } from "../lib/schema";
 
 export function PageHero({
   eyebrow,
@@ -14,8 +16,16 @@ export function PageHero({
   crumbs?: { href?: string; label: string }[];
   children?: ReactNode;
 }) {
+  // Vizual breadcrumb ilə eyni siyahıdan struktur data qurulur — iki yerdə
+  // saxlamaq lazım deyil. Sonuncu element (cari səhifə) `item`-siz qalır.
+  const breadcrumbItems = [
+    { name: "Ana səhifə", url: "/" },
+    ...crumbs.map((crumb) => ({ name: crumb.label, url: crumb.href })),
+  ];
+
   return (
     <section className="c-page-hero">
+      <JsonLd data={breadcrumbSchema(breadcrumbItems)} />
       <div className="c-wrap">
         <nav className="c-breadcrumb" aria-label="Səhifə yolu">
           <Link href="/">Ana səhifə</Link>

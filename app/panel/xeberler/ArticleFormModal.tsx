@@ -1,8 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { useAuth } from "../../lib/auth/AuthContext";
-import { ApiError } from "../../lib/api/client";
 import {
   createArticle,
   deleteArticleFile,
@@ -16,6 +14,8 @@ import {
 } from "../../lib/api/articles";
 import { Modal } from "../Modal";
 import { BBCodeEditor } from "../../components/BBCodeEditor";
+import { createErrorMessages } from "../shared/errors";
+import { useAccessToken } from "../shared/hooks/useAccessToken";
 
 // Backend (ArticleConfiguration, AddFileAttachmentCommandHandler) limitləri
 const TITLE_MAX = 500;
@@ -23,21 +23,9 @@ const SUMMARY_MAX = 1000;
 const FILE_MAX_BYTES = 20 * 1024 * 1024;
 
 type PendingFile = { file: File };
-
-function errorMessage(err: unknown) {
-  if (err instanceof ApiError) {
-    if (err.status === 401 || err.status === 403) return "Bu əməliyyat üçün icazəniz yoxdur.";
-    try {
-      const body = JSON.parse(err.message) as { error?: string };
-      if (body.error) return body.error;
-    } catch {
-      /* mətn JSON deyil */
-    }
-    return `Backend xətası (${err.status}): ${err.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
+const errorMessage = createErrorMessages({
+  parseJsonBody: true,
+});
 export function ArticleFormModal({
   article,
   onClose,
@@ -48,7 +36,7 @@ export function ArticleFormModal({
   onClose: () => void;
   onSaved: () => void;
 }) {
-  const auth = useAuth();
+  const authToken = useAccessToken();
   const [title, setTitle] = useState(article?.title ?? "");
   const [summary, setSummary] = useState(article?.summary ?? "");
   const [content, setContent] = useState(article?.content ?? "");
@@ -62,8 +50,8 @@ export function ArticleFormModal({
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
-  if (auth.status !== "authenticated") return null;
-  const accessToken = auth.accessToken;
+  if (!authToken) return null;
+  const accessToken = authToken;
   const articleId = article?.id ?? createdId;
   const isNew = article === null;
   const valid = title.trim() && summary.trim() && content.trim();

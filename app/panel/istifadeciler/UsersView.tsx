@@ -2,7 +2,6 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { useAuth } from "../../lib/auth/AuthContext";
-import { ApiError } from "../../lib/api/client";
 import {
   assignRolesToUser,
   deleteUser,
@@ -17,19 +16,15 @@ import {
   type UserSummary,
 } from "../../lib/api/identity";
 import { Modal } from "../Modal";
+import { createErrorMessages } from "../shared/errors";
+import { Pagination } from "../shared/ui/Pagination";
+import { FormActions } from "../shared/ui/FormActions";
+import { TableActions } from "../shared/ui/TableActions";
 
 const PAGE_SIZE = 10;
-
-function errorMessage(err: unknown) {
-  if (err instanceof ApiError) {
-    if (err.status === 401 || err.status === 403) {
-      return "Bu əməliyyat üçün icazəniz yoxdur (401/403).";
-    }
-    return `Backend xətası (${err.status}): ${err.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
+const errorMessage = createErrorMessages({
+  denied: "Bu əməliyyat üçün icazəniz yoxdur (401/403).",
+});
 export function UsersView() {
   const auth = useAuth();
   const [searchTerm, setSearchTerm] = useState("");
@@ -131,7 +126,7 @@ export function UsersView() {
                     <span className="panel-role-tag">{user.status}</span>
                   </td>
                   <td>
-                    <div className="data-table-actions">
+                    <TableActions>
                       <button
                         type="button"
                         className="panel-btn panel-btn-sm"
@@ -153,35 +148,13 @@ export function UsersView() {
                       >
                         Sil
                       </button>
-                    </div>
+                    </TableActions>
                   </td>
                 </tr>
               ))}
             </tbody>
           </table>
-          <div className="panel-pagination">
-            <span>
-              Cəmi {result.totalCount} istifadəçi — səhifə {result.pageNumber}/{totalPages}
-            </span>
-            <div style={{ display: "flex", gap: 8 }}>
-              <button
-                type="button"
-                className="panel-btn panel-btn-sm"
-                disabled={pageNumber <= 1}
-                onClick={() => setPageNumber((p) => Math.max(1, p - 1))}
-              >
-                Əvvəlki
-              </button>
-              <button
-                type="button"
-                className="panel-btn panel-btn-sm"
-                disabled={pageNumber >= totalPages}
-                onClick={() => setPageNumber((p) => p + 1)}
-              >
-                Növbəti
-              </button>
-            </div>
-          </div>
+          <Pagination page={pageNumber} pageCount={totalPages} onChange={setPageNumber} label={<>Cəmi {result.totalCount} istifadəçi — səhifə {result.pageNumber}/{totalPages}</>} />
         </div>
       )}
 
@@ -339,14 +312,7 @@ function UserFormModal({
             />
           </div>
         )}
-        <div className="form-actions">
-          <button type="button" className="panel-btn" onClick={onClose}>
-            Ləğv et
-          </button>
-          <button type="submit" className="panel-btn panel-btn-primary" disabled={saving}>
-            {saving ? "Saxlanılır…" : "Saxla"}
-          </button>
-        </div>
+        <FormActions onCancel={onClose} saving={saving} submitLabel="Saxla" />
       </form>
     </Modal>
   );

@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { useAuth } from "../../lib/auth/AuthContext";
 import { QueryComparisonType } from "../../lib/api/buildings";
 import {
   searchEmployees,
@@ -13,18 +12,19 @@ import {
 } from "../../lib/api/hr";
 import { SearchableSelect } from "../SearchableSelect";
 import { fullName, hrErrorMessage } from "./shared";
+import { useAccessToken } from "../shared/hooks/useAccessToken";
 
 const PICKER_PAGE_SIZE = 200;
 
 function useLoaded<T>(load: (token: string) => Promise<T[]>) {
-  const auth = useAuth();
+  const authToken = useAccessToken();
   const [items, setItems] = useState<T[] | null>(null);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    if (auth.status !== "authenticated") return;
+    if (!authToken) return;
     let cancelled = false;
-    load(auth.accessToken)
+    load(authToken)
       .then((res) => !cancelled && setItems(res))
       .catch((err) => !cancelled && setError(hrErrorMessage(err)));
     return () => {
@@ -32,7 +32,7 @@ function useLoaded<T>(load: (token: string) => Promise<T[]>) {
     };
     // `load` is a stable module-level function per picker
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [auth]);
+  }, [authToken]);
 
   return { items, error };
 }

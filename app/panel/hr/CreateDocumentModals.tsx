@@ -13,6 +13,7 @@ import { Modal } from "../Modal";
 import { DynamicForm, buildBody, missingRequired, type FieldSpec, type FormValues } from "./DynamicForm";
 import { APPLICATION_FIELDS, DIRECT_ORDER_FIELDS } from "./documentConfig";
 import { hrErrorMessage } from "./shared";
+import { FormActions } from "../shared/ui/FormActions";
 
 const APPLICATION_KEYS = Object.keys(APPLICATION_KINDS) as ApplicationKind[];
 const DIRECT_KEYS = Object.keys(DIRECT_ORDER_FIELDS) as DirectOrderKind[];
@@ -118,14 +119,7 @@ export function CreateApplicationModal({
 
         {warning && <p className="form-warning" style={{ backgroundColor: "#fff3cd", color: "#856404", padding: "0.75rem", borderRadius: "0.25rem", marginBottom: "1rem" }}>{warning}</p>}
         {error && <p className="form-error">{error}</p>}
-        <div className="form-actions">
-          <button type="button" className="panel-btn" onClick={onClose}>
-            Ləğv et
-          </button>
-          <button type="submit" className="panel-btn panel-btn-primary" disabled={saving}>
-            {saving ? "Saxlanılır…" : "Yarat"}
-          </button>
-        </div>
+        <FormActions onCancel={onClose} saving={saving} submitLabel="Yarat" />
       </form>
     </Modal>
   );
@@ -236,14 +230,7 @@ export function CreateOrderModal({
 
         {warning && <p className="form-warning" style={{ backgroundColor: "#fff3cd", color: "#856404", padding: "0.75rem", borderRadius: "0.25rem", marginBottom: "1rem" }}>{warning}</p>}
         {error && <p className="form-error">{error}</p>}
-        <div className="form-actions">
-          <button type="button" className="panel-btn" onClick={onClose}>
-            Ləğv et
-          </button>
-          <button type="submit" className="panel-btn panel-btn-primary" disabled={saving || (kind === "Bonus" && !!warning)}>
-            {saving ? "Saxlanılır…" : "Yarat"}
-          </button>
-        </div>
+        <FormActions onCancel={onClose} saving={saving} disabled={(kind === "Bonus" && !!warning)} submitLabel="Yarat" />
       </form>
     </Modal>
   );

@@ -1,11 +1,11 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { useAuth } from "../../lib/auth/AuthContext";
 import { ApiError } from "../../lib/api/client";
 import { getCompany, upsertCompany, type CompanyResponse } from "../../lib/api/payments";
 import { useIsAdmin } from "../../lib/auth/roles";
 import "./company-profile.css";
+import { useAccessToken } from "../shared/hooks/useAccessToken";
 
 /** Backend-in {"error": "...", "code": "..."} cavabından oxunaqlı mətn və kod çıxarır. */
 function parseApiError(err: unknown): { message: string; code?: string } {
@@ -23,7 +23,7 @@ function parseApiError(err: unknown): { message: string; code?: string } {
 }
 
 export function CompanyProfileView() {
-  const auth = useAuth();
+  const authToken = useAccessToken();
   const canManage = useIsAdmin();
   const [loaded, setLoaded] = useState(false);
   // "Company.NotFound" — profil hələ qurulmayıb; bu, əsl xəta deyil, yaratma formasını göstərmək üçün siqnaldır.
@@ -42,8 +42,8 @@ export function CompanyProfileView() {
   const [snapshot, setSnapshot] = useState({ name: "", director: "", address: "", email: "info@mtk.az", phone: "", workHours: "" });
 
   useEffect(() => {
-    if (auth.status !== "authenticated") return;
-    getCompany(auth.accessToken)
+    if (!authToken) return;
+    getCompany(authToken)
       .then((c) => {
         setName(c.name);
         setDirector(c.director ?? "");
@@ -65,10 +65,10 @@ export function CompanyProfileView() {
         }
       })
       .finally(() => setLoaded(true));
-  }, [auth]);
+  }, [authToken]);
 
-  if (auth.status !== "authenticated") return null;
-  const accessToken = auth.accessToken;
+  if (!authToken) return null;
+  const accessToken = authToken;
   const isNew = notFound;
 
   async function handleSubmit(e: React.FormEvent) {

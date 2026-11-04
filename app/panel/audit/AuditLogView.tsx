@@ -1,8 +1,6 @@
 "use client";
 
 import { Fragment, useEffect, useState } from "react";
-import { useAuth } from "../../lib/auth/AuthContext";
-import { ApiError } from "../../lib/api/client";
 import {
   AUDIT_ACTIONS,
   AUDIT_ENTITY_TYPES,
@@ -16,21 +14,16 @@ import {
 
 import { AuditDiff } from "./AuditDiff";
 import { DateInput } from "../../components/DateInput";
+import { createErrorMessages } from "../shared/errors";
+import { Pagination } from "../shared/ui/Pagination";
+import { useAccessToken } from "../shared/hooks/useAccessToken";
 
 const PAGE_SIZE = 20;
-
-function errorMessage(err: unknown) {
-  if (err instanceof ApiError) {
-    if (err.status === 401 || err.status === 403) {
-      return "Bu əməliyyat üçün icazəniz yoxdur (401/403).";
-    }
-    return `Backend xətası (${err.status}): ${err.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
+const errorMessage = createErrorMessages({
+  denied: "Bu əməliyyat üçün icazəniz yoxdur (401/403).",
+});
 export function AuditLogView() {
-  const auth = useAuth();
+  const authToken = useAccessToken();
   const [module, setModule] = useState<AuditModuleKey>(AUDIT_MODULES[0].key);
   const [entityType, setEntityType] = useState("");
   const [action, setAction] = useState("");
@@ -42,9 +35,9 @@ export function AuditLogView() {
   const [expandedId, setExpandedId] = useState<string | null>(null);
 
   useEffect(() => {
-    if (auth.status !== "authenticated") return;
+    if (!authToken) return;
     let cancelled = false;
-    searchModuleAuditLogs(auth.accessToken, module, {
+    searchModuleAuditLogs(authToken, module, {
       entityType: entityType || undefined,
       action: action || undefined,
       dateFrom: dateFrom ? new Date(dateFrom).toISOString() : undefined,
@@ -66,9 +59,9 @@ export function AuditLogView() {
     return () => {
       cancelled = true;
     };
-  }, [auth, module, entityType, action, dateFrom, dateTo, pageNumber]);
+  }, [authToken, module, entityType, action, dateFrom, dateTo, pageNumber]);
 
-  if (auth.status !== "authenticated") return null;
+  if (!authToken) return null;
 
   const totalPages = result ? Math.max(1, Math.ceil(result.totalCount / result.pageSize)) : 1;
   const resetPage = () => {
@@ -201,29 +194,7 @@ export function AuditLogView() {
               })}
             </tbody>
           </table>
-          <div className="panel-pagination">
-            <span>
-              Cəmi {result.totalCount} qeyd — səhifə {result.page}/{totalPages}
-            </span>
-            <div style={{ display: "flex", gap: 8 }}>
-              <button
-                type="button"
-                className="panel-btn panel-btn-sm"
-                disabled={pageNumber <= 1}
-                onClick={() => setPageNumber((p) => Math.max(1, p - 1))}
-              >
-                Əvvəlki
-              </button>
-              <button
-                type="button"
-                className="panel-btn panel-btn-sm"
-                disabled={pageNumber >= totalPages}
-                onClick={() => setPageNumber((p) => p + 1)}
-              >
-                Növbəti
-              </button>
-            </div>
-          </div>
+          <Pagination page={pageNumber} pageCount={totalPages} onChange={setPageNumber} label={<>Cəmi {result.totalCount} qeyd — səhifə {result.page}/{totalPages}</>} />
         </div>
       )}
     </div>

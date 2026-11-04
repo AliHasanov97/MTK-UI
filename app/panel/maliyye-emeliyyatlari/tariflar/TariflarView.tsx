@@ -1,9 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
-import { useAuth } from "../../../lib/auth/AuthContext";
 import { useCanDoEverything } from "../../../lib/auth/roles";
-import { ApiError } from "../../../lib/api/client";
 import { GARAGE_TYPE_LABELS, type GarageTypeKey } from "../../../lib/api/garages";
 import {
   RATE_TYPE_LABELS,
@@ -14,22 +12,16 @@ import {
   type RateTypeKey,
 } from "../../../lib/api/payments";
 import { Modal } from "../../Modal";
-import { useCreatedByMap } from "../../binalar/finance";
+import { useCreatedByMap } from "../../shared/finance";
 import { DateInput } from "../../../components/DateInput";
+import { errorMessage } from "../../shared/errors";
+import { useAccessToken } from "../../shared/hooks/useAccessToken";
+import { FormActions } from "../../shared/ui/FormActions";
 
 // Manual is a snapshot-only marker used for one-off charges (see Charge.RateType) —
 // it isn't a subscribable rate an admin configures, so it's left out of the form.
 const CREATABLE_RATE_TYPES: RateTypeKey[] = ["PerSquareMeter", "FixedGarage"];
 const GARAGE_TYPES: GarageTypeKey[] = ["OpenParking", "CoveredGarage", "Storage"];
-
-function errorMessage(err: unknown) {
-  if (err instanceof ApiError) {
-    if (err.status === 401 || err.status === 403) return "Bu əməliyyat üçün icazəniz yoxdur.";
-    return `Backend xətası (${err.status}): ${err.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
 function garageTypeLabel(rate: RateResponse): string {
   if (rate.garageType === null) return "Bütün növlər (defolt)";
   return GARAGE_TYPE_LABELS[GARAGE_TYPES[rate.garageType]] ?? "—";
@@ -134,28 +126,28 @@ function RateCard({ group, createdBy }: { group: RateGroup; createdBy: Record<st
 }
 
 export function TariflarView() {
-  const auth = useAuth();
+  const authToken = useAccessToken();
   const canManage = useCanDoEverything();
   const [rates, setRates] = useState<RateResponse[]>([]);
   const [error, setError] = useState<string | null>(null);
   const [showCreate, setShowCreate] = useState(false);
-  const createdBy = useCreatedByMap(auth.status === "authenticated" ? auth.accessToken : "", "Rate");
+  const createdBy = useCreatedByMap(!!authToken ? authToken : "", "Rate");
 
   const load = useCallback(() => {
-    if (auth.status !== "authenticated") return;
-    getCurrentRates(auth.accessToken)
+    if (!authToken) return;
+    getCurrentRates(authToken)
       .then((res) => {
         setRates(res);
         setError(null);
       })
       .catch((err) => setError(errorMessage(err)));
-  }, [auth]);
+  }, [authToken]);
 
   useEffect(() => {
     load();
   }, [load]);
 
-  if (auth.status !== "authenticated") return null;
+  if (!authToken) return null;
 
   const groups = groupRates(rates);
 
@@ -181,7 +173,7 @@ export function TariflarView() {
       {showCreate && (
         <Modal title="Yeni tarif" onClose={() => setShowCreate(false)}>
           <CreateRateForm
-            accessToken={auth.accessToken}
+            accessToken={authToken}
             onCancel={() => setShowCreate(false)}
             onSaved={() => {
               setShowCreate(false);
@@ -309,14 +301,7 @@ function CreateRateForm({
         <label htmlFor="rate-description">Təsvir</label>
         <input id="rate-description" value={description} onChange={(e) => setDescription(e.target.value)} />
       </div>
-      <div className="form-actions">
-        <button type="button" className="panel-btn" onClick={onCancel}>
-          Ləğv et
-        </button>
-        <button type="submit" className="panel-btn panel-btn-primary" disabled={saving}>
-          {saving ? "Saxlanılır…" : "Tarif yarat"}
-        </button>
-      </div>
+      <FormActions onCancel={onCancel} saving={saving} submitLabel="Tarif yarat" />
     </form>
   );
 }

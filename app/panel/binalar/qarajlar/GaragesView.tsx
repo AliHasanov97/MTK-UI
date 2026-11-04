@@ -4,7 +4,6 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useAuth } from "../../../lib/auth/AuthContext";
 import { useCanDoEverything } from "../../../lib/auth/roles";
-import { ApiError } from "../../../lib/api/client";
 import { QueryComparisonType, SortDirection, type QueryFilter } from "../../../lib/api/buildings";
 import type { OwnerListItem } from "../../../lib/api/owners";
 import {
@@ -18,17 +17,14 @@ import { ColumnFilter, SortIcon } from "../../ColumnFilter";
 import { FilterChip, MobileFilterBar } from "../../MobileFilterBar";
 import { Modal } from "../../Modal";
 import { OwnerPicker } from "../OwnerPicker";
+import { createErrorMessages } from "../../shared/errors";
+import { Pagination } from "../../shared/ui/Pagination";
+import { useDebouncedValue } from "../../shared/hooks/useDebouncedValue";
+import { FormActions } from "../../shared/ui/FormActions";
 
-function errorMessage(err: unknown) {
-  if (err instanceof ApiError) {
-    if (err.status === 401 || err.status === 403) {
-      return "Giriş rədd edildi (401/403).";
-    }
-    return `Backend xətası (${err.status}): ${err.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
+const errorMessage = createErrorMessages({
+  denied: "Giriş rədd edildi (401/403).",
+});
 // Owner is left out on purpose: Owner.FullName is a computed C# property
 // (FirstName + " " + LastName), not a mapped column, so EF can't translate
 // an ORDER BY on it — the same limitation apartments' Sahibi sort has.
@@ -55,17 +51,13 @@ export function GaragesView() {
   const [totalCount, setTotalCount] = useState(0);
   const [error, setError] = useState<string | null>(null);
   const [searchInput, setSearchInput] = useState("");
-  const [searchTerm, setSearchTerm] = useState("");
   const [sort, setSort] = useState<SortState>(null);
   const [typeFilter, setTypeFilter] = useState<string[]>([]);
   const [pageNumber, setPageNumber] = useState(1);
   const [showCreate, setShowCreate] = useState(false);
   const [reloadKey, setReloadKey] = useState(0);
 
-  useEffect(() => {
-    const timer = setTimeout(() => setSearchTerm(searchInput.trim()), 350);
-    return () => clearTimeout(timer);
-  }, [searchInput]);
+  const searchTerm = useDebouncedValue(searchInput.trim(), 350);
 
   const filterSignature = JSON.stringify([searchTerm, sort, typeFilter]);
   const [prevFilterSignature, setPrevFilterSignature] = useState(filterSignature);
@@ -205,29 +197,7 @@ export function GaragesView() {
             ))}
           </tbody>
         </table>
-        <div className="panel-pagination">
-          <span>
-            Cəmi {totalCount} qaraj — səhifə {pageNumber}/{pageCount}
-          </span>
-          <div style={{ display: "flex", gap: 8 }}>
-            <button
-              type="button"
-              className="panel-btn panel-btn-sm"
-              disabled={pageNumber <= 1}
-              onClick={() => setPageNumber((p) => Math.max(1, p - 1))}
-            >
-              Əvvəlki
-            </button>
-            <button
-              type="button"
-              className="panel-btn panel-btn-sm"
-              disabled={pageNumber >= pageCount}
-              onClick={() => setPageNumber((p) => p + 1)}
-            >
-              Növbəti
-            </button>
-          </div>
-        </div>
+        <Pagination page={pageNumber} pageCount={pageCount} onChange={setPageNumber} label={<>Cəmi {totalCount} qaraj — səhifə {pageNumber}/{pageCount}</>} />
       </div>
 
       {showCreate && (
@@ -308,14 +278,7 @@ function CreateGarageModal({ onClose, onSaved }: { onClose: () => void; onSaved:
           <input id="garage-description" value={description} onChange={(e) => setDescription(e.target.value)} />
         </div>
         <OwnerPicker selected={owner} onSelect={setOwner} label="Sahib (istəyə bağlı)" />
-        <div className="form-actions">
-          <button type="button" className="panel-btn" onClick={onClose}>
-            Ləğv et
-          </button>
-          <button type="submit" className="panel-btn panel-btn-primary" disabled={saving}>
-            {saving ? "Saxlanılır…" : "Yarat"}
-          </button>
-        </div>
+        <FormActions onCancel={onClose} saving={saving} submitLabel="Yarat" />
       </form>
     </Modal>
   );

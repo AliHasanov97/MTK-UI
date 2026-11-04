@@ -2,8 +2,8 @@
 
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { useAuth } from "../../lib/auth/AuthContext";
 import { searchApartments, type Apartment } from "../../lib/api/buildings";
+import { useAccessToken } from "../shared/hooks/useAccessToken";
 
 // Mirrors OwnerPicker.tsx — same portal-to-body positioning (so a modal's own
 // max-height/overflow-y:auto can't clip the results panel).
@@ -16,7 +16,7 @@ export function ApartmentPicker({
   onSelect: (apartment: Apartment | null) => void;
   label?: string;
 }) {
-  const auth = useAuth();
+  const authToken = useAccessToken();
   const [query, setQuery] = useState("");
   const [results, setResults] = useState<Apartment[]>([]);
   const [open, setOpen] = useState(false);
@@ -25,19 +25,19 @@ export function ApartmentPicker({
   const panelRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    if (auth.status !== "authenticated") return;
+    if (!authToken) return;
     const timer = setTimeout(() => {
       const trimmed = query.trim();
       if (!trimmed) {
         setResults([]);
         return;
       }
-      searchApartments(auth.accessToken, { searchTerm: trimmed, pageSize: 8 })
+      searchApartments(authToken, { searchTerm: trimmed, pageSize: 8 })
         .then((res) => setResults(res.items))
         .catch(() => setResults([]));
     }, 300);
     return () => clearTimeout(timer);
-  }, [auth, query]);
+  }, [authToken, query]);
 
   useEffect(() => {
     if (!open) return;

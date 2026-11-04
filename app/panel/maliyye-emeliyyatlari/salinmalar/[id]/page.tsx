@@ -1,6 +1,6 @@
-import Link from "next/link";
 import { RequireRole } from "../../../../components/auth/RequireRole";
 import { ROLES } from "../../../../lib/auth/roleConstants";
+import { PageHeader } from "../../../shared/ui/PageHeader";
 import { SalinmaDetailView } from "./SalinmaDetailView";
 
 export default async function SalinmaDetailPage({
@@ -13,15 +13,12 @@ export default async function SalinmaDetailPage({
   return (
     <RequireRole allowed={[ROLES.ADMIN, ROLES.BUILDING_MANAGER, ROLES.ACCOUNTANT]}>
       <div className="panel-page">
-        <div className="panel-page-head">
-          <div>
-            <Link className="owner-link" href="/panel/maliyye-emeliyyatlari/salinmalar">
-              ← Salınmalara qayıt
-            </Link>
-            <h1>Satınalma detalları</h1>
-            <p className="panel-page-lead">Satınalma, tədarükçü və mal sətirləri üzrə məlumat.</p>
-          </div>
-        </div>
+        <PageHeader
+          title="Satınalma detalları"
+          back={{ href: "/panel/maliyye-emeliyyatlari/salinmalar", label: "← Salınmalara qayıt" }}
+        >
+          Satınalma, tədarükçü və mal sətirləri üzrə məlumat.
+        </PageHeader>
         <SalinmaDetailView purchaseId={id} />
       </div>
     </RequireRole>

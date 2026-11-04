@@ -25,6 +25,9 @@ import { Modal } from "../../Modal";
 import { DateInput } from "../../../components/DateInput";
 import { errorMessage, formatQuantity } from "../shared";
 import { MovementView } from "../MovementView";
+import { Pagination } from "../../shared/ui/Pagination";
+import { useDebouncedValue } from "../../shared/hooks/useDebouncedValue";
+import { TableActions } from "../../shared/ui/TableActions";
 
 const PAGE_SIZE = 12;
 
@@ -39,15 +42,11 @@ export function CixarislarView() {
   const [totalCount, setTotalCount] = useState(0);
   const [error, setError] = useState<string | null>(null);
   const [searchInput, setSearchInput] = useState("");
-  const [searchTerm, setSearchTerm] = useState("");
   const [pageNumber, setPageNumber] = useState(1);
   const [reloadKey, setReloadKey] = useState(0);
   const [createOpen, setCreateOpen] = useState(false);
 
-  useEffect(() => {
-    const timer = setTimeout(() => setSearchTerm(searchInput.trim()), 350);
-    return () => clearTimeout(timer);
-  }, [searchInput]);
+  const searchTerm = useDebouncedValue(searchInput.trim(), 350);
 
   const filterSignature = JSON.stringify(searchTerm);
   const [prevFilterSignature, setPrevFilterSignature] = useState(filterSignature);
@@ -173,39 +172,17 @@ export function CixarislarView() {
                       <td className="vendor-amount">{issue.lineCount}</td>
                       <td className="ledger-cell-note">{issue.note || "—"}</td>
                       <td>
-                        <div className="data-table-actions">
+                        <TableActions>
                           <Link className="panel-btn panel-btn-sm" href={`/panel/inventar/cixarislar/${issue.id}`}>
                             Detal
                           </Link>
-                        </div>
+                        </TableActions>
                       </td>
                     </tr>
                   ))}
                 </tbody>
               </table>
-              <div className="panel-pagination">
-                <span>
-                  Cəmi {totalCount} sənəd — səhifə {pageNumber}/{pageCount}
-                </span>
-                <div style={{ display: "flex", gap: 8 }}>
-                  <button
-                    type="button"
-                    className="panel-btn panel-btn-sm"
-                    disabled={pageNumber <= 1}
-                    onClick={() => setPageNumber((page) => Math.max(1, page - 1))}
-                  >
-                    Əvvəlki
-                  </button>
-                  <button
-                    type="button"
-                    className="panel-btn panel-btn-sm"
-                    disabled={pageNumber >= pageCount}
-                    onClick={() => setPageNumber((page) => page + 1)}
-                  >
-                    Növbəti
-                  </button>
-                </div>
-              </div>
+              <Pagination page={pageNumber} pageCount={pageCount} onChange={setPageNumber} label={<>Cəmi {totalCount} sənəd — səhifə {pageNumber}/{pageCount}</>} />
             </div>
           )}
         </>

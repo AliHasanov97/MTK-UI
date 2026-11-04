@@ -3,7 +3,6 @@
 import { useCallback, useEffect, useState } from "react";
 import { useAuth } from "../../../lib/auth/AuthContext";
 import { useCanDoEverything } from "../../../lib/auth/roles";
-import { ApiError } from "../../../lib/api/client";
 import { QueryComparisonType, type QueryFilter } from "../../../lib/api/buildings";
 import { createTransaction, createOneTimeServiceExpense } from "../../../lib/api/payments";
 import { uploadFileAttachment } from "../../../lib/api/fileAttachments";
@@ -16,6 +15,8 @@ import {
 } from "../../../lib/api/contracts";
 import { searchVendors, type VendorListResult } from "../../../lib/api/vendors";
 import { SearchableSelect } from "../../SearchableSelect";
+import { errorMessage } from "../../shared/errors";
+import { PageHeader } from "../../shared/ui/PageHeader";
 
 // Recurring costs that already have a vendor/contract behind them (AzərIşıq,
 // Sukanal, Azəriqaz subscriptions, etc.) should go through Tədarükçülər instead —
@@ -40,15 +41,6 @@ const EXPENSE_CATEGORIES = [
 ] as const;
 
 const OTHER_CATEGORY = "Digər";
-
-function errorMessage(err: unknown) {
-  if (err instanceof ApiError) {
-    if (err.status === 401 || err.status === 403) return "Bu əməliyyat üçün icazəniz yoxdur.";
-    return `Backend xətası (${err.status}): ${err.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
 type Mode = "contract" | "freeform";
 
 export function XerclerView() {
@@ -57,16 +49,11 @@ export function XerclerView() {
 
   return (
     <div className="panel-page">
-      <div className="panel-page-head">
-        <div>
-          <h1>Xərclərin daxil edilməsi</h1>
-          <p className="panel-page-lead">
-            {mode === "contract"
-              ? "Tədarükçünün müqaviləsindəki birdəfəlik xidmətə görə xərc daxil edin — borc və ödəniş avtomatik bağlanır, tədarükçü balansında görünür."
-              : "Heç bir müqaviləyə/tədarükçüyə bağlı olmayan kiçik, gözlənilməz xərclər burada qeydə alınır. Təkrarlanan xərclər üçün Tədarükçülər bölməsindən müqavilə yaradın."}
-          </p>
-        </div>
-      </div>
+      <PageHeader title="Xərclərin daxil edilməsi">
+        {mode === "contract"
+          ? "Tədarükçünün müqaviləsindəki birdəfəlik xidmətə görə xərc daxil edin — borc və ödəniş avtomatik bağlanır, tədarükçü balansında görünür."
+          : "Heç bir müqaviləyə/tədarükçüyə bağlı olmayan kiçik, gözlənilməz xərclər burada qeydə alınır. Təkrarlanan xərclər üçün Tədarükçülər bölməsindən müqavilə yaradın."}
+      </PageHeader>
 
       {!canManage ? (
         <p className="panel-page-lead">

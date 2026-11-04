@@ -1,8 +1,6 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { useAuth } from "../../lib/auth/AuthContext";
-import { ApiError, saveBlobAsFile } from "../../lib/api/client";
 import { SortDirection } from "../../lib/api/buildings";
 import {
   exportMonthlyReportPdf,
@@ -13,6 +11,10 @@ import {
   type TransactionResponse,
 } from "../../lib/api/payments";
 import { DateInput } from "../../components/DateInput";
+import { errorMessage } from "../shared/errors";
+import { formatMoney } from "../shared/format";
+import { saveBlobAsFile } from "../../lib/api/client";
+import { useAccessToken } from "../shared/hooks/useAccessToken";
 
 // One big pull, aggregated client-side — same "whole ledger" pattern as
 // Tranzaksiyalar/Borclar. "Əvvəlki balans" needs the full history before the
@@ -30,16 +32,6 @@ const AZ_MONTHS_FULL = [
 // collection this month" means (as opposed to a manually entered other income).
 const RESIDENT_PAYMENT_CATEGORY = "Sakin ödənişi";
 
-function errorMessage(err: unknown) {
-  if (err instanceof ApiError) {
-    if (err.status === 401 || err.status === 403) return "Bu əməliyyat üçün icazəniz yoxdur.";
-    return `Backend xətası (${err.status}): ${err.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
-const money = new Intl.NumberFormat("az-AZ", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-const formatMoney = (n: number) => `${money.format(n)} ₼`;
 
 const CURRENT_YEAR = new Date().getFullYear();
 const CURRENT_MONTH = new Date().getMonth() + 1;
@@ -47,7 +39,7 @@ const CURRENT_MONTH = new Date().getMonth() + 1;
 type ExpenseRow = { id: string; category: string; description: string; amount: number };
 
 export function UmumiHesabatView() {
-  const auth = useAuth();
+  const authToken = useAccessToken();
   const [transactions, setTransactions] = useState<TransactionResponse[] | null>(null);
   const [companyBalance, setCompanyBalance] = useState<CompanyBalanceResponse | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -56,13 +48,13 @@ export function UmumiHesabatView() {
   const [month, setMonth] = useState(CURRENT_MONTH);
 
   const load = useCallback(() => {
-    if (auth.status !== "authenticated") return;
+    if (!authToken) return;
     Promise.all([
-      searchTransactions(auth.accessToken, {
+      searchTransactions(authToken, {
         sortCriteria: { columnName: "TransactionDate", direction: SortDirection.Ascending },
         pageSize: FETCH_SIZE,
       }),
-      getCompanyBalance(auth.accessToken),
+      getCompanyBalance(authToken),
     ])
       .then(([transactionsRes, balanceRes]) => {
         setTransactions(transactionsRes.transactions);
@@ -70,7 +62,7 @@ export function UmumiHesabatView() {
         setError(null);
       })
       .catch((err) => setError(errorMessage(err)));
-  }, [auth]);
+  }, [authToken]);
 
   useEffect(() => {
     load();
@@ -116,7 +108,7 @@ export function UmumiHesabatView() {
     return { collected, otherIncome, previousBalance, expenseRows, totalExpense, monthlyIncome, monthlyBalance, finalBalance };
   }, [transactions, monthStartMs, monthEndMs]);
 
-  if (auth.status !== "authenticated") return null;
+  if (!authToken) return null;
 
   const loading = !transactions;
 
@@ -147,11 +139,11 @@ export function UmumiHesabatView() {
 
   const periodValue = `${year}-${String(month).padStart(2, "0")}`;
   async function handleExportPdf() {
-    if (auth.status !== "authenticated") return;
+    if (!authToken) return;
     setExporting(true);
     setError(null);
     try {
-      const { blob, fileName } = await exportMonthlyReportPdf(auth.accessToken, year, month);
+      const { blob, fileName } = await exportMonthlyReportPdf(authToken, year, month);
       saveBlobAsFile(blob, fileName);
     } catch (err) {
       setError(errorMessage(err));

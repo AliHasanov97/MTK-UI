@@ -4,7 +4,7 @@ import { StatusPage } from "./components/StatusPage";
 import { BackButton } from "./components/BackButton";
 import { getCompanyName } from "./lib/api/company";
 
-export const metadata: Metadata = { title: "Səhifə tapılmadı" };
+export const metadata: Metadata = { title: "Səhifə tapılmadı", robots: { index: false, follow: false } };
 
 export default async function NotFound() {
   const name = await getCompanyName();

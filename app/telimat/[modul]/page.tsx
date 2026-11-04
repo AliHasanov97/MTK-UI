@@ -7,6 +7,7 @@ import { LoginButton } from "../../components/LoginButton";
 import { GuideVideoPlayer } from "../../components/GuideVideoPlayer";
 import { getGuide, guides } from "../../guides";
 import { ROLE_LABELS } from "../../lib/auth/roleConstants";
+import { pageMetadata } from "../../lib/seo";
 import { formatVideoTime, getGuideVideo } from "../../video";
 
 type Props = { params: Promise<{ modul: string }> };
@@ -17,7 +18,13 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const guide = getGuide((await params).modul);
-  return { title: guide ? `${guide.title} — təlimat` : "Təlimat" };
+  if (!guide) return { title: "Təlimat", robots: { index: false, follow: false } };
+
+  return pageMetadata({
+    title: `${guide.title} — təlimat`,
+    description: guide.summary,
+    path: `/telimat/${guide.slug}`,
+  });
 }
 
 export default async function GuidePage({ params }: Props) {

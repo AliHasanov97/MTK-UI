@@ -1,11 +1,12 @@
 "use client";
 
 import { useState } from "react";
-import { useAuth } from "../../../lib/auth/AuthContext";
 import { useCanDoEverything } from "../../../lib/auth/roles";
-import { ApiError } from "../../../lib/api/client";
 import { createTransaction } from "../../../lib/api/payments";
 import { uploadFileAttachment } from "../../../lib/api/fileAttachments";
+import { errorMessage } from "../../shared/errors";
+import { useAccessToken } from "../../shared/hooks/useAccessToken";
+import { PageHeader } from "../../shared/ui/PageHeader";
 
 // Resident apartment/garage charges already post income automatically through
 // the payment flow (Ödənişlərin daxil edilməsi) — this list is for income that
@@ -22,17 +23,8 @@ const INCOME_CATEGORIES = [
 ] as const;
 
 const OTHER_CATEGORY = "Digər";
-
-function errorMessage(err: unknown) {
-  if (err instanceof ApiError) {
-    if (err.status === 401 || err.status === 403) return "Bu əməliyyat üçün icazəniz yoxdur.";
-    return `Backend xətası (${err.status}): ${err.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
 export function ElaveGelirlerView() {
-  const auth = useAuth();
+  const authToken = useAccessToken();
   const canManage = useCanDoEverything();
 
   const [category, setCategory] = useState<string>(INCOME_CATEGORIES[0]);
@@ -44,11 +36,11 @@ export function ElaveGelirlerView() {
   const [saving, setSaving] = useState(false);
   const [savedMessage, setSavedMessage] = useState<string | null>(null);
 
-  if (auth.status !== "authenticated") return null;
+  if (!authToken) return null;
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
-    if (auth.status !== "authenticated") return;
+    if (!authToken) return;
 
     const finalCategory = category === OTHER_CATEGORY ? customCategory.trim() : category;
     if (!finalCategory) {
@@ -65,7 +57,7 @@ export function ElaveGelirlerView() {
     setFormError(null);
     setSavedMessage(null);
     try {
-      const transactionId = await createTransaction(auth.accessToken, {
+      const transactionId = await createTransaction(authToken, {
         direction: "Income",
         category: finalCategory,
         amount: numericAmount,
@@ -74,7 +66,7 @@ export function ElaveGelirlerView() {
       if (file) {
         // Best-effort: the income is already recorded, so a failed upload here
         // shouldn't read as if the whole entry failed.
-        await uploadFileAttachment(auth.accessToken, file, { transactionId }).catch(() => {});
+        await uploadFileAttachment(authToken, file, { transactionId }).catch(() => {});
       }
       setSavedMessage(`${finalCategory} — ${numericAmount.toFixed(2)} ₼ qeydə alındı.`);
       setAmount("");
@@ -90,16 +82,11 @@ export function ElaveGelirlerView() {
 
   return (
     <div className="panel-page">
-      <div className="panel-page-head">
-        <div>
-          <h1>Əlavə gəlirlərin daxil edilməsi</h1>
-          <p className="panel-page-lead">
-            Sakinlərin mənzil/qaraj haqqı ödənişləri avtomatik qeydə alınır (Ödənişlərin daxil edilməsi bölməsi).
-            Bununla əlaqəsi olmayan əlavə gəlirlər (icarə, cərimə, faiz və s.) burada qeydə alınır. Qeydə alınmış
-            gəlirləri Tranzaksiyalar bölməsində görə bilərsiniz.
-          </p>
-        </div>
-      </div>
+      <PageHeader title="Əlavə gəlirlərin daxil edilməsi">
+        Sakinlərin mənzil/qaraj haqqı ödənişləri avtomatik qeydə alınır (Ödənişlərin daxil edilməsi
+        bölməsi). Bununla əlaqəsi olmayan əlavə gəlirlər (icarə, cərimə, faiz və s.) burada qeydə
+        alınır. Qeydə alınmış gəlirləri Tranzaksiyalar bölməsində görə bilərsiniz.
+      </PageHeader>
 
       {!canManage ? (
         <p className="panel-page-lead">

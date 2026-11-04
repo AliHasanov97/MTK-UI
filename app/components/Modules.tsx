@@ -54,11 +54,18 @@ export function Modules({ detailed = false }: { detailed?: boolean }) {
               <h3>{m.title}</h3>
               <p>{m.text}</p>
               {detailed && (
-                <ul className="c-module-points">
-                  {m.points.map((point) => (
-                    <li key={point}>{point}</li>
-                  ))}
-                </ul>
+                <>
+                  <ul className="c-module-points">
+                    {m.points.map((point) => (
+                      <li key={point}>{point}</li>
+                    ))}
+                  </ul>
+                  {m.guideSlug && (
+                    <Link className="c-text-link c-module-link" href={`/telimat/${m.guideSlug}`}>
+                      Bu modulun təlimatı →
+                    </Link>
+                  )}
+                </>
               )}
             </article>
           ))}

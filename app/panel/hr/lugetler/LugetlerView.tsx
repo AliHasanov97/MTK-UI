@@ -20,6 +20,8 @@ import { Modal } from "../../Modal";
 import { Pagination } from "../Pagination";
 import { PAGE_SIZE, hrErrorMessage } from "../shared";
 import { useConfirm } from "../../../components/ConfirmDialog";
+import { useDebouncedValue } from "../../shared/hooks/useDebouncedValue";
+import { FormActions } from "../../shared/ui/FormActions";
 
 type Section = "jobs" | "institutions";
 
@@ -37,14 +39,10 @@ function useCatalog<T extends { id: string }>(
   const [pageCount, setPageCount] = useState(1);
   const [error, setError] = useState<string | null>(null);
   const [searchInput, setSearchInput] = useState("");
-  const [searchTerm, setSearchTerm] = useState("");
   const [pageNumber, setPageNumber] = useState(1);
   const [reloadKey, setReloadKey] = useState(0);
 
-  useEffect(() => {
-    const timer = setTimeout(() => setSearchTerm(searchInput.trim()), 350);
-    return () => clearTimeout(timer);
-  }, [searchInput]);
+  const searchTerm = useDebouncedValue(searchInput.trim(), 350);
 
   const [prevTerm, setPrevTerm] = useState(searchTerm);
   if (searchTerm !== prevTerm) {
@@ -326,14 +324,7 @@ function CatalogModal({
           </div>
         )}
         {error && <p className="form-error">{error}</p>}
-        <div className="form-actions">
-          <button type="button" className="panel-btn" onClick={onClose}>
-            Ləğv et
-          </button>
-          <button type="submit" className="panel-btn panel-btn-primary" disabled={saving || !name.trim()}>
-            {saving ? "Saxlanılır…" : "Yadda saxla"}
-          </button>
-        </div>
+        <FormActions onCancel={onClose} saving={saving} disabled={!name.trim()} submitLabel="Yadda saxla" />
       </form>
     </Modal>
   );

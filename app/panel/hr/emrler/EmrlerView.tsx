@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { useAuth } from "../../../lib/auth/AuthContext";
 import { QueryComparisonType } from "../../../lib/api/buildings";
 import {
   ORDER_KINDS,
@@ -18,12 +17,13 @@ import { CreateOrderModal } from "../CreateDocumentModals";
 import { Pagination } from "../Pagination";
 import { PAGE_SIZE, hrErrorMessage } from "../shared";
 import { EntityLink, entityHref } from "../../EntityLinks";
+import { useAccessToken } from "../../shared/hooks/useAccessToken";
 
 const ORDER_KEYS = Object.keys(ORDER_KINDS) as OrderKind[];
 const typeOptions = ORDER_KEYS.map((k) => ({ value: ORDER_KINDS[k].value as number, label: ORDER_KINDS[k].label }));
 
 export function EmrlerView() {
-  const auth = useAuth();
+  const authToken = useAccessToken();
   const [items, setItems] = useState<OrderItem[] | null>(null);
   const [totalCount, setTotalCount] = useState(0);
   const [pageCount, setPageCount] = useState(1);
@@ -41,8 +41,8 @@ export function EmrlerView() {
   }
 
   useEffect(() => {
-    if (auth.status !== "authenticated") return;
-    searchOrders(auth.accessToken, {
+    if (!authToken) return;
+    searchOrders(authToken, {
       filters:
         filterType.length > 0
           ? [{ columnName: "Type", comparison: QueryComparisonType.In, value: filterType }]
@@ -58,10 +58,10 @@ export function EmrlerView() {
         setError(null);
       })
       .catch((err) => setError(hrErrorMessage(err)));
-  }, [auth, filterType, pageNumber, reloadKey]);
+  }, [authToken, filterType, pageNumber, reloadKey]);
 
-  if (auth.status !== "authenticated") return null;
-  const accessToken = auth.accessToken;
+  if (!authToken) return null;
+  const accessToken = authToken;
 
   if (error && !items) {
     return (

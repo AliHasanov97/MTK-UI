@@ -5,8 +5,17 @@ import { PageHero } from "../components/PageHero";
 import { ArrowRightIcon, CalendarIcon } from "../components/icons";
 import { Closing } from "../components/Closing";
 import { formatArticleDate, getLatestArticles } from "../lib/api/articles";
+import { pageMetadata } from "../lib/seo";
 
-export const metadata: Metadata = { title: "Xəbərlər" };
+export function generateMetadata(): Promise<Metadata> {
+  return pageMetadata({
+    title: "Xəbərlər və elanlar",
+    description:
+      "Kooperativin son xəbərləri, elanları və rəsmi sənədləri — borc hesablamaları, iş qrafiki və digər yeniliklər.",
+    path: "/xeberler",
+  });
+}
+
 export const dynamic = "force-dynamic";
 
 export default async function NewsPage() {

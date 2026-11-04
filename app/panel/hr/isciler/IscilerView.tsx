@@ -2,7 +2,6 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { useAuth } from "../../../lib/auth/AuthContext";
 import { QueryComparisonType, SortDirection, type QueryFilter } from "../../../lib/api/buildings";
 import {
   EMPLOYEE_STATUSES,
@@ -21,6 +20,9 @@ import { PAGE_SIZE, formatDate, fullName, hrErrorMessage } from "../shared";
 import { emptyEmployeeForm } from "./EmployeeForm";
 import { EmployeeFormFields } from "./EmployeeSections";
 import { useConfirm } from "../../../components/ConfirmDialog";
+import { useDebouncedValue } from "../../shared/hooks/useDebouncedValue";
+import { useAccessToken } from "../../shared/hooks/useAccessToken";
+import { FormActions } from "../../shared/ui/FormActions";
 
 // Filtr siyahılarını doldurmaq üçün bir dəfə süzgəcsiz yüklənən işçi sayı (cədvəl öz səhifələnmiş sorğusunu işlədir)
 const FILTER_SOURCE_SIZE = 1000;
@@ -44,7 +46,7 @@ function tenure(startIso: string): string {
 }
 
 export function IscilerView() {
-  const auth = useAuth();
+  const authToken = useAccessToken();
   const confirm = useConfirm();
   const [items, setItems] = useState<EmployeeListItem[] | null>(null);
   const [source, setSource] = useState<EmployeeListItem[]>([]);
@@ -52,7 +54,6 @@ export function IscilerView() {
   const [pageCount, setPageCount] = useState(1);
   const [error, setError] = useState<string | null>(null);
   const [searchInput, setSearchInput] = useState("");
-  const [searchTerm, setSearchTerm] = useState("");
   const [employeeFilter, setEmployeeFilter] = useState<string[]>([]);
   const [finFilter, setFinFilter] = useState<string[]>([]);
   const [jobFilter, setJobFilter] = useState<string[]>([]);
@@ -67,10 +68,7 @@ export function IscilerView() {
   const [showCreate, setShowCreate] = useState(false);
   const [workingId, setWorkingId] = useState<string | null>(null);
 
-  useEffect(() => {
-    const timer = setTimeout(() => setSearchTerm(searchInput.trim()), 350);
-    return () => clearTimeout(timer);
-  }, [searchInput]);
+  const searchTerm = useDebouncedValue(searchInput.trim(), 350);
 
   // Hər hansı süzgəc / axtarış / çeşidləmə dəyişəndə cari səhifə etibarsız olur
   const filterSignature = JSON.stringify([searchTerm, employeeFilter, finFilter, jobFilter, typeFilter, statusFilter, sort]);
@@ -82,16 +80,16 @@ export function IscilerView() {
 
   // Filtr siyahıları üçün bütün işçilər (süzgəcsiz)
   useEffect(() => {
-    if (auth.status !== "authenticated") return;
-    searchEmployees(auth.accessToken, { page: 0, pageSize: FILTER_SOURCE_SIZE })
+    if (!authToken) return;
+    searchEmployees(authToken, { page: 0, pageSize: FILTER_SOURCE_SIZE })
       .then((res) => setSource(res.data))
       .catch(() => {
         /* filtr siyahıları əlavə imkandır; əsas cədvəl öz xətasını göstərir */
       });
-  }, [auth, reloadKey]);
+  }, [authToken, reloadKey]);
 
   useEffect(() => {
-    if (auth.status !== "authenticated") return;
+    if (!authToken) return;
     const filters: QueryFilter[] = [];
     if (employeeFilter.length) filters.push({ columnName: "Id", comparison: QueryComparisonType.In, value: employeeFilter });
     if (finFilter.length) filters.push({ columnName: "FinCode", comparison: QueryComparisonType.In, value: finFilter });
@@ -99,7 +97,7 @@ export function IscilerView() {
     if (typeFilter.length) filters.push({ columnName: "EmploymentType", comparison: QueryComparisonType.In, value: typeFilter });
     if (statusFilter.length) filters.push({ columnName: "IsActive", comparison: QueryComparisonType.In, value: statusFilter });
 
-    searchEmployees(auth.accessToken, {
+    searchEmployees(authToken, {
       filters: filters.length ? filters : null,
       searchTerm: searchTerm || undefined,
       sortCriteria: {
@@ -117,7 +115,7 @@ export function IscilerView() {
         setError(null);
       })
       .catch((err) => setError(hrErrorMessage(err)));
-  }, [auth, searchTerm, employeeFilter, finFilter, jobFilter, typeFilter, statusFilter, sort, pageNumber, reloadKey]);
+  }, [authToken, searchTerm, employeeFilter, finFilter, jobFilter, typeFilter, statusFilter, sort, pageNumber, reloadKey]);
 
   const employeeOptions = useMemo(
     () =>
@@ -139,8 +137,8 @@ export function IscilerView() {
     return [...byId.entries()].sort((a, b) => a[1].localeCompare(b[1], "az")).map(([value, label]) => ({ value, label }));
   }, [source]);
 
-  if (auth.status !== "authenticated") return null;
-  const accessToken = auth.accessToken;
+  if (!authToken) return null;
+  const accessToken = authToken;
 
   function handleSort(column: SortColumn) {
     setSort((prev) =>
@@ -435,14 +433,7 @@ function CreateEmployeeModal({
       <form onSubmit={handleSubmit}>
         <EmployeeFormFields form={form} setForm={setForm} />
         {error && <p className="form-error">{error}</p>}
-        <div className="form-actions">
-          <button type="button" className="panel-btn" onClick={onClose}>
-            Ləğv et
-          </button>
-          <button type="submit" className="panel-btn panel-btn-primary" disabled={saving}>
-            {saving ? "Saxlanılır…" : "Yarat"}
-          </button>
-        </div>
+        <FormActions onCancel={onClose} saving={saving} submitLabel="Yarat" />
       </form>
     </Modal>
   );

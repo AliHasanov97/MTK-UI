@@ -5,7 +5,6 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useAuth } from "../../lib/auth/AuthContext";
 import { useCanDoEverything } from "../../lib/auth/roles";
-import { ApiError } from "../../lib/api/client";
 import { QueryComparisonType, type QueryFilter } from "../../lib/api/buildings";
 import {
   CONTRACT_STATUS_LABELS,
@@ -20,18 +19,25 @@ import { Modal } from "../Modal";
 import { SearchableSelect } from "../SearchableSelect";
 import { DateInput } from "../../components/DateInput";
 import { EntityLink, partyHref } from "../EntityLinks";
+import { errorMessage } from "../shared/errors";
+import { Pagination } from "../shared/ui/Pagination";
+import { Segments } from "../shared/ui/Segments";
+import { useDebouncedValue } from "../shared/hooks/useDebouncedValue";
+import { TableActions } from "../shared/ui/TableActions";
 
 const PAGE_SIZE = 10;
-
-function errorMessage(err: unknown) {
-  if (err instanceof ApiError) {
-    if (err.status === 401 || err.status === 403) return "Bu əməliyyat üçün icazəniz yoxdur.";
-    return `Backend xətası (${err.status}): ${err.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
 const dateOnly = (iso: string) => iso.slice(0, 10);
+
+const PARTY_FILTER_OPTIONS = [
+  { value: "all", label: "Hamısı" },
+  { value: "vendor", label: "Tədarükçü" },
+  { value: "customer", label: "Müştəri" },
+] as const;
+
+const PARTY_KIND_OPTIONS = [
+  { value: "vendor", label: "Tədarükçü" },
+  { value: "customer", label: "Müştəri" },
+] as const;
 
 function nextYear() {
   const d = new Date();
@@ -47,16 +53,12 @@ export function MuqavilelerView() {
   const [totalCount, setTotalCount] = useState(0);
   const [error, setError] = useState<string | null>(null);
   const [searchInput, setSearchInput] = useState("");
-  const [searchTerm, setSearchTerm] = useState("");
   const [partyFilter, setPartyFilter] = useState<"all" | "vendor" | "customer">("all");
   const [pageNumber, setPageNumber] = useState(1);
   const [reloadKey, setReloadKey] = useState(0);
   const [createOpen, setCreateOpen] = useState(false);
 
-  useEffect(() => {
-    const timer = setTimeout(() => setSearchTerm(searchInput.trim()), 350);
-    return () => clearTimeout(timer);
-  }, [searchInput]);
+  const searchTerm = useDebouncedValue(searchInput.trim(), 350);
 
   // A new search term restarts pagination from the first page.
   const filterSignature = JSON.stringify([searchTerm, partyFilter]);
@@ -116,25 +118,12 @@ export function MuqavilelerView() {
           value={searchInput}
           onChange={(e) => setSearchInput(e.target.value)}
         />
-        <div className="vendor-segments" role="group" aria-label="Müqavilə tərəfi">
-          {(
-            [
-              ["all", "Hamısı"],
-              ["vendor", "Tədarükçü"],
-              ["customer", "Müştəri"],
-            ] as const
-          ).map(([value, label]) => (
-            <button
-              key={value}
-              type="button"
-              className={partyFilter === value ? "active" : ""}
-              aria-pressed={partyFilter === value}
-              onClick={() => setPartyFilter(value)}
-            >
-              {label}
-            </button>
-          ))}
-        </div>
+        <Segments
+          label="Müqavilə tərəfi"
+          value={partyFilter}
+          onChange={setPartyFilter}
+          options={PARTY_FILTER_OPTIONS}
+        />
         {canManage && (
           <button type="button" className="panel-btn panel-btn-primary" onClick={() => setCreateOpen(true)}>
             + Yeni müqavilə
@@ -192,7 +181,7 @@ export function MuqavilelerView() {
                       )}
                     </td>
                     <td>
-                      <div className="data-table-actions">
+                      <TableActions>
                         <Link
                           className="panel-btn panel-btn-sm"
                           style={{ display: "inline-block" }}
@@ -200,36 +189,14 @@ export function MuqavilelerView() {
                         >
                           Aç
                         </Link>
-                      </div>
+                      </TableActions>
                     </td>
                   </tr>
                 );
               })}
             </tbody>
           </table>
-          <div className="panel-pagination">
-            <span>
-              Cəmi {totalCount} müqavilə — səhifə {pageNumber}/{pageCount}
-            </span>
-            <div style={{ display: "flex", gap: 8 }}>
-              <button
-                type="button"
-                className="panel-btn panel-btn-sm"
-                disabled={pageNumber <= 1}
-                onClick={() => setPageNumber((p) => Math.max(1, p - 1))}
-              >
-                Əvvəlki
-              </button>
-              <button
-                type="button"
-                className="panel-btn panel-btn-sm"
-                disabled={pageNumber >= pageCount}
-                onClick={() => setPageNumber((p) => p + 1)}
-              >
-                Növbəti
-              </button>
-            </div>
-          </div>
+          <Pagination page={pageNumber} pageCount={pageCount} onChange={setPageNumber} label={<>Cəmi {totalCount} müqavilə — səhifə {pageNumber}/{pageCount}</>} />
         </div>
       )}
 
@@ -328,24 +295,12 @@ function CreateContractModal({
         </div>
         <div className="form-field">
           <label>Müqavilə tərəfi</label>
-          <div className="vendor-segments" role="group" aria-label="Müqavilə tərəfi">
-            <button
-              type="button"
-              className={partyKind === "vendor" ? "active" : ""}
-              aria-pressed={partyKind === "vendor"}
-              onClick={() => setPartyKind("vendor")}
-            >
-              Tədarükçü
-            </button>
-            <button
-              type="button"
-              className={partyKind === "customer" ? "active" : ""}
-              aria-pressed={partyKind === "customer"}
-              onClick={() => setPartyKind("customer")}
-            >
-              Müştəri
-            </button>
-          </div>
+          <Segments
+            label="Müqavilə tərəfi"
+            value={partyKind}
+            onChange={setPartyKind}
+            options={PARTY_KIND_OPTIONS}
+          />
         </div>
         {partyKind === "customer" ? (
           <div className="form-field">

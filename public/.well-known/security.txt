@@ -1,0 +1,5 @@
+Contact: mailto:info@mtk.az
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: az, en
+Canonical: https://mtk.vahid.az/.well-known/security.txt
+Policy: https://mtk.vahid.az/mexfilik

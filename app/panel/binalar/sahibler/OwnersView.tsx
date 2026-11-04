@@ -5,22 +5,17 @@ import Link from "next/link";
 import { useAuth } from "../../../lib/auth/AuthContext";
 import { useCanDoEverything } from "../../../lib/auth/roles";
 import { ROLES } from "../../../lib/auth/roleConstants";
-import { ApiError } from "../../../lib/api/client";
 import { SortDirection } from "../../../lib/api/buildings";
 import { createPassiveOwner, searchOwners, type OwnerListItem } from "../../../lib/api/owners";
 import { registerUser } from "../../../lib/api/identity";
 import { Modal } from "../../Modal";
-
-function errorMessage(err: unknown) {
-  if (err instanceof ApiError) {
-    if (err.status === 401 || err.status === 403) {
-      return "Giriş rədd edildi (401/403).";
-    }
-    return `Backend xətası (${err.status}): ${err.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
+import { createErrorMessages } from "../../shared/errors";
+import { Pagination } from "../../shared/ui/Pagination";
+import { useDebouncedValue } from "../../shared/hooks/useDebouncedValue";
+import { FormActions } from "../../shared/ui/FormActions";
+const errorMessage = createErrorMessages({
+  denied: "Giriş rədd edildi (401/403).",
+});
 // FullName is a computed C# property (FirstName + " " + LastName), not a
 // mapped column, so EF can't translate an ORDER BY on it — sorting the
 // "Ad Soyad" column below actually sorts by FirstName underneath, which is
@@ -48,16 +43,12 @@ export function OwnersView() {
   const [totalCount, setTotalCount] = useState(0);
   const [error, setError] = useState<string | null>(null);
   const [searchInput, setSearchInput] = useState("");
-  const [searchTerm, setSearchTerm] = useState("");
   const [sort, setSort] = useState<SortState>(null);
   const [pageNumber, setPageNumber] = useState(1);
   const [showCreate, setShowCreate] = useState(false);
   const [reloadKey, setReloadKey] = useState(0);
 
-  useEffect(() => {
-    const timer = setTimeout(() => setSearchTerm(searchInput.trim()), 350);
-    return () => clearTimeout(timer);
-  }, [searchInput]);
+  const searchTerm = useDebouncedValue(searchInput.trim(), 350);
 
   const filterSignature = JSON.stringify([searchTerm, sort]);
   const [prevFilterSignature, setPrevFilterSignature] = useState(filterSignature);
@@ -175,29 +166,7 @@ export function OwnersView() {
             ))}
           </tbody>
         </table>
-        <div className="panel-pagination">
-          <span>
-            Cəmi {totalCount} sahib — səhifə {pageNumber}/{pageCount}
-          </span>
-          <div style={{ display: "flex", gap: 8 }}>
-            <button
-              type="button"
-              className="panel-btn panel-btn-sm"
-              disabled={pageNumber <= 1}
-              onClick={() => setPageNumber((p) => Math.max(1, p - 1))}
-            >
-              Əvvəlki
-            </button>
-            <button
-              type="button"
-              className="panel-btn panel-btn-sm"
-              disabled={pageNumber >= pageCount}
-              onClick={() => setPageNumber((p) => p + 1)}
-            >
-              Növbəti
-            </button>
-          </div>
-        </div>
+        <Pagination page={pageNumber} pageCount={pageCount} onChange={setPageNumber} label={<>Cəmi {totalCount} sahib — səhifə {pageNumber}/{pageCount}</>} />
       </div>
 
       {showCreate && (
@@ -357,14 +326,7 @@ function CreateOwnerModal({ onClose, onSaved }: { onClose: () => void; onSaved: 
             />
           </div>
         )}
-        <div className="form-actions">
-          <button type="button" className="panel-btn" onClick={onClose}>
-            Ləğv et
-          </button>
-          <button type="submit" className="panel-btn panel-btn-primary" disabled={saving}>
-            {saving ? "Saxlanılır…" : "Yarat"}
-          </button>
-        </div>
+        <FormActions onCancel={onClose} saving={saving} submitLabel="Yarat" />
       </form>
     </Modal>
   );

@@ -18,10 +18,10 @@ import {
   purchaseStatusLabel,
   type NomenclaturePurchaseHistoryItem,
 } from "../../../../lib/api/purchases-client";
-import { useAuth } from "../../../../lib/auth/AuthContext";
 import { dateOnly } from "../../../../lib/format";
 import { formatMoney, formatQuantity } from "../../shared";
 import { searchTransactions, type TransactionDto } from "../../../../lib/api/inventory";
+import { useAccessToken } from "../../../shared/hooks/useAccessToken";
 
 function detailErrorMessage(error: unknown) {
   if (error instanceof ApiError) {
@@ -33,7 +33,7 @@ function detailErrorMessage(error: unknown) {
 }
 
 export function NomenclatureDetailView({ nomenclatureId }: { nomenclatureId: string }) {
-  const auth = useAuth();
+  const authToken = useAccessToken();
   const [nomenclature, setNomenclature] = useState<NomenclatureResponse | null>(null);
   const [history, setHistory] = useState<NomenclaturePurchaseHistoryItem[] | null>(null);
   const [vendorIds, setVendorIds] = useState<Record<string, string>>({});
@@ -42,12 +42,12 @@ export function NomenclatureDetailView({ nomenclatureId }: { nomenclatureId: str
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    if (auth.status !== "authenticated") return;
+    if (!authToken) return;
     Promise.all([
-      getNomenclature(auth.accessToken, nomenclatureId),
-      getNomenclaturePurchaseHistory(auth.accessToken, nomenclatureId),
-      searchTransactions(auth.accessToken, { nomenclatureId, transactionType: "Issue", pageSize: 200 }),
-      getStockByNomenclature(auth.accessToken, nomenclatureId).catch((err: unknown) => {
+      getNomenclature(authToken, nomenclatureId),
+      getNomenclaturePurchaseHistory(authToken, nomenclatureId),
+      searchTransactions(authToken, { nomenclatureId, transactionType: "Issue", pageSize: 200 }),
+      getStockByNomenclature(authToken, nomenclatureId).catch((err: unknown) => {
         if (err instanceof ApiError && (err.status === 400 || err.status === 404)) return null;
         throw err;
       }),
@@ -60,10 +60,10 @@ export function NomenclatureDetailView({ nomenclatureId }: { nomenclatureId: str
         setError(null);
       })
       .catch((err: unknown) => setError(detailErrorMessage(err)));
-  }, [auth, nomenclatureId]);
+  }, [authToken, nomenclatureId]);
 
   useEffect(() => {
-    if (auth.status !== "authenticated" || !history) return;
+    if (!authToken || !history) return;
     const purchaseIds = [...new Set(history
       .filter((entry) => !entry.vendorId && !vendorIds[entry.purchaseId])
       .map((entry) => entry.purchaseId))];
@@ -71,7 +71,7 @@ export function NomenclatureDetailView({ nomenclatureId }: { nomenclatureId: str
 
     Promise.all(purchaseIds.map(async (purchaseId) => {
       try {
-        const purchase = await getPurchase(auth.accessToken, purchaseId);
+        const purchase = await getPurchase(authToken, purchaseId);
         return [purchaseId, purchase.vendorId] as const;
       } catch {
         return null;
@@ -80,9 +80,9 @@ export function NomenclatureDetailView({ nomenclatureId }: { nomenclatureId: str
       const resolved = Object.fromEntries(results.filter((item): item is NonNullable<typeof item> => item !== null));
       if (Object.keys(resolved).length) setVendorIds((current) => ({ ...current, ...resolved }));
     });
-  }, [auth, history, vendorIds]);
+  }, [authToken, history, vendorIds]);
 
-  if (auth.status !== "authenticated") return null;
+  if (!authToken) return null;
   if (error) {
     return (
       <div className="panel-denied">

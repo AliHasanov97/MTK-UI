@@ -2,8 +2,6 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { useAuth } from "../../lib/auth/AuthContext";
-import { ApiError } from "../../lib/api/client";
 import {
   QueryComparisonType,
   SortDirection,
@@ -14,17 +12,14 @@ import {
 import { ColumnFilter, SortIcon } from "../ColumnFilter";
 import { FilterChip, MobileFilterBar } from "../MobileFilterBar";
 import { EntityLink, entityHref } from "../EntityLinks";
-
-function errorMessage(err: unknown) {
-  if (err instanceof ApiError) {
-    if (err.status === 401 || err.status === 403) {
-      return "Giriş rədd edildi (401/403). Token backend-in gözlədiyi audience ilə uyğun olmaya bilər.";
-    }
-    return `Backend xətası (${err.status}): ${err.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı. API işə salınıb və CORS icazə verilibmi yoxlayın.";
-}
-
+import { createErrorMessages } from "../shared/errors";
+import { Pagination } from "../shared/ui/Pagination";
+import { useDebouncedValue } from "../shared/hooks/useDebouncedValue";
+import { useAuth } from "../../lib/auth/AuthContext";
+const errorMessage = createErrorMessages({
+  denied: "Giriş rədd edildi (401/403).",
+  connection: "Backend-ə qoşulmaq mümkün olmadı. API işə salınıb və CORS icazə verilibmi yoxlayın.",
+});
 // FullName isn't a mapped column (it's a computed C# expression on Owner),
 // so EF can't translate an ORDER BY on it — sorting by "Sahibi" is left out
 // on purpose here to avoid a 500 from the backend. The column stays filterable.
@@ -66,15 +61,11 @@ export function BuildingsView() {
   const [areaFilter, setAreaFilter] = useState<number[]>([]);
   const [ownerFilter, setOwnerFilter] = useState<string[]>([]);
   const [searchInput, setSearchInput] = useState("");
-  const [searchTerm, setSearchTerm] = useState("");
   const [sort, setSort] = useState<SortState>(null);
   const [pageNumber, setPageNumber] = useState(1);
 
   // Debounce the free-text search box so we don't fire a request per keystroke.
-  useEffect(() => {
-    const timer = setTimeout(() => setSearchTerm(searchInput.trim()), 350);
-    return () => clearTimeout(timer);
-  }, [searchInput]);
+  const searchTerm = useDebouncedValue(searchInput.trim(), 350);
 
   // Any filter/search/sort change invalidates the current page. Resetting it
   // here (during render, comparing against the previous signature) rather
@@ -423,29 +414,7 @@ export function BuildingsView() {
             ))}
           </tbody>
         </table>
-        <div className="panel-pagination">
-          <span>
-            Cəmi {totalCount} mənzil — səhifə {pageNumber}/{pageCount}
-          </span>
-          <div style={{ display: "flex", gap: 8 }}>
-            <button
-              type="button"
-              className="panel-btn panel-btn-sm"
-              disabled={pageNumber <= 1}
-              onClick={() => setPageNumber((p) => Math.max(1, p - 1))}
-            >
-              Əvvəlki
-            </button>
-            <button
-              type="button"
-              className="panel-btn panel-btn-sm"
-              disabled={pageNumber >= pageCount}
-              onClick={() => setPageNumber((p) => p + 1)}
-            >
-              Növbəti
-            </button>
-          </div>
-        </div>
+        <Pagination page={pageNumber} pageCount={pageCount} onChange={setPageNumber} label={<>Cəmi {totalCount} mənzil — səhifə {pageNumber}/{pageCount}</>} />
       </div>
     </div>
   );

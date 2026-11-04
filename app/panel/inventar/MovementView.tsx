@@ -24,6 +24,8 @@ import {
 import { Modal } from "../Modal";
 import { errorMessage, formatMoney, formatQuantity } from "./shared";
 import { EntityLink, entityHref } from "../EntityLinks";
+import { Pagination } from "../shared/ui/Pagination";
+import { FormActions } from "../shared/ui/FormActions";
 
 const PAGE_SIZE = 10;
 // The transaction search returns no total count and has no text search, so every
@@ -318,29 +320,7 @@ export function MovementView({
             </table>
           </div>
           {visible.length > 0 && (
-            <div className="panel-pagination">
-              <span>
-                Səhifə {currentPage}/{pageCount}
-              </span>
-              <div style={{ display: "flex", gap: 8 }}>
-                <button
-                  type="button"
-                  className="panel-btn panel-btn-sm"
-                  disabled={currentPage <= 1}
-                  onClick={() => setPageNumber(Math.max(1, currentPage - 1))}
-                >
-                  Əvvəlki
-                </button>
-                <button
-                  type="button"
-                  className="panel-btn panel-btn-sm"
-                  disabled={currentPage >= pageCount}
-                  onClick={() => setPageNumber(currentPage + 1)}
-                >
-                  Növbəti
-                </button>
-              </div>
-            </div>
+            <Pagination page={currentPage} pageCount={pageCount} onChange={setPageNumber} label={<>Səhifə {currentPage}/{pageCount}</>} />
           )}
         </div>
       )}
@@ -448,14 +428,7 @@ function IssueFormModal({
             onChange={(e) => setNotes(e.target.value)}
           />
         </div>
-        <div className="form-actions">
-          <button type="button" className="panel-btn" onClick={onClose}>
-            Ləğv et
-          </button>
-          <button type="submit" className="panel-btn panel-btn-primary" disabled={saving}>
-            {saving ? "Saxlanılır…" : "Qeyd et"}
-          </button>
-        </div>
+        <FormActions onCancel={onClose} saving={saving} submitLabel="Qeyd et" />
       </form>
     </Modal>
   );

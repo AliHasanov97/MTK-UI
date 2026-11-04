@@ -30,7 +30,18 @@ KEYCLOAK_REALM=mtk
 KEYCLOAK_CLIENT_ID=mtk-web
 APP_URL=http://localhost:3000/
 NEXT_PUBLIC_API_URL=http://localhost:5000/
+
+# İstəyə bağlı (SEO): Search Console / Bing təsdiq kodları.
+# NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION=
+# NEXT_PUBLIC_BING_SITE_VERIFICATION=
+
+# CSP rejimi: default report-only. `1` → enforcer (yalnız brauzer yoxlamasından sonra).
+# CSP_ENFORCE=1
 ```
+
+> İstehsalda `APP_URL` saytın **public** ünvanı olmalıdır (`https://mtk.vahid.az/`).
+> Canonical, `sitemap.xml`, `robots.txt` və OG URL-ləri bu dəyərdən qurulur
+> (bax: `SEO.md`, §5.1).
 
 Dev serveri işə salın:
 

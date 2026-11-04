@@ -4,7 +4,6 @@ import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { useAuth } from "../../../../lib/auth/AuthContext";
 import { useCanDoEverything } from "../../../../lib/auth/roles";
-import { ApiError } from "../../../../lib/api/client";
 import { formatDateTime } from "../../../../lib/format";
 import { getOwnerById, linkOwnerToUser, type Owner } from "../../../../lib/api/owners";
 import { GARAGE_TYPE_LABELS, type GarageTypeKey } from "../../../../lib/api/garages";
@@ -19,7 +18,7 @@ import {
   formatSigned,
   lastPaymentDate,
   useCreatedBy as usePaymentsCreatedBy,
-} from "../../finance";
+} from "../../../shared/finance";
 import {
   getChargesByOwner,
   getOwnerBalance,
@@ -29,22 +28,13 @@ import {
 } from "../../../../lib/api/payments";
 import { useCreatedBy } from "../../auditHooks";
 import { EntityLink, entityHref } from "../../../EntityLinks";
+import { createErrorMessages } from "../../../shared/errors";
 
 type Tab = "apartments" | "garages" | "charges" | "payments";
-
-function errorMessage(err: unknown) {
-  if (err instanceof ApiError) {
-    if (err.status === 401 || err.status === 403) {
-      return "Bu əməliyyat üçün icazəniz yoxdur (401/403).";
-    }
-    if (err.status === 404) {
-      return "Sahib tapılmadı.";
-    }
-    return `Backend xətası (${err.status}): ${err.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
+const errorMessage = createErrorMessages({
+  denied: "Bu əməliyyat üçün icazəniz yoxdur (401/403).",
+  notFound: "Sahib tapılmadı.",
+});
 function initials(fullName: string) {
   const parts = fullName.trim().split(/\s+/);
   return parts

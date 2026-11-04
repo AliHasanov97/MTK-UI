@@ -10,7 +10,9 @@ import { apiConfig } from "./config";
 export const getCompanyName = cache(async (): Promise<string> => {
   try {
     const res = await fetch(new URL("api/payments/companies/public", apiConfig.baseUrl), {
-      cache: "no-store",
+      // 5 dəqiqəlik data keşi: `force-dynamic` səhifələrdə də fetch keşi işləyir,
+      // yəni hər render-də backend-ə getmir (SEO.md, Mərhələ 5.1).
+      next: { revalidate: 300 },
       signal: AbortSignal.timeout(3000),
     });
     if (!res.ok) return DEFAULT_COMPANY_NAME;
@@ -39,7 +41,7 @@ const DEFAULT_COMPANY_CONTACT: CompanyContactInfo = {
 export const getCompanyContactInfo = cache(async (): Promise<CompanyContactInfo> => {
   try {
     const res = await fetch(new URL('api/payments/companies/public', apiConfig.baseUrl), {
-      cache: 'no-store',
+      next: { revalidate: 300 },
       signal: AbortSignal.timeout(3000),
     });
     if (!res.ok) return DEFAULT_COMPANY_CONTACT;

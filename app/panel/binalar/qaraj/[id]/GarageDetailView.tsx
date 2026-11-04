@@ -5,7 +5,6 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useAuth } from "../../../../lib/auth/AuthContext";
 import { useCanDoEverything, useMyOwnerId } from "../../../../lib/auth/roles";
-import { ApiError } from "../../../../lib/api/client";
 import { formatDateTime } from "../../../../lib/format";
 import {
   GARAGE_TYPE_LABELS,
@@ -29,21 +28,13 @@ import {
   lastPaymentDate,
   usePropertyDebtGate,
   usePropertyFinance,
-} from "../../finance";
-
-function errorMessage(err: unknown) {
-  if (err instanceof ApiError) {
-    if (err.status === 401 || err.status === 403) {
-      return "Bu əməliyyat üçün icazəniz yoxdur (401/403).";
-    }
-    if (err.status === 404) {
-      return "Qaraj tapılmadı.";
-    }
-    return `Backend xətası (${err.status}): ${err.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
+} from "../../../shared/finance";
+import { createErrorMessages } from "../../../shared/errors";
+import { FormActions } from "../../../shared/ui/FormActions";
+const errorMessage = createErrorMessages({
+  denied: "Bu əməliyyat üçün icazəniz yoxdur (401/403).",
+  notFound: "Qaraj tapılmadı.",
+});
 export function GarageDetailView({ garageId }: { garageId: string }) {
   const auth = useAuth();
   const canManage = useCanDoEverything();
@@ -379,14 +370,7 @@ function EditGarageModal({
             onChange={(e) => setDescription(e.target.value)}
           />
         </div>
-        <div className="form-actions">
-          <button type="button" className="panel-btn" onClick={onClose}>
-            Ləğv et
-          </button>
-          <button type="submit" className="panel-btn panel-btn-primary" disabled={saving}>
-            {saving ? "Saxlanılır…" : "Saxla"}
-          </button>
-        </div>
+        <FormActions onCancel={onClose} saving={saving} submitLabel="Saxla" />
       </form>
     </Modal>
   );

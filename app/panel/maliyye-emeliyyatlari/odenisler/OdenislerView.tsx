@@ -2,24 +2,22 @@
 
 import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
-import { useAuth } from "../../../lib/auth/AuthContext";
 import { useCanPay } from "../../../lib/auth/roles";
-import { ApiError } from "../../../lib/api/client";
 import { getOwnerById, type Owner, type OwnerListItem } from "../../../lib/api/owners";
 import { GARAGE_TYPE_LABELS, type GarageTypeKey } from "../../../lib/api/garages";
 import { type Apartment } from "../../../lib/api/buildings";
 import { getChargesByOwner, getPaymentsByOwner, type ChargeResponse, type PaymentResponse, type PropertyTypeKey } from "../../../lib/api/payments";
 import { OwnerPicker } from "../../binalar/OwnerPicker";
 import { ApartmentPicker } from "../../binalar/ApartmentPicker";
-import { PaymentForm, PaymentsTable } from "../../binalar/finance";
+import { PaymentForm, PaymentsTable } from "../../shared/finance";
+import { errorMessage } from "../../shared/errors";
+import { useAccessToken } from "../../shared/hooks/useAccessToken";
+import { Segments } from "../../shared/ui/Segments";
 
-function errorMessage(err: unknown) {
-  if (err instanceof ApiError) {
-    if (err.status === 401 || err.status === 403) return "Bu əməliyyat üçün icazəniz yoxdur.";
-    return `Backend xətası (${err.status}): ${err.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
+const SEARCH_MODES = [
+  { value: "owner", label: "Sahibə görə" },
+  { value: "apartment", label: "Mənzilə görə" },
+] as const;
 
 // Encodes which property (if any) the payment should target, as a single
 // <select> value: "" = general/untargeted, "apartment:<id>" / "garage:<id>" otherwise.
@@ -34,7 +32,7 @@ function decodeTarget(value: string): { propertyId: string | null; propertyType:
 }
 
 export function OdenislerView() {
-  const auth = useAuth();
+  const authToken = useAccessToken();
   const canPay = useCanPay();
   const [searchMode, setSearchMode] = useState<"owner" | "apartment">("owner");
   const [selectedOwner, setSelectedOwner] = useState<OwnerListItem | null>(null);
@@ -74,8 +72,8 @@ export function OdenislerView() {
       setError("Bu mənzilin hazırda sahibi yoxdur.");
       return;
     }
-    if (auth.status !== "authenticated") return;
-    getOwnerById(auth.accessToken, apartment.currentOwner.id)
+    if (!authToken) return;
+    getOwnerById(authToken, apartment.currentOwner.id)
       .then((owner) => {
         setSelectedOwner(owner);
         setTarget(encodeTarget("Apartment", apartment.id));
@@ -86,23 +84,23 @@ export function OdenislerView() {
 
   const loadRecent = useCallback(
     (ownerId: string) => {
-      if (auth.status !== "authenticated") return;
-      getPaymentsByOwner(auth.accessToken, ownerId)
+      if (!authToken) return;
+      getPaymentsByOwner(authToken, ownerId)
         .then((payments) => setRecent(payments.slice(0, 10)))
         .catch((err) => setError(errorMessage(err)));
     },
-    [auth],
+    [authToken],
   );
 
   useEffect(() => {
-    if (auth.status !== "authenticated" || !selectedOwner) {
+    if (!authToken || !selectedOwner) {
       Promise.resolve().then(() => {
         setOwnerDetail(null);
         setRecent([]);
       });
       return;
     }
-    getOwnerById(auth.accessToken, selectedOwner.id)
+    getOwnerById(authToken, selectedOwner.id)
       .then((res) => {
         setOwnerDetail(res);
         setError(null);
@@ -110,12 +108,12 @@ export function OdenislerView() {
       .catch((err) => setError(errorMessage(err)));
     loadRecent(selectedOwner.id);
     // Qalıq borc həddi üçün sahibin bütün haqqları (hər əmlaka düşən hissəsi ayrıca hesablanır).
-    getChargesByOwner(auth.accessToken, selectedOwner.id)
+    getChargesByOwner(authToken, selectedOwner.id)
       .then(setOwnerCharges)
       .catch(() => setOwnerCharges([]));
-  }, [auth, selectedOwner, loadRecent]);
+  }, [authToken, selectedOwner, loadRecent]);
 
-  if (auth.status !== "authenticated") return null;
+  if (!authToken) return null;
 
   const { propertyId, propertyType } = decodeTarget(target);
 
@@ -140,22 +138,12 @@ export function OdenislerView() {
 
       <section className="panel-card owner-section-card">
         <h4>Axtarış</h4>
-        <div className="vendor-segments">
-          <button
-            type="button"
-            className={searchMode === "owner" ? "active" : ""}
-            onClick={() => switchSearchMode("owner")}
-          >
-            Sahibə görə
-          </button>
-          <button
-            type="button"
-            className={searchMode === "apartment" ? "active" : ""}
-            onClick={() => switchSearchMode("apartment")}
-          >
-            Mənzilə görə
-          </button>
-        </div>
+        <Segments
+          label="Axtarış üsulu"
+          value={searchMode}
+          onChange={switchSearchMode}
+          options={SEARCH_MODES}
+        />
         {searchMode === "owner" ? (
           <OwnerPicker selected={selectedOwner} onSelect={handleOwnerPicked} />
         ) : (
@@ -185,7 +173,7 @@ export function OdenislerView() {
                 </select>
               </div>
               <PaymentForm
-                accessToken={auth.accessToken}
+                accessToken={authToken}
                 ownerId={selectedOwner.id}
                 propertyId={propertyId}
                 propertyType={propertyType}
@@ -196,7 +184,7 @@ export function OdenislerView() {
           )}
 
           <PaymentsTable
-            accessToken={auth.accessToken}
+            accessToken={authToken}
             payments={recent}
             title={`Son ödənişlər — ${ownerDetail.fullName}`}
           />

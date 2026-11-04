@@ -2,43 +2,38 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { ApiError } from "../../../../lib/api/client";
 import {
   UNIT_LABELS,
   getIssue,
   unitFromOrdinal,
   type IssueResponse,
 } from "../../../../lib/api/inventory";
-import { useAuth } from "../../../../lib/auth/AuthContext";
 import { dateOnly } from "../../../../lib/format";
 import { EntityLink, entityHref } from "../../../EntityLinks";
 import { formatQuantity } from "../../shared";
-
-function errorMessage(error: unknown) {
-  if (error instanceof ApiError) {
-    if (error.status === 404) return "Çıxarış sənədi tapılmadı.";
-    if (error.status === 401 || error.status === 403) return "Bu sənədə baxmaq üçün icazəniz yoxdur.";
-    return `Məlumat yüklənmədi (${error.status}): ${error.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
+import { createErrorMessages } from "../../../shared/errors";
+import { useAccessToken } from "../../../shared/hooks/useAccessToken";
+const errorMessage = createErrorMessages({
+  denied: "Bu sənədə baxmaq üçün icazəniz yoxdur.",
+  notFound: "Çıxarış sənədi tapılmadı.",
+  statusPrefix: "Məlumat yüklənmədi",
+});
 export function IssueDetailView({ issueId }: { issueId: string }) {
-  const auth = useAuth();
+  const authToken = useAccessToken();
   const [issue, setIssue] = useState<IssueResponse | null>(null);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    if (auth.status !== "authenticated") return;
-    getIssue(auth.accessToken, issueId)
+    if (!authToken) return;
+    getIssue(authToken, issueId)
       .then((result) => {
         setIssue(result);
         setError(null);
       })
       .catch((err: unknown) => setError(errorMessage(err)));
-  }, [auth, issueId]);
+  }, [authToken, issueId]);
 
-  if (auth.status !== "authenticated") return null;
+  if (!authToken) return null;
 
   if (error) {
     return (

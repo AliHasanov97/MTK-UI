@@ -4,7 +4,6 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { useAuth } from "../../lib/auth/AuthContext";
-import { ApiError } from "../../lib/api/client";
 import { hasAnyRole, ROLES } from "../../lib/auth/roleConstants";
 import { QueryComparisonType, SortDirection, type QueryFilter } from "../../lib/api/buildings";
 import {
@@ -25,17 +24,13 @@ import {
 import { CreateAppealModal } from "./CreateAppealModal";
 import "./appeals.css";
 import { EntityLink, entityHref, useOwnerIdsByUser } from "../EntityLinks";
+import { createErrorMessages } from "../shared/errors";
+import { Pagination } from "../shared/ui/Pagination";
 
 const PAGE_SIZE = 15;
-
-function errorMessage(err: unknown) {
-  if (err instanceof ApiError) {
-    if (err.status === 401 || err.status === 403) return "Bu bölməyə icazəniz yoxdur.";
-    return `Backend xətası (${err.status}): ${err.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
+const errorMessage = createErrorMessages({
+  denied: "Bu bölməyə icazəniz yoxdur.",
+});
 const STATUS_TABS = Object.values(AppealStatus).filter((v): v is AppealStatus => typeof v === "number");
 
 export function AppealsView() {
@@ -245,19 +240,7 @@ export function AppealsView() {
               ))}
             </tbody>
           </table>
-          <div className="panel-pagination">
-            <span>
-              Cəmi {result.totalCount} müraciət — səhifə {result.page}/{totalPages}
-            </span>
-            <div style={{ display: "flex", gap: 8 }}>
-              <button type="button" className="panel-btn panel-btn-sm" disabled={page <= 1} onClick={() => setPage((p) => Math.max(1, p - 1))}>
-                Əvvəlki
-              </button>
-              <button type="button" className="panel-btn panel-btn-sm" disabled={page >= totalPages} onClick={() => setPage((p) => p + 1)}>
-                Növbəti
-              </button>
-            </div>
-          </div>
+          <Pagination page={page} pageCount={totalPages} onChange={setPage} label={<>Cəmi {result.totalCount} müraciət — səhifə {result.page}/{totalPages}</>} />
         </div>
       )}
 

@@ -5,7 +5,7 @@
  * Dəstəklənən teqlər:
  *   [b] [i] [u] [s] [h2] [h3] [quote] [center]
  *   [url]https://…[/url]   [url=https://…]mətn[/url]
- *   [img]https://…[/img]
+ *   [img]https://…[/img]   [img=alt mətni]https://…[/img]
  *   [list] [*] bənd [*] bənd [/list]    [list=1] — nömrəli
  *   [hr]
  * Tanınmayan və ya bağlanmamış teqlər adi mətn kimi qalır (heç nə itmir).

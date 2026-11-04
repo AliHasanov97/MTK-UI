@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { useAuth } from "../../../lib/auth/AuthContext";
 import { QueryComparisonType } from "../../../lib/api/buildings";
 import {
   APPLICATION_KINDS,
@@ -19,6 +18,7 @@ import { CreateApplicationModal } from "../CreateDocumentModals";
 import { Pagination } from "../Pagination";
 import { PAGE_SIZE, hrErrorMessage } from "../shared";
 import { EntityLink, entityHref } from "../../EntityLinks";
+import { useAccessToken } from "../../shared/hooks/useAccessToken";
 
 const KINDS = Object.keys(APPLICATION_KINDS) as ApplicationKind[];
 const typeOptions = KINDS.map((k) => ({ value: APPLICATION_KINDS[k].value as number, label: APPLICATION_KINDS[k].label }));
@@ -28,7 +28,7 @@ const STATUS_OPTIONS = [
 ];
 
 export function ErizelerView() {
-  const auth = useAuth();
+  const authToken = useAccessToken();
   const [items, setItems] = useState<ApplicationItem[] | null>(null);
   const [totalCount, setTotalCount] = useState(0);
   const [pageCount, setPageCount] = useState(1);
@@ -48,7 +48,7 @@ export function ErizelerView() {
   }
 
   useEffect(() => {
-    if (auth.status !== "authenticated") return;
+    if (!authToken) return;
     const filters = [];
     if (filterType.length > 0) {
       filters.push({ columnName: "Type", comparison: QueryComparisonType.In, value: filterType });
@@ -56,7 +56,7 @@ export function ErizelerView() {
     if (filterStatus.length > 0) {
       filters.push({ columnName: "Status", comparison: QueryComparisonType.In, value: filterStatus });
     }
-    searchApplications(auth.accessToken, {
+    searchApplications(authToken, {
       filters: filters.length > 0 ? filters : null,
       sortCriteria: { columnName: "CreatedAt", direction: 1 },
       page: pageNumber - 1,
@@ -69,10 +69,10 @@ export function ErizelerView() {
         setError(null);
       })
       .catch((err) => setError(hrErrorMessage(err)));
-  }, [auth, filterType, filterStatus, pageNumber, reloadKey]);
+  }, [authToken, filterType, filterStatus, pageNumber, reloadKey]);
 
-  if (auth.status !== "authenticated") return null;
-  const accessToken = auth.accessToken;
+  if (!authToken) return null;
+  const accessToken = authToken;
 
   const activeFilterCount = [filterType, filterStatus].filter((f) => f.length > 0).length;
 

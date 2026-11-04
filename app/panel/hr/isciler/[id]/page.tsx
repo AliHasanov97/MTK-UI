@@ -1,6 +1,6 @@
-import Link from "next/link";
 import { RequireRole } from "../../../../components/auth/RequireRole";
 import { ROLES } from "../../../../lib/auth/roleConstants";
+import { PageHeader } from "../../../shared/ui/PageHeader";
 import { EmployeeDetailView } from "./EmployeeDetailView";
 
 export default async function EmployeeDetailPage({ params }: { params: Promise<{ id: string }> }) {
@@ -9,15 +9,12 @@ export default async function EmployeeDetailPage({ params }: { params: Promise<{
   return (
     <RequireRole allowed={[ROLES.ADMIN, ROLES.BUILDING_MANAGER]}>
       <div className="panel-page">
-        <div className="panel-page-head">
-          <div>
-            <Link className="owner-link" href="/panel/hr/isciler">
-              ← İşçilərə qayıt
-            </Link>
-            <h1>İşçi kartı</h1>
-            <p className="panel-page-lead">Şəxsi məlumatlar, iş qrafiki, əvvəlki iş yerləri və təhsil.</p>
-          </div>
-        </div>
+        <PageHeader
+          title="İşçi kartı"
+          back={{ href: "/panel/hr/isciler", label: "← İşçilərə qayıt" }}
+        >
+          Şəxsi məlumatlar, iş qrafiki, əvvəlki iş yerləri və təhsil.
+        </PageHeader>
         <EmployeeDetailView employeeId={id} />
       </div>
     </RequireRole>

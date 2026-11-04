@@ -709,6 +709,12 @@ html[data-theme="dark"] .lp-root .c-module-icon.is-forest {
   font-weight: 700;
 }
 
+/* Modul kartındakı "Bu modulun təlimatı" linki — kartların hündürlüyü dəyişməsin
+   deyə yalnız /sistem səhifəsində (detailed) render olunur. */
+.c-module-link {
+  margin-top: 10px;
+}
+
 .c-text-link:hover {
   text-decoration: underline;
   text-underline-offset: 3px;

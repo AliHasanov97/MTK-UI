@@ -5,8 +5,16 @@ import { PageHero } from "../components/PageHero";
 import { VideoFeature } from "../components/VideoFeature";
 import { guides } from "../guides";
 import { ROLE_LABELS } from "../lib/auth/roleConstants";
+import { pageMetadata } from "../lib/seo";
 
-export const metadata: Metadata = { title: "İstifadə təlimatı" };
+export function generateMetadata(): Promise<Metadata> {
+  return pageMetadata({
+    title: "İstifadə təlimatı",
+    description:
+      "12 modul üzrə addım-addım təlimat: bina və mənzil qeydiyyatı, borc hesablanması, ödənişlər, hesabatlar, HR və istifadəçi rolları.",
+    path: "/telimat",
+  });
+}
 
 export default function GuidesPage() {
   return (

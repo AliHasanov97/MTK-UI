@@ -20,8 +20,17 @@ import {
 } from "../../../lib/api/inventory";
 import { errorMessage, formatQuantity } from "../shared";
 import { EntityLink, entityHref } from "../../EntityLinks";
+import { Pagination } from "../../shared/ui/Pagination";
+import { Segments } from "../../shared/ui/Segments";
+import { StatusBadge, type StatusKind } from "../../shared/ui/StatusBadge";
+import { useDebouncedValue } from "../../shared/hooks/useDebouncedValue";
 
 type Segment = "stock" | "low";
+
+const SEGMENTS = [
+  { value: "stock", label: "Qalıqlar" },
+  { value: "low", label: "Az qalan" },
+] as const;
 
 export function AnbarView() {
   const auth = useAuth();
@@ -31,24 +40,7 @@ export function AnbarView() {
 
   return (
     <div>
-      <div className="vendor-segments" role="group" aria-label="Bölmə">
-        <button
-          type="button"
-          className={segment === "stock" ? "active" : ""}
-          aria-pressed={segment === "stock"}
-          onClick={() => setSegment("stock")}
-        >
-          Qalıqlar
-        </button>
-        <button
-          type="button"
-          className={segment === "low" ? "active" : ""}
-          aria-pressed={segment === "low"}
-          onClick={() => setSegment("low")}
-        >
-          Az qalan
-        </button>
-      </div>
+      <Segments label="Bölmə" value={segment} onChange={setSegment} options={SEGMENTS} />
 
       {segment === "stock" ? <StockSegment /> : <LowStockSegment />}
     </div>
@@ -62,11 +54,11 @@ const STOCK_FETCH_SIZE = 1000;
 
 type StockStatus = "ok" | "low" | "out" | "none";
 
-const STOCK_STATUS: Record<StockStatus, { label: string; className: string }> = {
-  ok: { label: "Kifayətdir", className: "vendor-status-active" },
-  low: { label: "Az qalıb", className: "vendor-status-partial" },
-  out: { label: "Bitib", className: "vendor-status-suspended" },
-  none: { label: "Daxil edilməyib", className: "vendor-status-cancelled" },
+const STOCK_STATUS: Record<StockStatus, { label: string; badge: StatusKind }> = {
+  ok: { label: "Kifayətdir", badge: "active" },
+  low: { label: "Az qalıb", badge: "partial" },
+  out: { label: "Bitib", badge: "suspended" },
+  none: { label: "Daxil edilməyib", badge: "cancelled" },
 };
 
 function stockStatus(stock: StockDto | undefined, detail: StockResponse | undefined): StockStatus {
@@ -85,13 +77,9 @@ function StockSegment() {
   const [details, setDetails] = useState<Record<string, StockResponse>>({});
   const [error, setError] = useState<string | null>(null);
   const [searchInput, setSearchInput] = useState("");
-  const [searchTerm, setSearchTerm] = useState("");
   const [pageNumber, setPageNumber] = useState(1);
 
-  useEffect(() => {
-    const timer = setTimeout(() => setSearchTerm(searchInput.trim()), 350);
-    return () => clearTimeout(timer);
-  }, [searchInput]);
+  const searchTerm = useDebouncedValue(searchInput.trim(), 350);
 
   // A new search term restarts pagination from the first page.
   const filterSignature = JSON.stringify(searchTerm);
@@ -259,7 +247,7 @@ function StockSegment() {
                         {detail?.minStockLevel != null ? `${formatQuantity(detail.minStockLevel)} ${unit}` : "—"}
                       </td>
                       <td>
-                        <span className={`vendor-status ${status.className}`}>{status.label}</span>
+                        <StatusBadge status={status.badge}>{status.label}</StatusBadge>
                       </td>
                       <td>{stock?.lastTransactionDate ? formatDateTime(stock.lastTransactionDate) : "—"}</td>
                     </tr>
@@ -270,29 +258,7 @@ function StockSegment() {
           </div>
         )}
 
-        <div className="panel-pagination">
-          <span>
-            Səhifə {pageNumber}/{pageCount}
-          </span>
-          <div style={{ display: "flex", gap: 8 }}>
-            <button
-              type="button"
-              className="panel-btn panel-btn-sm"
-              disabled={pageNumber <= 1}
-              onClick={() => setPageNumber((p) => Math.max(1, p - 1))}
-            >
-              Əvvəlki
-            </button>
-            <button
-              type="button"
-              className="panel-btn panel-btn-sm"
-              disabled={pageNumber >= pageCount}
-              onClick={() => setPageNumber((p) => p + 1)}
-            >
-              Növbəti
-            </button>
-          </div>
-        </div>
+        <Pagination page={pageNumber} pageCount={pageCount} onChange={setPageNumber} label={<>Səhifə {pageNumber}/{pageCount}</>} />
       </div>
     </>
   );

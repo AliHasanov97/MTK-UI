@@ -1,3 +1,4 @@
+import { cache } from "react";
 import { apiFetch, apiFetchFile, apiUploadFile, saveBlobAsFile } from "./client";
 import { apiConfig } from "./config";
 import { QueryComparisonType, SortDirection, type QueryFilter } from "./buildings";
@@ -78,10 +79,34 @@ export async function getLatestArticles(count = 5): Promise<Article[]> {
 /**
  * Tək xəbər (hər oxunuşda baxış sayı artır). Backend bu endpoint-də statusu yoxlamır,
  * ona görə yalnız yayımlanmış xəbər qaytarılır — qaralama və arxiv burada gizlədilir.
+ *
+ * `cache()` sarğısı vacibdir: `generateMetadata` və səhifə eyni request-də çağırır,
+ * sarğı olmadan backend iki sorğu alır və `viewCount` iki dəfə artır.
  */
-export async function getPublishedArticle(id: string): Promise<Article | null> {
+export const getPublishedArticle = cache(async (id: string): Promise<Article | null> => {
   const article = await publicGet<Article>(`api/communications/articles/${id}`);
   return article && article.status === "Published" ? article : null;
+});
+
+/** Sitemap üçün minimal xəbər məlumatı. */
+export type SitemapArticle = { id: string; publishedAt: string | null; createdAt: string };
+
+/**
+ * Sitemap üçün yayımlanmış xəbərlər. `publicGet`-dən fərqli olaraq keşlənir
+ * (`revalidate: 3600`) — sitemap hər sorğuda backend-ə getməsin. Backend
+ * əlçatmazsa boş siyahı qaytarır, sitemap yenə qurulur.
+ */
+export async function getArticlesForSitemap(limit = 200): Promise<SitemapArticle[]> {
+  try {
+    const res = await fetch(
+      new URL(`api/communications/articles/latest?count=${limit}`, apiConfig.baseUrl),
+      { next: { revalidate: 3600 }, signal: AbortSignal.timeout(4000) },
+    );
+    if (!res.ok) return [];
+    return ((await res.json()) as Envelope<SitemapArticle[]>).data ?? [];
+  } catch {
+    return [];
+  }
 }
 
 // ---------- Admin ----------

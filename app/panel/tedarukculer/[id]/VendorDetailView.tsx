@@ -4,7 +4,6 @@ import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { useAuth } from "../../../lib/auth/AuthContext";
 import { useCanDoEverything, useCanPay } from "../../../lib/auth/roles";
-import { ApiError } from "../../../lib/api/client";
 import { formatDateTime } from "../../../lib/format";
 import {
   VENDOR_TYPE_LABELS,
@@ -21,27 +20,19 @@ import {
   type VendorChargeResponse,
 } from "../../../lib/api/vendorCharges";
 import { getPaymentsByVendor, type PaymentResponse } from "../../../lib/api/payments";
-import { PaymentsTable, lastPaymentDate, useCreatedBy } from "../../binalar/finance";
+import { PaymentsTable, lastPaymentDate, useCreatedBy } from "../../shared/finance";
 import { Modal } from "../../Modal";
 import { useConfirm } from "../../../components/ConfirmDialog";
+import { createErrorMessages } from "../../shared/errors";
+import { formatMoney } from "../../shared/format";
+import { StatusBadge } from "../../shared/ui/StatusBadge";
+import { TableActions } from "../../shared/ui/TableActions";
 
-const money = new Intl.NumberFormat("az-AZ", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-const formatMoney = (n: number) => `${money.format(n)} ₼`;
 const dateOnly = (iso: string) => iso.slice(0, 10);
-
-function errorMessage(err: unknown) {
-  if (err instanceof ApiError) {
-    if (err.status === 401 || err.status === 403) {
-      return "Bu əməliyyat üçün icazəniz yoxdur (401/403).";
-    }
-    if (err.status === 404) {
-      return "Tədarükçü tapılmadı.";
-    }
-    return `Backend xətası (${err.status}): ${err.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
+const errorMessage = createErrorMessages({
+  denied: "Bu əməliyyat üçün icazəniz yoxdur (401/403).",
+  notFound: "Tədarükçü tapılmadı.",
+});
 function initials(name: string) {
   const parts = name.trim().split(/\s+/);
   return parts
@@ -167,9 +158,9 @@ export function VendorDetailView({ vendorId }: { vendorId: string }) {
               Ödəniş et
             </button>
           )}
-          <span className={`vendor-status ${vendor.isActive ? "vendor-status-active" : "vendor-status-suspended"}`}>
+          <StatusBadge status={vendor.isActive ? "active" : "suspended"}>
             {vendor.isActive ? "Aktiv" : "Dayandırılıb"}
-          </span>
+          </StatusBadge>
         </div>
         <div className="owner-hero-stats">
           <div className="owner-hero-stat">
@@ -238,7 +229,7 @@ export function VendorDetailView({ vendorId }: { vendorId: string }) {
                         </span>
                       </td>
                       <td>
-                        <div className="data-table-actions">
+                        <TableActions>
                           {canMakePayments && canPay && (
                             <button
                               type="button"
@@ -259,7 +250,7 @@ export function VendorDetailView({ vendorId }: { vendorId: string }) {
                               Ləğv et
                             </button>
                           )}
-                        </div>
+                        </TableActions>
                       </td>
                     </tr>
                   );

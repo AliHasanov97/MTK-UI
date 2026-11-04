@@ -2,8 +2,8 @@
 
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { useAuth } from "../../lib/auth/AuthContext";
 import { searchOwners, type OwnerListItem } from "../../lib/api/owners";
+import { useAccessToken } from "../shared/hooks/useAccessToken";
 
 // Modals scroll (max-height + overflow-y:auto), so a plain absolutely
 // positioned dropdown can get clipped near the bottom — same issue the
@@ -18,7 +18,7 @@ export function OwnerPicker({
   onSelect: (owner: OwnerListItem | null) => void;
   label?: string;
 }) {
-  const auth = useAuth();
+  const authToken = useAccessToken();
   const [query, setQuery] = useState("");
   const [results, setResults] = useState<OwnerListItem[]>([]);
   const [open, setOpen] = useState(false);
@@ -27,19 +27,19 @@ export function OwnerPicker({
   const panelRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    if (auth.status !== "authenticated") return;
+    if (!authToken) return;
     const timer = setTimeout(() => {
       const trimmed = query.trim();
       if (!trimmed) {
         setResults([]);
         return;
       }
-      searchOwners(auth.accessToken, { searchTerm: trimmed, pageSize: 8 })
+      searchOwners(authToken, { searchTerm: trimmed, pageSize: 8 })
         .then((res) => setResults(res.items))
         .catch(() => setResults([]));
     }, 300);
     return () => clearTimeout(timer);
-  }, [auth, query]);
+  }, [authToken, query]);
 
   useEffect(() => {
     if (!open) return;

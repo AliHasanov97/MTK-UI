@@ -2,27 +2,21 @@
 
 import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
-import { useAuth } from "../../lib/auth/AuthContext";
-import { ApiError } from "../../lib/api/client";
 import { formatDateTime } from "../../lib/format";
 import { getCurrentUser } from "../../lib/api/identity";
 import { getOwnerByUserId, type Owner } from "../../lib/api/owners";
 import { GARAGE_TYPE_LABELS, type GarageTypeKey } from "../../lib/api/garages";
-import { BalanceTag, OwnerChargesPanel, OwnerPaymentsPanel, formatSigned, useCreatedBy } from "../binalar/finance";
+import { BalanceTag, OwnerChargesPanel, OwnerPaymentsPanel, formatSigned, useCreatedBy } from "../shared/finance";
 import { getOwnerBalance, getPropertyBalance, searchPayments } from "../../lib/api/payments";
 import { QueryComparisonType, SortDirection } from "../../lib/api/buildings";
+import { createErrorMessages } from "../shared/errors";
+import { useAccessToken } from "../shared/hooks/useAccessToken";
 
 type Tab = "apartments" | "garages" | "charges" | "payments";
 
-function errorMessage(err: unknown) {
-  if (err instanceof ApiError) {
-    if (err.status === 401 || err.status === 403) return "Bu əməliyyat üçün icazəniz yoxdur.";
-    if (err.status === 404) return "Sizin adınıza bağlı sahib qeydi tapılmadı. Zəhmət olmasa idarəçi ilə əlaqə saxlayın.";
-    return `Backend xətası (${err.status}): ${err.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
+const errorMessage = createErrorMessages({
+  notFound: "Sizin adınıza bağlı sahib qeydi tapılmadı. Zəhmət olmasa idarəçi ilə əlaqə saxlayın.",
+});
 function initials(fullName: string) {
   const parts = fullName.trim().split(/\s+/);
   return parts
@@ -41,7 +35,7 @@ function initials(fullName: string) {
 // mövcud /search endpoint-lərindən istifadə edir), çünki illər üzrə yığılan
 // tam siyahını bir dəfəyə çəkib göstərmək səhifəni ağırlaşdırır.
 export function ProfilView() {
-  const auth = useAuth();
+  const authToken = useAccessToken();
   const [owner, setOwner] = useState<Owner | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [tab, setTab] = useState<Tab>("apartments");
@@ -50,29 +44,29 @@ export function ProfilView() {
   const [lastPaymentDate, setLastPaymentDate] = useState<string | null>(null);
   const [propertyBalances, setPropertyBalances] = useState<Record<string, number>>({});
   const balanceCreatedBy = useCreatedBy(
-    auth.status === "authenticated" ? auth.accessToken : "",
+    !!authToken ? authToken : "",
     "OwnerBalance",
     ownerBalanceId,
   );
 
   const load = useCallback(() => {
-    if (auth.status !== "authenticated") return;
-    getCurrentUser(auth.accessToken)
-      .then((user) => getOwnerByUserId(auth.accessToken, user.id))
+    if (!authToken) return;
+    getCurrentUser(authToken)
+      .then((user) => getOwnerByUserId(authToken, user.id))
       .then((res) => {
         setOwner(res);
         setError(null);
       })
       .catch((err) => setError(errorMessage(err)));
-  }, [auth]);
+  }, [authToken]);
 
   useEffect(() => {
     load();
   }, [load]);
 
   const loadSummary = useCallback(() => {
-    if (auth.status !== "authenticated" || !owner) return;
-    getOwnerBalance(auth.accessToken, owner.id)
+    if (!authToken || !owner) return;
+    getOwnerBalance(authToken, owner.id)
       .then((balance) => {
         setOwnerBalance(balance.currentBalance);
         setOwnerBalanceId(balance.id);
@@ -80,7 +74,7 @@ export function ProfilView() {
       .catch(() => {
         // Surfaced via the hero stat defaulting to 0; not worth a page-level error.
       });
-    searchPayments(auth.accessToken, {
+    searchPayments(authToken, {
       filters: [{ columnName: "OwnerId", comparison: QueryComparisonType.Equals, value: owner.id }],
       sortCriteria: { columnName: "PaymentDate", direction: SortDirection.Descending },
       page: 0,
@@ -90,14 +84,14 @@ export function ProfilView() {
       .catch(() => {
         // Surfaced via the hero stat staying empty.
       });
-  }, [auth, owner]);
+  }, [authToken, owner]);
 
   useEffect(() => {
     loadSummary();
   }, [loadSummary]);
 
   const loadPropertyBalances = useCallback(() => {
-    if (auth.status !== "authenticated" || !owner) return;
+    if (!authToken || !owner) return;
     const propertyIds = [...owner.apartments.map((a) => a.id), ...owner.garages.map((g) => g.id)];
     if (propertyIds.length === 0) {
       Promise.resolve().then(() => setPropertyBalances({}));
@@ -105,20 +99,20 @@ export function ProfilView() {
     }
     Promise.all(
       propertyIds.map((id) =>
-        getPropertyBalance(auth.accessToken, id).then((b) => [id, b.currentBalance] as const),
+        getPropertyBalance(authToken, id).then((b) => [id, b.currentBalance] as const),
       ),
     )
       .then((pairs) => setPropertyBalances(Object.fromEntries(pairs)))
       .catch(() => {
         // Surfaced via the per-row BalanceTag defaulting to 0; not worth a page-level error.
       });
-  }, [auth, owner]);
+  }, [authToken, owner]);
 
   useEffect(() => {
     loadPropertyBalances();
   }, [loadPropertyBalances]);
 
-  if (auth.status !== "authenticated") return null;
+  if (!authToken) return null;
 
   if (error) {
     return (
@@ -281,8 +275,8 @@ export function ProfilView() {
         </section>
       )}
 
-      {tab === "charges" && <OwnerChargesPanel accessToken={auth.accessToken} ownerId={owner.id} />}
-      {tab === "payments" && <OwnerPaymentsPanel accessToken={auth.accessToken} ownerId={owner.id} />}
+      {tab === "charges" && <OwnerChargesPanel accessToken={authToken} ownerId={owner.id} />}
+      {tab === "payments" && <OwnerPaymentsPanel accessToken={authToken} ownerId={owner.id} />}
     </div>
   );
 }

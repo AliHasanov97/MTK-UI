@@ -4,7 +4,6 @@ import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { useAuth } from "../../../../lib/auth/AuthContext";
 import { useCanDoEverything, useMyOwnerId } from "../../../../lib/auth/roles";
-import { ApiError } from "../../../../lib/api/client";
 import { formatDateTime } from "../../../../lib/format";
 import {
   assignOwnerToApartment,
@@ -25,22 +24,13 @@ import {
   lastPaymentDate,
   usePropertyDebtGate,
   usePropertyFinance,
-} from "../../finance";
+} from "../../../shared/finance";
 import { EntityLink, entityHref } from "../../../EntityLinks";
-
-function errorMessage(err: unknown) {
-  if (err instanceof ApiError) {
-    if (err.status === 401 || err.status === 403) {
-      return "Bu əməliyyat üçün icazəniz yoxdur (401/403).";
-    }
-    if (err.status === 404) {
-      return "Mənzil tapılmadı.";
-    }
-    return `Backend xətası (${err.status}): ${err.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
+import { createErrorMessages } from "../../../shared/errors";
+const errorMessage = createErrorMessages({
+  denied: "Bu əməliyyat üçün icazəniz yoxdur (401/403).",
+  notFound: "Mənzil tapılmadı.",
+});
 export function ApartmentDetailView({ apartmentId }: { apartmentId: string }) {
   const auth = useAuth();
   const canManage = useCanDoEverything();

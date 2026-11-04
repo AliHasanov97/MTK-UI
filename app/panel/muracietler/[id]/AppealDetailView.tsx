@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 import { useAuth } from "../../../lib/auth/AuthContext";
-import { ApiError } from "../../../lib/api/client";
 import { hasAnyRole, ROLES } from "../../../lib/auth/roleConstants";
 import {
   getAppealById,
@@ -20,21 +19,11 @@ import {
 } from "../../../lib/api/appeals";
 import "../appeals.css";
 import { EntityLink, entityHref, useOwnerIdsByUser } from "../../EntityLinks";
-
-function errorMessage(err: unknown) {
-  if (err instanceof ApiError) {
-    if (err.status === 401 || err.status === 403) return "Bu müraciətə icazəniz yoxdur.";
-    try {
-      const body = JSON.parse(err.message) as { error?: string };
-      if (body.error) return body.error;
-    } catch {
-      /* mətn JSON deyil */
-    }
-    return `Backend xətası (${err.status}): ${err.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
+import { createErrorMessages } from "../../shared/errors";
+const errorMessage = createErrorMessages({
+  denied: "Bu müraciətə icazəniz yoxdur.",
+  parseJsonBody: true,
+});
 const formatDateTime = (iso: string) =>
   new Date(iso).toLocaleString("az-AZ", { day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" });
 

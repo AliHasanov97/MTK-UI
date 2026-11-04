@@ -3,6 +3,8 @@ export type Module = {
   title: string;
   text: string;
   points: string[];
+  /** Uyğun yazılı təlimatın `guides.ts` slug-ı (daxili linkləmə üçün). */
+  guideSlug?: string;
 };
 
 export const modules: Module[] = [
@@ -11,48 +13,56 @@ export const modules: Module[] = [
     title: "Binalar və mənzillər",
     text: "Məhəllənin bütün fondu bir yerdə.",
     points: ["Binalar, mənzillər, qarajlar", "Sahiblər və sahiblik tarixçəsi", "İzometrik bina sxemi"],
+    guideSlug: "binalar",
   },
   {
     icon: "₼",
     title: "Müqavilə və borclar",
     text: "Tarifə əsasən avtomatik hesablama.",
     points: ["Müqavilələr, müştərilər, tədarükçülər", "Hesablar, avans və qismən ödənişlər", "Sahib üzrə borc izləmə"],
+    guideSlug: "muqavileler",
   },
   {
     icon: "⇄",
     title: "Tranzaksiyalar",
     text: "Hər gəlir və xərcin izlənə bilən qeydi.",
     points: ["Ümumi mühasibat kitabı", "Xərc və gəlir daxiletmə formaları", "Qəbz və sənəd əlavələri"],
+    guideSlug: "tranzaksiyalar",
   },
   {
     icon: "▩",
     title: "Hesabatlar",
     text: "Maliyyə mənzərəsi bir baxışda.",
     points: ["Ödəniş qrafiki", "Ümumi maliyyə hesabatı", "Sahib üçün şəxsi hesabat"],
+    guideSlug: "hesabatlar",
   },
   {
     icon: "▦",
     title: "İnventar və anbar",
     text: "Material və avadanlıq uçotu.",
     points: ["Anbar və materiallar", "Daxilolmalar (qaimələr)", "Çıxarışlar və qalıq"],
+    guideSlug: "inventar",
   },
   {
     icon: "◈",
     title: "HR və əmək haqqı",
     text: "İşçi heyətinin tam idarəsi.",
     points: ["İşçilər, ərizələr, əmrlər", "Tabel və istehsalat təqvimi", "Əmək haqqı və məzuniyyət ödənişləri"],
+    guideSlug: "hr",
   },
   {
     icon: "✳",
     title: "Müraciətlər",
     text: "Sakinlərlə açıq əlaqə.",
     points: ["Müraciətin qeydiyyatı", "Statusun izlənməsi", "Məsul şəxsə yönləndirmə"],
+    guideSlug: "muraciyetler",
   },
   {
     icon: "◐",
     title: "İcazələr və audit",
     text: "Hər kəs yalnız öz səlahiyyətində.",
     points: ["İstifadəçilər, rollar, qruplar", "Rol əsaslı giriş", "Audit qeydləri — kim nə etdi"],
+    guideSlug: "istifadeciler",
   },
 ];
 

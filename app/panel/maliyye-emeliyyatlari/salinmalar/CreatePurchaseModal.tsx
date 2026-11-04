@@ -2,8 +2,6 @@
 
 import { useEffect, useState, type FormEvent } from "react";
 import { createPortal } from "react-dom";
-import { useAuth } from "../../../lib/auth/AuthContext";
-import { ApiError } from "../../../lib/api/client";
 import {
   UNIT_LABELS,
   getAllStock,
@@ -24,15 +22,8 @@ import {
   BulkNomenclaturePicker,
   type BulkNomenclatureLine,
 } from "../../BulkNomenclaturePicker";
-
-function errorMessage(error: unknown) {
-  if (error instanceof ApiError) {
-    if (error.status === 401 || error.status === 403) return "Bu əməliyyat üçün icazəniz yoxdur.";
-    return `Backend xətası (${error.status}): ${error.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
+import { errorMessage } from "../../shared/errors";
+import { useAccessToken } from "../../shared/hooks/useAccessToken";
 const money = (amount: number) =>
   `${amount.toLocaleString("az-AZ", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} ₼`;
 
@@ -45,7 +36,7 @@ export function CreatePurchaseModal({
   onClose: () => void;
   onSaved: (purchaseId: string) => void;
 }) {
-  const auth = useAuth();
+  const authToken = useAccessToken();
   const [vendors, setVendors] = useState<VendorListResult[] | null>(purchase ? [] : null);
   const [nomenclatures, setNomenclatures] = useState<NomenclatureListItem[] | null>(null);
   const [stock, setStock] = useState<Record<string, number>>({});
@@ -70,27 +61,27 @@ export function CreatePurchaseModal({
   const [saving, setSaving] = useState(false);
 
   useEffect(() => {
-    if (auth.status !== "authenticated") return;
+    if (!authToken) return;
 
     if (!purchase) {
-      searchVendors(auth.accessToken, { pageSize: 200 })
+      searchVendors(authToken, { pageSize: 200 })
         .then((result) => setVendors(result.vendors.filter((vendor) => vendor.isActive)))
         .catch((err: unknown) => setError(errorMessage(err)));
     }
 
-    searchNomenclatures(auth.accessToken, { pageSize: 500 })
+    searchNomenclatures(authToken, { pageSize: 500 })
       .then((result) => setNomenclatures(result.nomenclatures.filter((item) => item.isActive)))
       .catch((err: unknown) => setError(errorMessage(err)));
 
-    getAllStock(auth.accessToken, 1, 500)
+    getAllStock(authToken, 1, 500)
       .then((items) =>
         setStock(Object.fromEntries(items.map((item) => [item.nomenclatureId, item.quantityOnHand]))),
       )
       .catch(() => setStock({}));
-  }, [auth, purchase]);
+  }, [authToken, purchase]);
 
-  if (auth.status !== "authenticated") return null;
-  const accessToken = auth.accessToken;
+  if (!authToken) return null;
+  const accessToken = authToken;
   const nomenclatureById = new Map((nomenclatures ?? []).map((item) => [item.id, item]));
   const total = lines.reduce((sum, line) => {
     const quantity = Number(line.quantity);

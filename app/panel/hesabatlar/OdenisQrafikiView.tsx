@@ -3,9 +3,7 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { createPortal } from "react-dom";
 import Link from "next/link";
-import { useAuth } from "../../lib/auth/AuthContext";
 import { useCanPay } from "../../lib/auth/roles";
-import { ApiError, saveBlobAsFile } from "../../lib/api/client";
 import { SortDirection, searchApartments, type Apartment } from "../../lib/api/buildings";
 import { searchGarages, type GarageListItem } from "../../lib/api/garages";
 import {
@@ -14,10 +12,13 @@ import {
   type AnnualPaymentReportResponse,
   type PropertyAnnualReportRow,
 } from "../../lib/api/payments";
-import { BalanceTag } from "../binalar/finance";
+import { BalanceTag } from "../shared/finance";
 import { ColumnFilter } from "../ColumnFilter";
 import { FilterChip, MobileFilterBar } from "../MobileFilterBar";
 import { EntityLink, entityHref } from "../EntityLinks";
+import { errorMessage } from "../shared/errors";
+import { saveBlobAsFile } from "../../lib/api/client";
+import { useAccessToken } from "../shared/hooks/useAccessToken";
 
 // One big pull for the property lists — same pattern as Borclar/Tranzaksiyalar: the
 // server-side filter can only express one comparison and the grid needs every
@@ -34,15 +35,6 @@ const AZ_MONTHS_FULL = [
   "Yanvar", "Fevral", "Mart", "Aprel", "May", "İyun",
   "İyul", "Avqust", "Sentyabr", "Oktyabr", "Noyabr", "Dekabr",
 ];
-
-function errorMessage(err: unknown) {
-  if (err instanceof ApiError) {
-    if (err.status === 401 || err.status === 403) return "Bu əməliyyat üçün icazəniz yoxdur.";
-    return `Backend xətası (${err.status}): ${err.message}`;
-  }
-  return "Backend-ə qoşulmaq mümkün olmadı.";
-}
-
 // Rendered through a portal straight into <body> — a CSS pseudo-element tooltip
 // anchored inside the table gets clipped by the table's own horizontal-scroll
 // container (overflow-x:auto clips any content that pops outside its box, in
@@ -109,7 +101,7 @@ const DEBT_OPTIONS = [
 ];
 
 export function OdenisQrafikiView() {
-  const auth = useAuth();
+  const authToken = useAccessToken();
   const canExport = useCanPay();
   const [apartments, setApartments] = useState<Apartment[] | null>(null);
   const [garages, setGarages] = useState<GarageListItem[] | null>(null);
@@ -125,8 +117,8 @@ export function OdenisQrafikiView() {
   const [exporting, setExporting] = useState(false);
 
   const load = useCallback(() => {
-    if (auth.status !== "authenticated") return;
-    const token = auth.accessToken;
+    if (!authToken) return;
+    const token = authToken;
     Promise.all([
       searchApartments(token, {
         pageSize: FETCH_SIZE,
@@ -142,19 +134,19 @@ export function OdenisQrafikiView() {
         setError(null);
       })
       .catch((err) => setError(errorMessage(err)));
-  }, [auth, year]);
+  }, [authToken, year]);
 
   useEffect(() => {
     load();
   }, [load]);
 
   async function handleExport() {
-    if (auth.status !== "authenticated") return;
+    if (!authToken) return;
     setExporting(true);
     setError(null);
     try {
       const propertyType = typeFilter === "apartment" ? "Apartment" : "Garage";
-      const { blob, fileName } = await exportAnnualPaymentReport(auth.accessToken, year, propertyType);
+      const { blob, fileName } = await exportAnnualPaymentReport(authToken, year, propertyType);
       saveBlobAsFile(blob, fileName);
     } catch (err) {
       setError(errorMessage(err));
@@ -197,7 +189,7 @@ export function OdenisQrafikiView() {
     return map;
   }, [report]);
 
-  if (auth.status !== "authenticated") return null;
+  if (!authToken) return null;
 
   // Qarajların binası olmur: "Bina" sütunu və filtri yalnız Mənzillər tabında göstərilir
   const isApartments = typeFilter === "apartment";

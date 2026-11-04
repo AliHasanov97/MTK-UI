@@ -1,8 +1,16 @@
 import type { Metadata } from "next";
 import { SiteShell } from "../components/SiteShell";
 import { PageHero } from "../components/PageHero";
+import { pageMetadata } from "../lib/seo";
 
-export const metadata: Metadata = { title: "Məxfilik və istifadə şərtləri" };
+export function generateMetadata(): Promise<Metadata> {
+  return pageMetadata({
+    title: "Məxfilik və istifadə şərtləri",
+    description:
+      "Şəxsi məlumatların toplanması, saxlanması və istifadəsi, istifadəçi hüquqları və sistemdən istifadə şərtləri.",
+    path: "/mexfilik",
+  });
+}
 
 export default function PrivacyPage() {
   return (

@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { useAuth } from "../../../../lib/auth/AuthContext";
 import {
   QueryComparisonType,
   listApartmentsByBuilding,
@@ -11,6 +10,7 @@ import {
 } from "../../../../lib/api/buildings";
 import { searchCharges } from "../../../../lib/api/payments";
 import { Modal } from "../../../Modal";
+import { useAccessToken } from "../../../shared/hooks/useAccessToken";
 
 // Open charges for the whole building are summed client-side (there is no
 // building-level debt report), so they are fetched in one large page.
@@ -82,14 +82,14 @@ export function BuildingSchemeModal({
   debtByApartment?: Map<string, number> | null;
   onClose: () => void;
 }) {
-  const auth = useAuth();
+  const authToken = useAccessToken();
   const [loadedApartments, setLoadedApartments] = useState<Apartment[] | null>(null);
   const [loadedDebt, setLoadedDebt] = useState<Map<string, number> | null>(null);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    if (preloadedApartments || auth.status !== "authenticated") return;
-    const accessToken = auth.accessToken;
+    if (preloadedApartments || !authToken) return;
+    const accessToken = authToken;
     listApartmentsByBuilding(accessToken, building.id)
       .then((apartments) => {
         setLoadedApartments(apartments);
@@ -98,7 +98,7 @@ export function BuildingSchemeModal({
           .catch(() => setLoadedDebt(new Map()));
       })
       .catch(() => setError("Mənzillər yüklənmədi."));
-  }, [auth, building.id, preloadedApartments]);
+  }, [authToken, building.id, preloadedApartments]);
 
   const apartments = preloadedApartments ?? loadedApartments;
   const debtByApartment = preloadedApartments ? (preloadedDebt ?? null) : loadedDebt;
