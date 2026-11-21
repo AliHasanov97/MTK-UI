@@ -1,4 +1,3 @@
-import { NextResponse, type NextRequest } from "next/server";
 import { getApkFile } from "@/lib/apkRelease";
 
 export const dynamic = "force-dynamic";
@@ -29,12 +28,19 @@ a{display:inline-block;padding:10px 18px;border-radius:10px;background:#2f6b4f;c
   });
 }
 
-export async function GET(request: NextRequest) {
+export async function GET() {
   const apk = getApkFile();
 
   if (!apk) {
     return unavailable("Tətbiq faylı hələ yerləşdirilməyib. Bir az sonra yenidən cəhd edin.");
   }
 
-  return NextResponse.redirect(new URL(apk.url, request.url), 307);
+  // Nisbi `Location` qaytarırıq. `NextResponse.redirect` mütləq URL tələb edir və
+  // `request.url` Docker/proxy arxasında daxili ünvanı (`0.0.0.0:3000`) verir —
+  // nəticədə istifadəçi yanlış host-a yönləndirilirdi. Brauzer nisbi yolu cari
+  // domenə görə özü həll edir.
+  return new Response(null, {
+    status: 307,
+    headers: { Location: apk.url, "Cache-Control": "no-store" },
+  });
 }
