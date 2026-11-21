@@ -1,0 +1,252 @@
+{
+  "panel": {
+    "buildings": {
+      "pages": {
+        "apartments": {
+          "title": "Mənzillər",
+          "lead": "Bütün mənzillər və sahiblik məlumatları — bina üzrə filtrləyə bilərsiniz."
+        },
+        "buildingList": {
+          "title": "Binalar",
+          "lead": "Bütün binalar və yeni bina/mənzil yaratmaq."
+        },
+        "buildingDetail": {
+          "title": "Bina",
+          "lead": "Binanın təfərrüatları, mənzilləri və maliyyə vəziyyəti."
+        },
+        "apartmentDetail": {
+          "title": "Mənzil",
+          "lead": "Mənzilin təfərrüatları və mülkiyyət məlumatı."
+        },
+        "garages": {
+          "title": "Qarajlar",
+          "lead": "Bütün qarajlar və sahiblik məlumatları."
+        },
+        "garageDetail": {
+          "title": "Qaraj",
+          "lead": "Qarajın təfərrüatları və mülkiyyət məlumatı."
+        },
+        "owners": {
+          "title": "Sahiblər",
+          "lead": "Bütün mənzil sahibləri və əlaqə məlumatları."
+        },
+        "ownerDetail": {
+          "title": "Sahib",
+          "lead": "Mənzil sahibinin əlaqə məlumatları və mülkiyyət xülasəsi."
+        }
+      },
+      "building": "Bina",
+      "buildings": "Binalar",
+      "apartment": "Mənzil",
+      "apartments": "Mənzillər",
+      "garage": "Qaraj",
+      "garages": "Qarajlar",
+      "owner": "Sahib",
+      "owners": "Sahiblər",
+      "number": "Nömrə",
+      "floor": "Mərtəbə",
+      "room": "Otaq",
+      "roomCount": "Otaq sayı",
+      "area": "Sahə",
+      "areaSqm": "Sahə (m²)",
+      "ownerColumn": "Sahibi",
+      "noOwner": "Sahibsiz",
+      "floorLabel": "{floor}-cü mərtəbə",
+      "roomsLabel": "{count} otaqlı",
+      "areaValue": "{area} m²",
+      "createdBy": "Əməliyyatı icra etdi: {name}",
+      "createdByHeader": "Əməliyyatı icra etdi",
+      "creator": "Yaradan",
+      "balance": "Balans",
+      "totalBalance": "Ümumi balans",
+      "lastPayment": "Son ödəniş",
+      "openDebt": "Açıq borc",
+      "debt": "Borc",
+      "debtTag": "Borc",
+      "action": "Əməliyyat",
+      "percentOnly": "{percent}%",
+      "clearFilters": "Filtrləri təmizlə",
+      "clearFiltersCount": "Filtrləri təmizlə ({count})",
+      "backToApartments": "Mənzillərə qayıt",
+      "backToProfile": "Profilimə qayıt",
+      "backToBuildings": "Binalara qayıt",
+      "goToApartment": "Mənzilə keç →",
+      "denied": "İcazəniz yoxdur",
+      "apartmentNotYours": "Bu mənzil sizin adınıza qeydə alınmayıb.",
+      "garageNotYours": "Bu qaraj sizin adınıza qeydə alınmayıb.",
+      "apartmentNotFound": "Mənzil tapılmadı.",
+      "garageNotFound": "Qaraj tapılmadı.",
+      "ownerNotFound": "Sahib tapılmadı.",
+      "status": {
+        "Active": "Aktiv",
+        "Vacant": "Boş",
+        "InTransfer": "Köçürmədə",
+        "Inactive": "Deaktiv",
+        "UnderConstruction": "Tikintidə",
+        "UnderMaintenance": "Təmirdə"
+      },
+      "garageType": {
+        "OpenParking": "Açıq dayanacaq",
+        "CoveredGarage": "Örtülü qaraj",
+        "Storage": "Anbar yeri"
+      },
+      "buildingsList": {
+        "newBuilding": "+ Yeni bina",
+        "empty": "Hələ heç bir bina qeydə alınmayıb.",
+        "rowTitle": "Bina səhifəsinə keç",
+        "occupancyShort": "{owned} sahibli, {vacant} boş",
+        "noDebt": "Borc yoxdur",
+        "debtorsCount": "{count, plural, one {# borclu mənzil} other {# borclu mənzil}}"
+      },
+      "createBuilding": {
+        "title": "Yeni bina",
+        "street": "Küçə",
+        "city": "Şəhər",
+        "district": "Rayon"
+      },
+      "buildingHero": {
+        "scheme": "Sxem",
+        "apartmentTypes": "Mənzil tipləri",
+        "addApartment": "+ Mənzil",
+        "apartmentsStat": "Mənzil",
+        "ownedVacant": "Sahibli / boş",
+        "totalArea": "Ümumi sahə",
+        "openDebt": "Açıq borc",
+        "debtorApartments": "Borclu mənzil"
+      },
+      "apartmentsList": {
+        "searchPlaceholder": "Axtar (nömrə, bina, sahibi, status…)",
+        "totalPage": "Cəmi {count, plural, one {# mənzil} other {# mənzil}} — səhifə {page}/{pages}"
+      },
+      "apartmentsSection": {
+        "searchPlaceholder": "Axtar (mənzil nömrəsi, sahib…)",
+        "count": "{count, plural, one {# mənzil} other {# mənzil}}",
+        "debtor": "Borclu",
+        "clear": "Borcsuz",
+        "emptyBuilding": "Bu binada hələ mənzil yoxdur."
+      },
+      "scheme": {
+        "title": "{building} — bina sxemi",
+        "loading": "Sxem yüklənir…",
+        "loadFailed": "Mənzillər yüklənmədi.",
+        "empty": "Bu binada hələ mənzil yoxdur — sxem mənzil əlavə edildikdən sonra görünəcək.",
+        "modeAria": "Sxem rejimi",
+        "modeOwnership": "Sahiblik",
+        "modeDebt": "Borc",
+        "modeRooms": "Otaq sayı",
+        "categoryOwned": "Sahibli",
+        "categoryVacant": "Boş",
+        "categoryNoDebt": "Borcsuz",
+        "categoryLowDebt": "Az borc",
+        "categoryHighDebt": "Çox borc",
+        "debtBelow": "Borc < {amount}",
+        "debtAtLeast": "Borc ≥ {amount}",
+        "highlightOnly": "Yalnız bu qrupu vurğula",
+        "occupancy": "Doluluq",
+        "occupancyAria": "{owned} / {total} mənzil sahiblidir",
+        "occupancySummary": "{owned} sahibli · {vacant} boş · {floors} mərtəbə",
+        "debtorsCount": "{count, plural, one {# mənzilin borcu var} other {# mənzilin borcu var}}",
+        "windowTitle": "Mənzil {number} · {rooms} otaq · {area} m²",
+        "windowVacant": "boş",
+        "windowDebt": "borc {amount}",
+        "windowAria": "Mənzil {number}",
+        "selectedTitle": "Mənzil {number}",
+        "roomArea": "Otaq / sahə",
+        "noDebt": "Yoxdur",
+        "hint": "Təfərrüat üçün pəncərəyə (mənzilə) klikləyin."
+      },
+      "apartmentDetail": {
+        "title": "Mənzil {number}",
+        "ownerSection": "Sahibi",
+        "transferOwnership": "Mülkiyyəti köçür",
+        "noOwner": "Bu mənzilin hazırda sahibi yoxdur (boş).",
+        "assignOwner": "Sahib təyin et",
+        "ownershipHistory": "Mülkiyyət tarixçəsi",
+        "noOwnershipHistory": "Hələ mülkiyyət köçürülməsi qeydə alınmayıb.",
+        "previousOwner": "Əvvəlki sahib",
+        "newOwner": "Yeni sahib",
+        "chargesAndPayments": "Borclar və ödənişlər",
+        "assign": "Təyin et",
+        "checkingDebt": "Borc yoxlanılır…",
+        "debtCheckFailed": "Borc yoxlanıla bilmədi: {error}",
+        "retry": "Yenidən cəhd et",
+        "debtBlockTransfer": "Bu mənzil üzrə <strong>{amount}</strong> qalıq borc var. Əvvəlcə borcu ödənilməlidir — borcu olan mənzil köçürülə bilməz.",
+        "debtCheckAborted": "Borc yoxlanıla bilmədi, əməliyyat dayandırıldı.",
+        "transferBlocked": "Bu mənzil üzrə {amount} qalıq borc var — köçürmə mümkün deyil.",
+        "transfer": "Köçür"
+      },
+      "apartmentForm": {
+        "title": "{building} — yeni mənzil",
+        "created": "Mənzil uğurla yaradıldı.",
+        "numberLabel": "Mənzil nömrəsi",
+        "typeLabel": "Mənzil tipi",
+        "noTypesInBuilding": "Bu binada tip yoxdur",
+        "selectPlaceholder": "Seçin…",
+        "addTypeFirst": "Əvvəlcə “Mənzil tipləri” bölməsindən tip əlavə edin.",
+        "typeOption": "{rooms} otaq — {area} m²"
+      },
+      "apartmentTypes": {
+        "title": "{building} — mənzil tipləri",
+        "empty": "Hələ heç bir tip əlavə edilməyib.",
+        "add": "Tip əlavə et"
+      },
+      "garageDetail": {
+        "title": "Qaraj {number}",
+        "noOwner": "Bu qarajın hazırda sahibi yoxdur (boş).",
+        "removeOwner": "Sahibi çıxar",
+        "debtBlockRemove": "Bu qaraj üzrə {amount} qalıq borc var. Əvvəlcə borcu ödənilməlidir — borcu olan qarajın sahibi çıxarıla bilməz.",
+        "debtBlockRemoveRich": "Bu qaraj üzrə <strong>{amount}</strong> qalıq borc var. Əvvəlcə borcu ödənilməlidir — borcu olan qarajın sahibi çıxarıla bilməz.",
+        "confirmRemoveOwner": "<strong>{name}</strong> bu qarajın sahibliyindən çıxarılsın?",
+        "removing": "Yerinə yetirilir…",
+        "remove": "Çıxar",
+        "deleteTitle": "Qarajı sil",
+        "confirmDelete": "<strong>Qaraj {number}</strong> silinsin? Bu əməliyyat geri qaytarıla bilməz.",
+        "deleting": "Silinir…",
+        "editTitle": "{garage} — redaktə"
+      },
+      "garagesList": {
+        "searchPlaceholder": "Axtar (nömrə, növ, sahibi…)",
+        "newGarage": "+ Yeni qaraj",
+        "createTitle": "Yeni qaraj",
+        "ownerOptional": "Sahib (istəyə bağlı)",
+        "totalPage": "Cəmi {count, plural, one {# qaraj} other {# qaraj}} — səhifə {page}/{pages}"
+      },
+      "ownersList": {
+        "searchPlaceholder": "Axtar (ad, e-poçt, telefon…)",
+        "newOwner": "+ Yeni sahib",
+        "fullName": "Ad Soyad",
+        "accountType": "Hesab növü",
+        "registeredUser": "Qeydiyyatlı istifadəçi",
+        "passiveOwner": "Passiv sahib",
+        "active": "Aktiv",
+        "inactive": "Deaktiv",
+        "totalPage": "Cəmi {count, plural, one {# sahib} other {# sahib}} — səhifə {page}/{pages}",
+        "createTitle": "Yeni sahib",
+        "createdTitle": "Hesablı sahib yaradıldı",
+        "createdText": "İstifadəçi hesabı uğurla yaradıldı. Sahib qeydi arxa planda avtomatik yaranır — siyahıda bir neçə saniyə ərzində görünəcək (görünmürsə, səhifəni yeniləyin).",
+        "lastName": "Soyad",
+        "password": "Şifrə",
+        "passiveDescription": "Hesabı olmayan sahib — yalnız məlumat saxlamaq (hesab/borc izləmə) üçündür, sistemə daxil ola bilməz.",
+        "userDescription": "Sistemə daxil ola bilən tam istifadəçi hesabı yaradılır və avtomatik olaraq sahib kimi qeydə alınır."
+      },
+      "ownerDetail": {
+        "tabApartments": "Mənzillər",
+        "tabGarages": "Qarajlar",
+        "tabCharges": "Haqlar",
+        "tabPayments": "Ödənişlər",
+        "passiveOwnerNoAccount": "Passiv sahib (hesabı yoxdur)",
+        "linkToAccount": "Hesaba bağla",
+        "noApartments": "Bu sahibin adına heç bir mənzil qeydə alınmayıb.",
+        "noGarages": "Bu sahibin adına heç bir qaraj qeydə alınmayıb.",
+        "linkText": "Bu passiv sahibi mövcud bir istifadəçi hesabına bağlayın ki, o özü sistemə daxil ola bilsin. Bağladıqdan sonra həmin istifadəçiyə “owner” (Mənzil sahibi) rolunu ayrıca İdentifikasiya → Rollar bölməsindən verməyi unutmayın.",
+        "link": "Bağla"
+      },
+      "pickers": {
+        "change": "Dəyiş",
+        "apartmentOption": "Mənzil {number} — {building}",
+        "apartmentSearchPlaceholder": "Mənzil nömrəsi və ya bina adı ilə axtar…",
+        "ownerSearchPlaceholder": "Ad, email və ya telefonla axtar…"
+      }
+    }
+  }
+}

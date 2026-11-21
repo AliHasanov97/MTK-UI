@@ -1,0 +1,145 @@
+{
+  "panel": {
+    "customers": {
+      "title": "Müştərilər",
+      "lead": "Bizə ödəniş edən kənar tərəflər. Tədarükçülərdən fərqli olaraq, müştərilər bizə borclu olur.",
+      "badge": "Gəlir",
+      "segments": {
+        "label": "Bölmə",
+        "customers": "Müştərilər",
+        "debts": "Borclar"
+      },
+      "type": {
+        "LegalEntity": "Hüquqi şəxs",
+        "Individual": "Fiziki şəxs",
+        "SoleProprietor": "Fərdi sahibkar"
+      },
+      "list": {
+        "searchPlaceholder": "Axtar (ad, VÖEN, rəhbər, e-poçt…)",
+        "newCustomer": "+ Yeni müştəri",
+        "registry": "Müştəri reyestri",
+        "count": "{count} qeyd",
+        "columns": {
+          "customer": "Müştəri",
+          "contact": "Əlaqə",
+          "voen": "VÖEN",
+          "status": "Status"
+        },
+        "noResults": "Nəticə tapılmadı.",
+        "active": "Aktiv",
+        "suspended": "Dayandırılıb",
+        "edit": "Redaktə",
+        "suspend": "Dayandır",
+        "activate": "Aktivləşdir",
+        "delete": "Sil",
+        "confirmDelete": "{name} silinsin? Bu əməliyyat geri qaytarıla bilməz."
+      },
+      "debts": {
+        "summaryAria": "Müştəri borclarının xülasəsi",
+        "openLabel": "Gözlənilən daxilolma",
+        "paidLabel": "Daxil olub",
+        "searchPlaceholder": "Müştəri, xidmət və ya dövr üzrə axtar",
+        "scopeAria": "Borc əhatəsi",
+        "scopeOpen": "Açıq borclar",
+        "scopeAll": "Hamısı",
+        "writeCharge": "+ Borc yaz",
+        "emptyOpenTitle": "Açıq borc yoxdur",
+        "emptyNoneTitle": "Uyğun borc tapılmadı",
+        "emptyText": "Müştəri borcları müqavilə üzrə hər ayın 1-də avtomatik yaranır, istəsəniz «Borc yaz» ilə əl ilə də əlavə edə bilərsiniz.",
+        "groupAria": "{name} borcları",
+        "chargesCount": "{count, plural, one {# haqq} other {# haqq}}",
+        "totalRemaining": "Ümumi qalıq",
+        "receivePayment": "Ödəniş qəbul et",
+        "note": "Müştəri ödənişləri tranzaksiyalar jurnalında gəlir kimi göstərilir. Borcdan artıq ödəniş avans kimi qalır və növbəti borca avtomatik tətbiq olunur.",
+        "confirmCancel": "«{description}» borcu ləğv edilsin?",
+        "customerFallback": "Müştəri"
+      },
+      "form": {
+        "editTitle": "Müştərini redaktə et",
+        "createTitle": "Yeni müştəri",
+        "name": "Ad",
+        "type": "Tip",
+        "voen": "VÖEN",
+        "director": "Rəhbər / təmsilçi",
+        "phone": "Telefon",
+        "email": "E-poçt",
+        "address": "Ünvan",
+        "note": "Qeyd",
+        "save": "Saxla",
+        "create": "Yarat"
+      },
+      "chargeModal": {
+        "title": "Müştəriyə borc yaz",
+        "customer": "Müştəri",
+        "selectRequired": "Müştəri seçin.",
+        "positiveAmount": "Məbləğ müsbət olmalıdır.",
+        "loadingCustomers": "Müştərilər yüklənir…",
+        "noActiveCustomers": "Aktiv müştəri yoxdur.",
+        "customerPlaceholder": "Müştəri seçin…",
+        "description": "Təsvir",
+        "descriptionPlaceholder": "məs. Əlavə xidmət haqqı",
+        "amountLabel": "Məbləğ (₼)",
+        "dueDate": "Son ödəniş tarixi",
+        "submit": "Yaz"
+      },
+      "receiveModal": {
+        "title": "Müştəridən ödəniş",
+        "remaining": "qalıq borc",
+        "amountLabel": "Məbləğ (₼)",
+        "positiveAmount": "Ödəniş məbləği müsbət olmalıdır.",
+        "method": "Ödəniş üsulu",
+        "methods": {
+          "Cash": "Nağd",
+          "BankTransfer": "Bank köçürməsi",
+          "Card": "Kart"
+        },
+        "notes": "Qeyd",
+        "hint": "Ödəniş ən köhnə borcdan başlayaraq bağlanır, artıq hissə avans kimi qalır.",
+        "submit": "Qəbul et"
+      },
+      "detail": {
+        "title": "Müştəri",
+        "lead": "Müştərinin əlaqə məlumatları, müqavilələri, borcları və ödəniş tarixçəsi.",
+        "notFound": "Müştəri tapılmadı.",
+        "back": "← Müştərilərə qayıt",
+        "voen": "VÖEN: {value}",
+        "executedBy": "Əməliyyatı icra etdi",
+        "writeCharge": "+ Borc yaz",
+        "receivePayment": "Ödəniş qəbul et",
+        "active": "Aktiv",
+        "suspended": "Dayandırılıb",
+        "openDebt": "Açıq borc",
+        "advance": "Avans",
+        "overdue": "Gecikmiş",
+        "lastPayment": "Son ödəniş",
+        "contractsTitle": "Müqavilələr",
+        "noContracts": "Bu müştəri ilə hələ müqavilə bağlanmayıb.",
+        "contractColumns": {
+          "number": "Nömrə",
+          "term": "Müddət",
+          "status": "Status"
+        },
+        "debtsTitle": "Borclar",
+        "noDebts": "Hələ heç bir borc yaranmayıb.",
+        "debtColumns": {
+          "description": "Təsvir",
+          "period": "Dövr",
+          "amount": "Məbləğ (₼)",
+          "paid": "Ödənilib (₼)",
+          "outstanding": "Qalıq (₼)",
+          "status": "Status"
+        },
+        "overdueNote": "Son tarix {date} — gecikib",
+        "cancel": "Ləğv et",
+        "confirmCancel": "«{description}» borcu ləğv edilsin?",
+        "paymentsTitle": "Daxil olan ödənişlər",
+        "related": {
+          "debts": "Borclar",
+          "payments": "Ödənişlər",
+          "advance": "Avans",
+          "contracts": "Müqavilələr"
+        }
+      }
+    }
+  }
+}

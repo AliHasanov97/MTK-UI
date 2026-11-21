@@ -1,0 +1,30 @@
+{
+  "panel": {
+    "sharedDebts": {
+      "columns": {
+        "service": "Xidmət",
+        "period": "Dövr",
+        "dueDate": "Son tarix",
+        "amount": "Məbləğ",
+        "paid": "Ödənilib",
+        "outstanding": "Qalıq",
+        "status": "Status"
+      },
+      "serviceCharge": "Xidmət borcu",
+      "overdue": "gecikib",
+      "overdueBadge": "Gecikib",
+      "status": {
+        "Unpaid": "Ödənilməyib",
+        "PartiallyPaid": "Qismən ödənilib",
+        "Paid": "Ödənilib",
+        "Cancelled": "Ləğv edilib"
+      },
+      "summary": {
+        "overdueLabel": "Gecikmiş",
+        "openCount": "{count, plural, one {# ödənilməmiş haqq} other {# ödənilməmiş haqq}}",
+        "overdueCount": "{count, plural, one {# borcun son tarixi keçib} other {# borcun son tarixi keçib}}",
+        "allPeriods": "Bütün dövrlər üzrə"
+      }
+    }
+  }
+}

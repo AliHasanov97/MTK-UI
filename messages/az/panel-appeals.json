@@ -1,0 +1,99 @@
+{
+  "panel": {
+    "appeals": {
+      "title": "Müraciətlər",
+      "titleMine": "Mənim müraciətlərim",
+      "leadStaff": "Sakinlərin müraciətlərini qəbul edin, həll edin.",
+      "leadOwner": "Problem, təklif və suallarınızı buradan göndərin və gedişatını izləyin.",
+      "newAppeal": "+ Yeni müraciət",
+      "statusAria": "Status",
+      "all": "Hamısı",
+      "allCategories": "Bütün kateqoriyalar",
+      "allPriorities": "Bütün prioritetlər",
+      "clearFilters": "Süzgəcləri təmizlə",
+      "errorTitle": "Xəta",
+      "loading": "Yüklənir…",
+      "emptyFilteredTitle": "Bu süzgəclərə uyğun müraciət yoxdur",
+      "emptyTitle": "Hələ müraciət yoxdur",
+      "emptyFilteredText": "Süzgəcləri dəyişin və ya təmizləyin.",
+      "emptyStaffText": "Sakinlər müraciət göndərəndə burada görünəcək.",
+      "emptyOwnerText": "Ehtiyacınız olanda ilk müraciətinizi göndərin.",
+      "sendFirst": "İlk müraciəti göndər",
+      "columns": {
+        "appeal": "Müraciət",
+        "category": "Kateqoriya",
+        "status": "Status",
+        "priority": "Prioritet",
+        "submitter": "Müraciətçi",
+        "comments": "Şərh",
+        "date": "Tarix"
+      },
+      "pagination": "Cəmi {count, plural, one {# müraciət} other {# müraciət}} — səhifə {page}/{pages}",
+      "status": {
+        "1": "Təqdim edilib",
+        "2": "İşlənir",
+        "3": "Həll edilib",
+        "4": "Bağlanıb",
+        "5": "Rədd edilib"
+      },
+      "category": {
+        "1": "Təmir-bərpa",
+        "2": "Texniki",
+        "3": "Maliyyə",
+        "4": "Təmizlik",
+        "5": "Təhlükəsizlik",
+        "6": "Dayanacaq",
+        "7": "Səs-küy",
+        "8": "Ümumi"
+      },
+      "priority": {
+        "1": "Normal",
+        "2": "Yüksək",
+        "3": "Təcili"
+      },
+      "denied": {
+        "list": "Bu bölməyə icazəniz yoxdur.",
+        "detail": "Bu müraciətə icazəniz yoxdur.",
+        "create": "Müraciət göndərməyə icazəniz yoxdur."
+      },
+      "create": {
+        "title": "Yeni müraciət",
+        "category": "Kateqoriya",
+        "titleLabel": "Başlıq",
+        "titlePlaceholder": "Məs: Liftin işləməməsi",
+        "description": "Təsvir",
+        "descriptionPlaceholder": "Problemi ətraflı izah edin: harada, nə vaxtdan, nə baş verir…",
+        "submitting": "Göndərilir…",
+        "submit": "Göndər"
+      },
+      "detail": {
+        "back": "← Müraciətlərə qayıt",
+        "notOpened": "Müraciət açılmadı",
+        "loading": "Yüklənir…",
+        "sentBy": "{name} tərəfindən {date} tarixində göndərilib",
+        "unknownSubmitter": "Naməlum",
+        "description": "Təsvir",
+        "conversation": "Yazışma ({count})",
+        "noComments": "Hələ şərh yoxdur.",
+        "closed": "Bu müraciət bağlanıb, yeni şərh əlavə etmək olmur.",
+        "commentAria": "Şərh",
+        "commentPlaceholder": "Şərh yazın…",
+        "sending": "Göndərilir…",
+        "send": "Göndər",
+        "fromSubmitter": "Müraciətçi",
+        "fromAdministration": "İdarə",
+        "info": "Məlumat",
+        "assignee": "Məsul şəxs",
+        "object": "Obyekt",
+        "apartment": "Mənzil {label}",
+        "garage": "Qaraj {label}",
+        "updatedAt": "Son yenilənmə",
+        "resolvedAt": "Həll edilib",
+        "closedAt": "Bağlanıb",
+        "manage": "İdarəetmə",
+        "changeStatus": "Statusu dəyiş",
+        "statusChanged": "Status dəyişdirildi"
+      }
+    }
+  }
+}

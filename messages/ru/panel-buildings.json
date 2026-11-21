@@ -1,0 +1,252 @@
+{
+  "panel": {
+    "buildings": {
+      "pages": {
+        "apartments": {
+          "title": "Квартиры",
+          "lead": "Все квартиры и данные о владении — можно фильтровать по зданию."
+        },
+        "buildingList": {
+          "title": "Здания",
+          "lead": "Все здания, создание новых зданий и квартир."
+        },
+        "buildingDetail": {
+          "title": "Здание",
+          "lead": "Данные здания, квартиры и финансовое состояние."
+        },
+        "apartmentDetail": {
+          "title": "Квартира",
+          "lead": "Данные квартиры и сведения о праве собственности."
+        },
+        "garages": {
+          "title": "Гаражи",
+          "lead": "Все гаражи и данные о владении."
+        },
+        "garageDetail": {
+          "title": "Гараж",
+          "lead": "Данные гаража и сведения о праве собственности."
+        },
+        "owners": {
+          "title": "Владельцы",
+          "lead": "Все владельцы квартир и контактные данные."
+        },
+        "ownerDetail": {
+          "title": "Владелец",
+          "lead": "Контактные данные владельца квартиры и сводка по имуществу."
+        }
+      },
+      "building": "Здание",
+      "buildings": "Здания",
+      "apartment": "Квартира",
+      "apartments": "Квартиры",
+      "garage": "Гараж",
+      "garages": "Гаражи",
+      "owner": "Владелец",
+      "owners": "Владельцы",
+      "number": "Номер",
+      "floor": "Этаж",
+      "room": "Комната",
+      "roomCount": "Количество комнат",
+      "area": "Площадь",
+      "areaSqm": "Площадь (м²)",
+      "ownerColumn": "Владелец",
+      "noOwner": "Без владельца",
+      "floorLabel": "{floor}-й этаж",
+      "roomsLabel": "{count}-комнатная",
+      "areaValue": "{area} м²",
+      "createdBy": "Выполнил: {name}",
+      "createdByHeader": "Выполнил",
+      "creator": "Создал",
+      "balance": "Баланс",
+      "totalBalance": "Общий баланс",
+      "lastPayment": "Последняя оплата",
+      "openDebt": "Открытая задолженность",
+      "debt": "Задолженность",
+      "debtTag": "Задолженность",
+      "action": "Действие",
+      "percentOnly": "{percent}%",
+      "clearFilters": "Очистить фильтры",
+      "clearFiltersCount": "Очистить фильтры ({count})",
+      "backToApartments": "Назад к квартирам",
+      "backToProfile": "Назад в профиль",
+      "backToBuildings": "Назад к зданиям",
+      "goToApartment": "Перейти к квартире →",
+      "denied": "Доступ запрещён",
+      "apartmentNotYours": "Эта квартира не зарегистрирована на вас.",
+      "garageNotYours": "Этот гараж не зарегистрирован на вас.",
+      "apartmentNotFound": "Квартира не найдена.",
+      "garageNotFound": "Гараж не найден.",
+      "ownerNotFound": "Владелец не найден.",
+      "status": {
+        "Active": "Активен",
+        "Vacant": "Свободна",
+        "InTransfer": "В передаче",
+        "Inactive": "Неактивна",
+        "UnderConstruction": "На строительстве",
+        "UnderMaintenance": "На ремонте"
+      },
+      "garageType": {
+        "OpenParking": "Открытая парковка",
+        "CoveredGarage": "Крытый гараж",
+        "Storage": "Складское место"
+      },
+      "buildingsList": {
+        "newBuilding": "+ Новое здание",
+        "empty": "Пока не зарегистрировано ни одного здания.",
+        "rowTitle": "Перейти на страницу здания",
+        "occupancyShort": "{owned} с владельцем, {vacant} свободно",
+        "noDebt": "Задолженности нет",
+        "debtorsCount": "{count, plural, one {# квартира с задолженностью} few {# квартиры с задолженностью} many {# квартир с задолженностью} other {# квартиры с задолженностью}}"
+      },
+      "createBuilding": {
+        "title": "Новое здание",
+        "street": "Улица",
+        "city": "Город",
+        "district": "Район"
+      },
+      "buildingHero": {
+        "scheme": "Схема",
+        "apartmentTypes": "Типы квартир",
+        "addApartment": "+ Квартира",
+        "apartmentsStat": "Квартиры",
+        "ownedVacant": "С владельцем / свободно",
+        "totalArea": "Общая площадь",
+        "openDebt": "Открытая задолженность",
+        "debtorApartments": "Квартир с долгом"
+      },
+      "apartmentsList": {
+        "searchPlaceholder": "Поиск (номер, здание, владелец, статус…)",
+        "totalPage": "Всего {count, plural, one {# квартира} few {# квартиры} many {# квартир} other {# квартиры}} — страница {page}/{pages}"
+      },
+      "apartmentsSection": {
+        "searchPlaceholder": "Поиск (номер квартиры, владелец…)",
+        "count": "{count, plural, one {# квартира} few {# квартиры} many {# квартир} other {# квартиры}}",
+        "debtor": "С задолженностью",
+        "clear": "Без задолженности",
+        "emptyBuilding": "В этом здании пока нет квартир."
+      },
+      "scheme": {
+        "title": "{building} — схема здания",
+        "loading": "Схема загружается…",
+        "loadFailed": "Не удалось загрузить квартиры.",
+        "empty": "В этом здании пока нет квартир — схема появится после добавления квартиры.",
+        "modeAria": "Режим схемы",
+        "modeOwnership": "Владение",
+        "modeDebt": "Задолженность",
+        "modeRooms": "Количество комнат",
+        "categoryOwned": "С владельцем",
+        "categoryVacant": "Свободна",
+        "categoryNoDebt": "Без задолженности",
+        "categoryLowDebt": "Небольшой долг",
+        "categoryHighDebt": "Большой долг",
+        "debtBelow": "Долг < {amount}",
+        "debtAtLeast": "Долг ≥ {amount}",
+        "highlightOnly": "Выделить только эту группу",
+        "occupancy": "Заполненность",
+        "occupancyAria": "С владельцем {owned} из {total} квартир",
+        "occupancySummary": "с владельцем: {owned} · свободных: {vacant} · этажей: {floors}",
+        "debtorsCount": "{count, plural, one {# квартира с задолженностью} few {# квартиры с задолженностью} many {# квартир с задолженностью} other {# квартиры с задолженностью}}",
+        "windowTitle": "Квартира {number} · {rooms} комн. · {area} м²",
+        "windowVacant": "свободна",
+        "windowDebt": "долг {amount}",
+        "windowAria": "Квартира {number}",
+        "selectedTitle": "Квартира {number}",
+        "roomArea": "Комнаты / площадь",
+        "noDebt": "Нет",
+        "hint": "Нажмите на окно (квартиру), чтобы увидеть подробности."
+      },
+      "apartmentDetail": {
+        "title": "Квартира {number}",
+        "ownerSection": "Владелец",
+        "transferOwnership": "Передать право собственности",
+        "noOwner": "У этой квартиры сейчас нет владельца (свободна).",
+        "assignOwner": "Назначить владельца",
+        "ownershipHistory": "История права собственности",
+        "noOwnershipHistory": "Передача права собственности ещё не фиксировалась.",
+        "previousOwner": "Предыдущий владелец",
+        "newOwner": "Новый владелец",
+        "chargesAndPayments": "Задолженности и оплаты",
+        "assign": "Назначить",
+        "checkingDebt": "Проверка задолженности…",
+        "debtCheckFailed": "Не удалось проверить задолженность: {error}",
+        "retry": "Повторить",
+        "debtBlockTransfer": "По этой квартире есть остаток задолженности <strong>{amount}</strong>. Сначала её нужно погасить — квартиру с задолженностью передать нельзя.",
+        "debtCheckAborted": "Не удалось проверить задолженность, операция остановлена.",
+        "transferBlocked": "По этой квартире есть остаток задолженности {amount} — передача невозможна.",
+        "transfer": "Передать"
+      },
+      "apartmentForm": {
+        "title": "{building} — новая квартира",
+        "created": "Квартира успешно создана.",
+        "numberLabel": "Номер квартиры",
+        "typeLabel": "Тип квартиры",
+        "noTypesInBuilding": "В этом здании нет типов",
+        "selectPlaceholder": "Выберите…",
+        "addTypeFirst": "Сначала добавьте тип в разделе «Типы квартир».",
+        "typeOption": "{rooms} комн. — {area} м²"
+      },
+      "apartmentTypes": {
+        "title": "{building} — типы квартир",
+        "empty": "Пока не добавлено ни одного типа.",
+        "add": "Добавить тип"
+      },
+      "garageDetail": {
+        "title": "Гараж {number}",
+        "noOwner": "У этого гаража сейчас нет владельца (свободен).",
+        "removeOwner": "Убрать владельца",
+        "debtBlockRemove": "По этому гаражу есть остаток задолженности {amount}. Сначала её нужно погасить — владельца гаража с задолженностью убрать нельзя.",
+        "debtBlockRemoveRich": "По этому гаражу есть остаток задолженности <strong>{amount}</strong>. Сначала её нужно погасить — владельца гаража с задолженностью убрать нельзя.",
+        "confirmRemoveOwner": "<strong>{name}</strong> лишить прав владения этим гаражом?",
+        "removing": "Выполняется…",
+        "remove": "Убрать",
+        "deleteTitle": "Удалить гараж",
+        "confirmDelete": "<strong>Гараж {number}</strong> будет удалён? Это действие нельзя отменить.",
+        "deleting": "Удаление…",
+        "editTitle": "{garage} — редактирование"
+      },
+      "garagesList": {
+        "searchPlaceholder": "Поиск (номер, тип, владелец…)",
+        "newGarage": "+ Новый гараж",
+        "createTitle": "Новый гараж",
+        "ownerOptional": "Владелец (необязательно)",
+        "totalPage": "Всего {count, plural, one {# гараж} few {# гаража} many {# гаражей} other {# гаража}} — страница {page}/{pages}"
+      },
+      "ownersList": {
+        "searchPlaceholder": "Поиск (имя, e-mail, телефон…)",
+        "newOwner": "+ Новый владелец",
+        "fullName": "Имя и фамилия",
+        "accountType": "Тип аккаунта",
+        "registeredUser": "Зарегистрированный пользователь",
+        "passiveOwner": "Пассивный владелец",
+        "active": "Активен",
+        "inactive": "Неактивен",
+        "totalPage": "Всего {count, plural, one {# владелец} few {# владельца} many {# владельцев} other {# владельца}} — страница {page}/{pages}",
+        "createTitle": "Новый владелец",
+        "createdTitle": "Владелец с аккаунтом создан",
+        "createdText": "Учётная запись пользователя успешно создана. Запись владельца формируется автоматически в фоне — она появится в списке через несколько секунд (если нет, обновите страницу).",
+        "lastName": "Фамилия",
+        "password": "Пароль",
+        "passiveDescription": "Владелец без аккаунта — только для хранения данных (учёт счетов и задолженностей), войти в систему не может.",
+        "userDescription": "Создаётся полноценная учётная запись пользователя с доступом в систему, которая автоматически регистрируется как владелец."
+      },
+      "ownerDetail": {
+        "tabApartments": "Квартиры",
+        "tabGarages": "Гаражи",
+        "tabCharges": "Начисления",
+        "tabPayments": "Оплаты",
+        "passiveOwnerNoAccount": "Пассивный владелец (без аккаунта)",
+        "linkToAccount": "Привязать к аккаунту",
+        "noApartments": "На этого владельца не зарегистрировано ни одной квартиры.",
+        "noGarages": "На этого владельца не зарегистрировано ни одного гаража.",
+        "linkText": "Привяжите этого пассивного владельца к существующей учётной записи, чтобы он мог войти в систему. После привязки не забудьте выдать этому пользователю роль «owner» (владелец квартиры) отдельно в разделе Идентификация → Роли.",
+        "link": "Привязать"
+      },
+      "pickers": {
+        "change": "Изменить",
+        "apartmentOption": "Квартира {number} — {building}",
+        "apartmentSearchPlaceholder": "Поиск по номеру квартиры или названию здания…",
+        "ownerSearchPlaceholder": "Поиск по имени, email или телефону…"
+      }
+    }
+  }
+}

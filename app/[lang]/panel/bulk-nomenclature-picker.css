@@ -1,0 +1,269 @@
+/* Toplu nomenklatura seçimi — iki panelli ortaq seçim (satınalma və çıxarış). */
+
+html[data-area="panel"] .modal-backdrop .modal-card-wide:has(.nomenclature-bulk) {
+  width: min(1180px, calc(100vw - 32px));
+}
+
+.nomenclature-bulk {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 0;
+}
+
+.nomenclature-bulk-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  align-items: start;
+  min-height: 0;
+}
+
+.nomenclature-bulk-panel {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+
+.nomenclature-bulk-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 38px;
+}
+
+.nomenclature-bulk-head h3 {
+  margin: 0;
+  color: var(--pc-ink, #201a18);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -0.2px;
+  overflow-wrap: anywhere;
+}
+
+.nomenclature-bulk-head .panel-search {
+  flex: 0 1 240px;
+  min-width: 140px;
+  padding: 9px 12px;
+  border: 1px solid var(--pc-border, #e5e2d9);
+  border-radius: 10px;
+  background: var(--pc-surface, #fff);
+  color: var(--pc-ink, #201a18);
+  font: inherit;
+  font-size: 13px;
+}
+
+.nomenclature-bulk-head .panel-search:focus {
+  outline: 2px solid color-mix(in srgb, var(--pc-terracotta, #d9531e) 24%, transparent);
+  border-color: var(--pc-terracotta, #d9531e);
+}
+
+.nomenclature-bulk-table-wrap {
+  width: 100%;
+  max-height: min(48vh, 420px);
+  overflow: auto;
+  border: 1px solid var(--pc-border, #e5e2d9);
+  border-radius: 14px;
+  background: var(--pc-surface, #fff);
+  scrollbar-width: thin;
+}
+
+.nomenclature-bulk-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.nomenclature-bulk-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--pc-border, #e5e2d9);
+  background: var(--pc-subtle, #f4f4ee);
+  color: var(--pc-soft, #947d72);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.nomenclature-bulk-table tbody td {
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--pc-border-soft, #eeece5);
+  color: var(--pc-ink, #201a18);
+  vertical-align: middle;
+}
+
+.nomenclature-bulk-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.nomenclature-bulk-table tbody tr:hover td {
+  background: color-mix(in srgb, var(--pc-terracotta, #d9531e) 4%, transparent);
+}
+
+.nomenclature-bulk-name {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.nomenclature-bulk-name strong {
+  overflow: hidden;
+  color: var(--pc-ink, #201a18);
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.nomenclature-bulk-name small {
+  color: var(--pc-soft, #947d72);
+  font-size: 11px;
+}
+
+.nomenclature-bulk-table input {
+  width: 100%;
+  min-width: 62px;
+  box-sizing: border-box;
+  padding: 7px 9px;
+  border: 1px solid var(--pc-border, #e5e2d9);
+  border-radius: 8px;
+  background: var(--pc-surface, #fff);
+  color: var(--pc-ink, #201a18);
+  font: inherit;
+  font-size: 13px;
+  text-align: right;
+}
+
+.nomenclature-bulk-table input.nomenclature-bulk-note {
+  min-width: 120px;
+  text-align: left;
+}
+
+.nomenclature-bulk-table input:focus {
+  outline: 2px solid color-mix(in srgb, var(--pc-terracotta, #d9531e) 24%, transparent);
+  border-color: var(--pc-terracotta, #d9531e);
+}
+
+.nomenclature-bulk-table .vendor-th-amount {
+  text-align: right;
+}
+
+.nomenclature-bulk-th-action,
+.nomenclature-bulk-cell-action {
+  width: 1%;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.nomenclature-add {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 1px solid color-mix(in srgb, var(--pc-terracotta, #d9531e) 35%, var(--pc-border, #e5e2d9));
+  border-radius: 9px;
+  background: var(--pc-surface, #fff);
+  color: var(--pc-terracotta, #d9531e);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.nomenclature-add:hover:not(:disabled) {
+  background: var(--pc-container, #f8ebe6);
+}
+
+.nomenclature-add.is-selected {
+  border-color: color-mix(in srgb, var(--pc-success, #4f7a3a) 35%, var(--pc-border, #e5e2d9));
+  background: var(--pc-success-bg, #eef4e4);
+  color: var(--pc-success, #4f7a3a);
+  cursor: default;
+}
+
+.nomenclature-add:disabled:not(.is-selected) {
+  border-color: var(--pc-border, #e5e2d9);
+  background: var(--pc-subtle, #f4f4ee);
+  color: var(--pc-soft, #947d72);
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.nomenclature-bulk-remove {
+  padding: 4px 6px;
+  border: 0;
+  background: transparent;
+  color: var(--pc-danger, #b3402a);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.nomenclature-bulk-remove:hover {
+  text-decoration: underline;
+}
+
+.nomenclature-bulk-empty {
+  padding: 28px 12px !important;
+  color: var(--pc-muted, #6b5a52) !important;
+  font-size: 13px;
+  text-align: center;
+  white-space: normal;
+}
+
+.nomenclature-bulk-table tbody tr:hover td.nomenclature-bulk-empty {
+  background: transparent;
+}
+
+.nomenclature-bulk-foot {
+  align-items: center;
+  margin-top: 0;
+}
+
+.nomenclature-bulk-foot .nomenclature-bulk-total {
+  margin-right: auto;
+  color: var(--pc-muted, #6b5a52);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 900px) {
+  .nomenclature-bulk-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .nomenclature-bulk-table-wrap {
+    max-height: 300px;
+  }
+}
+
+@media (max-width: 640px) {
+  .nomenclature-bulk-head {
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+
+  .nomenclature-bulk-head .panel-search {
+    flex: 1 1 100%;
+    max-width: none;
+  }
+
+  .nomenclature-bulk-foot {
+    flex-wrap: wrap;
+  }
+
+  .nomenclature-bulk-foot .nomenclature-bulk-total {
+    flex: 1 1 100%;
+    margin-right: 0;
+  }
+}

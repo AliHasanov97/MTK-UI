@@ -1,0 +1,167 @@
+{
+  "panel": {
+    "contracts": {
+      "title": "Müqavilələr",
+      "lead": "Tədarükçülərlə bağlanan xidmət müqavilələri. Müqavilə üzrə xidmətlər (məs. liftə aylıq texniki xidmət) aktivləşdirildikdən sonra hər ay borc yaradır.",
+      "detailTitle": "Müqavilə",
+      "detailLead": "Müqavilənin şərtləri, xidmətləri və statusu.",
+      "searchPlaceholder": "Axtar (müqavilə nömrəsi, qeyd…)",
+      "partyFilter": "Müqavilə tərəfi",
+      "party": {
+        "all": "Hamısı",
+        "vendor": "Tədarükçü",
+        "customer": "Müştəri"
+      },
+      "newContract": "+ Yeni müqavilə",
+      "columns": {
+        "number": "Nömrə",
+        "party": "Tərəf",
+        "term": "Müddət",
+        "status": "Status"
+      },
+      "noResults": "Nəticə tapılmadı.",
+      "expired": "Müddəti bitib",
+      "expiredInline": "müddəti bitib",
+      "open": "Aç",
+      "pagination": "Cəmi {count} müqavilə — səhifə {page}/{pages}",
+      "status": {
+        "Draft": "Hazırlanır",
+        "Active": "Qüvvədədir",
+        "Suspended": "Dayandırılıb",
+        "Terminated": "Ləğv edilib"
+      },
+      "billingPeriod": {
+        "Monthly": "Aylıq",
+        "Quarterly": "Rüblük",
+        "Yearly": "İllik",
+        "OneTime": "Birdəfəlik"
+      },
+      "create": {
+        "title": "Yeni müqavilə",
+        "number": "Müqavilə nömrəsi",
+        "partyLabel": "Müqavilə tərəfi",
+        "customer": "Müştəri",
+        "vendor": "Tədarükçü",
+        "selectCustomer": "Müştəri seçin.",
+        "selectVendor": "Tədarükçü seçin.",
+        "loadingCustomers": "Müştərilər yüklənir…",
+        "loadingVendors": "Tədarükçülər yüklənir…",
+        "noActiveCustomers": "Aktiv müştəri yoxdur — əvvəlcə «Müştərilər» bölməsindən biri əlavə edin.",
+        "noActiveVendors": "Aktiv tədarükçü yoxdur — əvvəlcə «Tədarükçülər» bölməsindən biri əlavə edin.",
+        "customerPlaceholder": "Müştəri seçin…",
+        "vendorPlaceholder": "Tədarükçü seçin…",
+        "startDate": "Başlanğıc tarixi",
+        "endDate": "Bitmə tarixi",
+        "note": "Qeyd"
+      },
+      "overview": {
+        "editDates": "Müddəti/qeydi dəyiş",
+        "activate": "Aktivləşdir",
+        "suspend": "Dayandır",
+        "terminate": "Ləğv et",
+        "delete": "Sil",
+        "generalInfo": "Ümumi məlumat",
+        "number": "Nömrə",
+        "partyNotFound": "Tərəf tapılmadı",
+        "term": "Müddət",
+        "note": "Qeyd",
+        "executedBy": "Əməliyyatı icra etdi",
+        "monthlyLoad": "Aylıq yük",
+        "periodTotal": "Dövr üzrə cəm",
+        "serviceCount": "Xidmət sayı"
+      },
+      "services": {
+        "title": "Müqavilə üzrə xidmətlər",
+        "add": "+ Xidmət əlavə et",
+        "empty": "Hələ xidmət yoxdur. Müqavilə aktivləşməzdən əvvəl ən azı bir xidmət əlavə edilməlidir.",
+        "columns": {
+          "service": "Xidmət",
+          "type": "Növ",
+          "price": "Qiymət",
+          "status": "Status",
+          "creator": "Yaradan"
+        },
+        "paymentTerm": "ödəniş {days} gün",
+        "notSet": "Təyin olunmayıb",
+        "active": "Aktiv",
+        "suspended": "Dayandırılıb",
+        "edit": "Redaktə",
+        "delete": "Sil",
+        "suspend": "Dayandır",
+        "resume": "Bərpa et",
+        "priceLockNote": "Xidmətlərin qiyməti yalnız «Hazırlanır» mərhələsində dəyişdirilir — aktiv müqavilədə təsdiqlənmiş qiymətin sonradan dəyişməsi auditə ziddir. Tək xidməti dayandırmaq isə mümkündür."
+      },
+      "charges": {
+        "title": "Tədarükçü borcları",
+        "empty": "Bu müqavilə üzrə hələ borc yaranmayıb. Cədvəl üzrə xidmət borcları avtomatik yaradılır.",
+        "columns": {
+          "description": "Təsvir",
+          "amount": "Məbləğ",
+          "paid": "Ödənilib",
+          "outstanding": "Qalıq",
+          "dueDate": "Son tarix",
+          "status": "Status"
+        },
+        "overdue": "gecikib",
+        "pay": "Ödə",
+        "cancel": "Ləğv et"
+      },
+      "dates": {
+        "title": "Müqavilənin müddəti və qeydi",
+        "startDate": "Başlanğıc tarixi",
+        "endDate": "Bitmə tarixi",
+        "note": "Qeyd",
+        "save": "Saxla"
+      },
+      "pay": {
+        "customerTitle": "Müştəridən ödəniş",
+        "vendorTitle": "Tədarükçüyə ödəniş",
+        "remaining": "qalıq borc",
+        "amountLabel": "Məbləğ (₼)",
+        "positiveAmount": "Ödəniş məbləği müsbət olmalıdır.",
+        "incomeNote": "Ödəniş qeydə alınan kimi tranzaksiyalar jurnalına gəlir kimi düşür.",
+        "expenseNote": "Ödəniş qeydə alınan kimi tranzaksiyalar jurnalına xərc kimi düşür.",
+        "submit": "Ödə",
+        "submitting": "Ödənilir…"
+      },
+      "serviceForm": {
+        "editTitle": "Xidməti redaktə et",
+        "createTitle": "Yeni xidmət",
+        "name": "Xidmətin adı",
+        "namePlaceholder": "Liftə aylıq texniki xidmət",
+        "kind": "Xidmət növü",
+        "recurringOption": "Davamlı (dövri) — aylıq/rüblük/illik haqq",
+        "oneTimeOption": "Birdəfəlik — məs. təmir, qiyməti əvvəlcədən bəlli olmaya bilər",
+        "priceOptional": "Qiymət (opsional)",
+        "priceOptionalPlaceholder": "Bilinmirsə boş buraxın — xərc daxil edilərkən göstəriləcək",
+        "price": "Qiymət (₼)",
+        "billingPeriod": "Hesablaşma dövrü",
+        "paymentTerm": "Ödəniş müddəti, gün (opsional)",
+        "startOptional": "Xidmətin başlanğıcı (opsional)",
+        "endOptional": "Xidmətin bitməsi (opsional)",
+        "datesHint": "Tarixlər boş buraxılarsa müqavilənin müddəti tətbiq olunur.",
+        "description": "Təsvir",
+        "negativePrice": "Qiymət mənfi ola bilməz.",
+        "priceRequired": "Davamlı xidmət üçün qiymət tələb olunur.",
+        "save": "Saxla",
+        "add": "Əlavə et"
+      },
+      "terminate": {
+        "title": "Müqaviləni ləğv et",
+        "lead": "Ləğv edilən müqavilədən artıq borc yaranmır və bitmə tarixi aşağıdakı tarixlə əvəz olunur.",
+        "date": "Ləğv tarixi",
+        "reason": "Səbəb / qeyd",
+        "submitting": "Göndərilir…",
+        "submit": "Ləğv et"
+      },
+      "detail": {
+        "back": "Müqavilələrə qayıt",
+        "notFound": "Müqavilə tapılmadı.",
+        "confirmDelete": "{number} müqaviləsi silinsin?",
+        "confirmRemoveService": "«{name}» xidməti silinsin?",
+        "confirmCancelCharge": "«{description}» borcu ləğv edilsin?",
+        "exportPdf": "Sənədi yüklə (PDF)"
+      }
+    }
+  }
+}

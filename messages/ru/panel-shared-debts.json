@@ -1,0 +1,30 @@
+{
+  "panel": {
+    "sharedDebts": {
+      "columns": {
+        "service": "Услуга",
+        "period": "Период",
+        "dueDate": "Срок оплаты",
+        "amount": "Сумма",
+        "paid": "Оплачено",
+        "outstanding": "Остаток",
+        "status": "Статус"
+      },
+      "serviceCharge": "Задолженность по услуге",
+      "overdue": "просрочено",
+      "overdueBadge": "Просрочено",
+      "status": {
+        "Unpaid": "Не оплачено",
+        "PartiallyPaid": "Частично оплачено",
+        "Paid": "Оплачено",
+        "Cancelled": "Отменено"
+      },
+      "summary": {
+        "overdueLabel": "Просрочено",
+        "openCount": "{count, plural, one {# неоплаченное начисление} few {# неоплаченных начисления} many {# неоплаченных начислений} other {# неоплаченного начисления}}",
+        "overdueCount": "{count, plural, one {# начисление просрочено} few {# начисления просрочено} many {# начислений просрочено} other {# начисления просрочено}}",
+        "allPeriods": "За все периоды"
+      }
+    }
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "panel": {
+    "inventory": {
+      "categories": {
+        "Material": "Material",
+        "Equipment": "Avadanlıq",
+        "Service": "Xidmət",
+        "Supply": "Təchizat",
+        "Other": "Digər"
+      },
+      "purchaseStatus": {
+        "0": "Hazırlanır",
+        "1": "Qəbul edilib",
+        "2": "Ləğv edilib",
+        "unknown": "Naməlum"
+      },
+      "recordStatus": {
+        "active": "Aktiv",
+        "inactive": "Deaktiv"
+      },
+      "fields": {
+        "material": "Material",
+        "nomenclature": "Nomenklatura",
+        "invoice": "Qaimə",
+        "document": "Sənəd",
+        "total": "Ümumi",
+        "currentStock": "Cari qalıq",
+        "unit": "Ölçü vahidi",
+        "category": "Kateqoriya",
+        "minStock": "Min. ehtiyat",
+        "minStockFull": "Minimum ehtiyat",
+        "lastTransaction": "Son əməliyyat",
+        "stock": "Qalıq",
+        "deficit": "Çatışmır",
+        "purchasePrice": "Alış qiyməti",
+        "unitPurchasePrice": "Vahid alış qiyməti",
+        "lineTotal": "Sətir məbləği",
+        "vendor": "Tədarükçü",
+        "lineCount": "Sətir sayı",
+        "issueNumber": "Sənəd nömrəsi",
+        "onHand": "Anbarda olan",
+        "description": "Təsvir"
+      },
+      "pages": {
+        "warehouse": {
+          "title": "Anbar",
+          "badge": "Anbar",
+          "lead": "Materialların real vaxt qalıqları. Daxilolma qalığı artırır, çıxarış azaldır."
+        },
+        "materials": {
+          "title": "Materiallar",
+          "badge": "Nomenklatura",
+          "lead": "Anbarda istifadə olunan mal və xidmətlərin nomenklatura reyestri. Hər materialın unikal kodu, kateqoriyası və ölçü vahidi var."
+        },
+        "receipts": {
+          "title": "Daxilolmalar",
+          "badge": "Daxilolma",
+          "lead": "Anbara daxil olan mallar. Məhsullar Payments bölməsindəki alışlarda alınır və orada qəbul edilir — bu səhifə yalnız həmin qəbulların tarixçəsini göstərir."
+        },
+        "issues": {
+          "title": "Çıxarışlar",
+          "badge": "Çıxarış",
+          "lead": "Çıxarış sənədləri və anbar jurnalı. Sənəd yaradılan kimi stok azalır."
+        },
+        "issueDetail": {
+          "title": "Çıxarış sənədi",
+          "back": "← Çıxarışlara qayıt",
+          "lead": "Sənəd, sətirlər və çıxarılan nomenklaturalar."
+        },
+        "nomenclatureDetail": {
+          "title": "Nomenklatura məlumatı",
+          "back": "← Materiallara qayıt",
+          "lead": "Materialın məlumatları və əvvəlki alış qiymətləri."
+        }
+      },
+      "actions": {
+        "newIssue": "+ Yeni çıxarış",
+        "newMaterial": "+ Yeni material",
+        "addNomenclature": "+ Nomenklatura əlavə et",
+        "record": "Qeyd et",
+        "recording": "Qeyd edilir…",
+        "recordIssue": "Çıxarışı qeyd et",
+        "details": "Detal"
+      },
+      "movement": {
+        "typeReceipt": "Daxilolma",
+        "typeIssue": "Çıxarış",
+        "totalEntries": "ümumi qeyd",
+        "thisMonth": "Bu ay",
+        "materialKinds": "{count, plural, one {# material növü} other {# material növü}}",
+        "totalAmount": "Ümumi məbləğ",
+        "materialKindLabel": "Material növü",
+        "distinctIssued": "fərqli material çıxarılıb",
+        "searchReceipt": "Axtar (kod, material, qaimə, qeyd…)",
+        "searchIssue": "Axtar (kod, material, kateqoriya, qeyd…)",
+        "receiptsTitle": "Daxilolmalar",
+        "issuesTitle": "Çıxarışlar",
+        "visibleCount": "{count, plural, one {# qeyd} other {# qeyd}}",
+        "emptyReceipts": "Hələ daxilolma yoxdur — alışlar Payments bölməsində qəbul edilir.",
+        "emptyIssues": "Hələ çıxarış yoxdur.",
+        "viewInvoice": "Qaiməyə bax",
+        "viewDocument": "Sənədə bax",
+        "noMaterials": "Material yoxdur",
+        "newIssue": "Yeni çıxarış",
+        "materialRequired": "Material seçilməlidir.",
+        "quantityPositive": "Miqdar 0-dan böyük olmalıdır.",
+        "issueRecorded": "Çıxarış qeydə alındı."
+      },
+      "warehouse": {
+        "segmentsLabel": "Bölmə",
+        "stockTab": "Qalıqlar",
+        "lowTab": "Az qalan",
+        "inStock": "Anbarda olan",
+        "inStockCaption": "material qalıqdadır",
+        "low": "Az qalan",
+        "lowCaption": "minimum ehtiyatdan aşağı",
+        "out": "Bitib",
+        "outCaption": "qalığı sıfırdır",
+        "searchPlaceholder": "Axtar (kod, ad…)",
+        "stockTitle": "Anbar qalıqları",
+        "materialCount": "{count, plural, one {# material} other {# material}}",
+        "notFoundTitle": "Material tapılmadı",
+        "notFoundSearch": "Bu axtarışa uyğun material tapılmadı.",
+        "notFoundEmpty": "Hələ heç bir material əlavə edilməyib.",
+        "lowTitle": "Minimum ehtiyatdan aşağı",
+        "allSufficientTitle": "Bütün ehtiyatlar kifayətdir",
+        "allSufficientText": "Heç bir material minimum ehtiyat səviyyəsindən aşağı deyil.",
+        "stockStatus": {
+          "ok": "Kifayətdir",
+          "low": "Az qalıb",
+          "out": "Bitib",
+          "none": "Daxil edilməyib"
+        }
+      },
+      "materials": {
+        "searchPlaceholder": "Axtar (kod, ad…)",
+        "registerTitle": "Material reyestri",
+        "count": "{count, plural, one {# qeyd} other {# qeyd}}",
+        "noResults": "Nəticə tapılmadı.",
+        "purchaseHistory": "Alış tarixçəsi",
+        "deleteConfirm": "«{name}» silinsin?",
+        "historyTitle": "{name} — alış tarixçəsi",
+        "historyEmpty": "Bu material üzrə alış qeydi yoxdur.",
+        "viewInvoice": "Qaiməyə bax",
+        "formNew": "Yeni material",
+        "formEdit": "Materialı redaktə et",
+        "minStockNegative": "Minimum ehtiyat səviyyəsi mənfi ola bilməz."
+      },
+      "nomenclature": {
+        "errorDenied": "Bu məlumatlara baxmaq üçün icazəniz yoxdur.",
+        "errorNotFound": "Nomenklatura tapılmadı.",
+        "loadFailed": "Məlumat yüklənmədi",
+        "backToList": "Materiallara qayıt",
+        "loading": "Məlumat yüklənir…",
+        "generalInfo": "Ümumi məlumat",
+        "lastPurchasePrice": "Son alış qiyməti",
+        "vendorUnknown": "Tədarükçü məlum deyil",
+        "noAcceptedPurchase": "Qəbul edilmiş alış qeydi yoxdur.",
+        "previousPrices": "Əvvəlki alış qiymətləri",
+        "neverPurchased": "Bu nomenklatura hələ satın alınmayıb.",
+        "viewPurchase": "Satınalmaya bax",
+        "issuesTitle": "Bu nomenklatura üzrə çıxarışlar",
+        "noIssues": "Hələ bu nomenklatura üzrə çıxarış qeydi yoxdur."
+      },
+      "issues": {
+        "tabsLabel": "Çıxarış bölmələri",
+        "tabDocuments": "Sənədlər",
+        "tabJournal": "Jurnal",
+        "searchPlaceholder": "Axtar (sənəd nömrəsi, qeyd…)",
+        "noResults": "Nəticə tapılmadı.",
+        "empty": "Hələ çıxarış sənədi yoxdur — «Yeni çıxarış» ilə yaradın.",
+        "rowAria": "{number} sənədinin detalını aç",
+        "pagination": "Cəmi {count} sənəd — səhifə {page}/{pages}",
+        "newDocument": "Yeni çıxarış sənədi",
+        "issueDate": "Çıxarış tarixi",
+        "dateRequired": "Çıxarış tarixini qeyd edin.",
+        "linesRequired": "Ən azı bir nomenklatura əlavə edin.",
+        "invalidLines": "Hər sətirdə nomenklatura və müsbət miqdar seçin.",
+        "insufficientStock": "«{name}» üzrə qalıq kifayət deyil. Mövcud: {count}.",
+        "nomenclatureFallback": "Nomenklatura",
+        "linesAria": "Çıxarış sətirləri",
+        "linesTitle": "Çıxarış sətirləri",
+        "linesHint": "Nomenklaturaları toplu şəkildə seçib miqdar və qeydi daxil edin. Sənəd yaradılan kimi stokdan çıxılır.",
+        "loadingNomenclatures": "Nomenklaturalar yüklənir…",
+        "lineActionsAria": "Sətir əməliyyatı",
+        "quantityAria": "{name} miqdarı",
+        "noteAria": "{name} qeydi",
+        "removeAria": "{name} sətrini sil",
+        "emptyLines": "Çıxarışa əlavə edilmiş nomenklatura yoxdur — «Nomenklatura əlavə et» düyməsi ilə seçin.",
+        "bulkTitle": "Toplu çıxarış əlavə et"
+      },
+      "issueDetail": {
+        "loadFailed": "Çıxarış sənədi alınmadı",
+        "errorDenied": "Bu sənədə baxmaq üçün icazəniz yoxdur.",
+        "errorNotFound": "Çıxarış sənədi tapılmadı.",
+        "statusPrefix": "Məlumat yüklənmədi",
+        "backToList": "Siyahıya qayıt",
+        "loading": "Çıxarış sənədi yüklənir…",
+        "generalInfo": "Ümumi məlumat",
+        "status": "Status",
+        "registered": "Qeydə alınıb",
+        "linesTitle": "Çıxarış sətirləri",
+        "noLines": "Bu sənəd üçün sətir məlumatı yoxdur."
+      }
+    }
+  }
+}
