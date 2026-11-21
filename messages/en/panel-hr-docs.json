@@ -1,0 +1,228 @@
+{
+  "panel": {
+    "hr": {
+      "requests": {
+        "title": "Applications",
+        "lead": "Employees' vacation, leave, position change and other applications.",
+        "newRequest": "New application",
+        "clearFiltersCount": "Clear filters ({count})",
+        "applicationNo": "Application No.",
+        "employeeOrApplicant": "Employee / candidate",
+        "createdBy": "Created by",
+        "openRelatedOrder": "Open related order",
+        "convertedToOrderWithNumber": "Converted to order · No. {number}",
+        "convertedToOrder": "Converted to order",
+        "types": {
+          "JobApplication": "Job application",
+          "ChangeOfPosition": "Change of position",
+          "VacationCompensation": "Vacation compensation",
+          "UnpaidLeave": "Unpaid leave",
+          "Vacation": "Annual leave",
+          "EducationLeave": "Study leave",
+          "EmploymentStatusChange": "Employment type change",
+          "VacationReturn": "Recall from vacation"
+        },
+        "status": {
+          "PendingApproval": "Pending",
+          "ConvertedToOrder": "Converted to order"
+        }
+      },
+      "orders": {
+        "title": "Orders",
+        "lead": "List of employment, vacation, bonus, penalty and other orders.",
+        "newOrder": "New order",
+        "clearFiltersCount": "Clear filters ({count})",
+        "orderNo": "Order No.",
+        "employeeOrApplicant": "Employee / candidate",
+        "createdBy": "Created by",
+        "allEmployees": "All employees",
+        "types": {
+          "Employment": "Employment",
+          "ChangeOfPosition": "Change of position",
+          "UnexcusedAbsence": "Unexcused absence",
+          "Warning": "Warning",
+          "VacationCompensation": "Vacation compensation",
+          "UnpaidLeave": "Unpaid leave",
+          "Vacation": "Annual leave",
+          "EducationLeave": "Study leave",
+          "Reprimand": "Reprimand",
+          "SevereReprimand": "Severe reprimand",
+          "Bonus": "Bonus",
+          "WorkOnNonWorkday": "Work on a day off/holiday",
+          "EmploymentStatusChange": "Employment type change",
+          "VacationReturn": "Recall from vacation"
+        }
+      },
+      "timesheet": {
+        "title": "Timesheet",
+        "lead": "Monthly record of employees' working time.",
+        "prevMonth": "Previous month",
+        "nextMonth": "Next month",
+        "month": "Month",
+        "year": "Year",
+        "thisMonth": "This month",
+        "exportExcel": "Export to Excel",
+        "exporting": "Preparing…",
+        "employees": "Employee",
+        "calendarDays": "Calendar days",
+        "weekendDays": "Saturday and Sunday",
+        "normWorkingDays": "Working day norm",
+        "employee": "Employee",
+        "normHeader": "Norm",
+        "actualHeader": "Actual",
+        "vacationHeader": "Vacation",
+        "daysHours": "days / hours",
+        "days": "days",
+        "noEmployees": "No employees for this month.",
+        "cellTitle": "{date} · {hours} hours",
+        "legend": {
+          "workRest": "Work and rest",
+          "leaves": "Leaves",
+          "other": "Other",
+          "weekendTitle": "Weekend",
+          "weekendChip": "Sat · Sun",
+          "weekendHint": "Saturday and Sunday columns are highlighted with an orange background"
+        },
+        "codes": {
+          "İ": "Working day (hours worked shown below)",
+          "Q": "Non-working day (rest day)",
+          "B": "Holiday / commemoration day",
+          "H": "Holiday / commemoration day",
+          "M": "Annual leave",
+          "TM": "Study leave",
+          "ÖM": "Unpaid leave",
+          "Y": "Social leave",
+          "X": "Sick leave",
+          "E": "Business trip",
+          "İG": "Absence from work (unexcused)"
+        },
+        "months": [
+          "January",
+          "February",
+          "March",
+          "April",
+          "May",
+          "June",
+          "July",
+          "August",
+          "September",
+          "October",
+          "November",
+          "December"
+        ],
+        "weekdays": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+      },
+      "calendar": {
+        "title": "Production calendar",
+        "lead": "Holidays and non-working days. The timesheet and vacation duration are calculated based on this calendar.",
+        "prevYear": "Previous year",
+        "nextYear": "Next year",
+        "workWeekAria": "Work week",
+        "scheduleTab": "{days}-day work week",
+        "bulkAdd": "Bulk add",
+        "addDay": "Add day",
+        "workingDays": "Working days",
+        "nonWorkingDays": "Non-working days",
+        "markedDays": "Marked days",
+        "workingDaysSchedules": "Working days: {five} / {six}-day",
+        "confirmDelete": "{date} — delete “{name}”?",
+        "legend": {
+          "holiday": "Holiday",
+          "replacement": "Substitute working day",
+          "nonWorking": "Non-working day (marked)",
+          "weekend": "Weekend",
+          "hint": "Click a day to add or edit it"
+        },
+        "monthSummary": "<b>{working}</b> working days · {nonWorking} non-working",
+        "entryTitle": "{name} · {type}",
+        "noEntries": "No entries",
+        "scheduleDays": "{days} days",
+        "dayTypes": {
+          "1": {
+            "label": "Holiday",
+            "hint": "Holiday or commemoration day — non-working day"
+          },
+          "2": {
+            "label": "Working day",
+            "hint": "A day worked in place of a rest day"
+          },
+          "3": {
+            "label": "Non-working day",
+            "hint": "Additional rest day"
+          }
+        },
+        "dayType": "Day type",
+        "dayTypeAria": "Day type",
+        "scheduleAria": "Work schedule",
+        "scheduleAll": "Everyone",
+        "scheduleOnly": "Only {days}-day",
+        "editDayTitle": "Edit calendar day",
+        "newDayTitle": "New calendar day",
+        "namePlaceholder": "e.g. Novruz holiday",
+        "appliesTo": "Which work schedule it applies to",
+        "reasonOptional": "Reason (optional)",
+        "bulkTitle": "Bulk add calendar days",
+        "start": "Start",
+        "endOptional": "End (1 day if empty)",
+        "end": "End",
+        "addRow": "Add row",
+        "deleteRow": "Delete row",
+        "totalDays": "Total {count} days",
+        "skipNote": "Dates that already exist are skipped.",
+        "endBeforeStart": "End date cannot be before start date",
+        "bulkSaved": "{created, plural, one {# day added} other {# days added}}.",
+        "bulkSavedSkipped": "{created} days added, {skipped} skipped because they already exist.",
+        "months": [
+          "January",
+          "February",
+          "March",
+          "April",
+          "May",
+          "June",
+          "July",
+          "August",
+          "September",
+          "October",
+          "November",
+          "December"
+        ],
+        "weekdays": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+      },
+      "dictionaries": {
+        "title": "Dictionaries",
+        "lead": "Positions and educational institutions used as options in the employee profile, applications and orders.",
+        "navAria": "Dictionaries",
+        "sections": {
+          "jobs": {
+            "title": "Positions",
+            "hint": "Positions selected in the employee profile, applications and orders"
+          },
+          "institutions": {
+            "title": "Educational institutions",
+            "hint": "Universities and colleges — for employee education records"
+          }
+        },
+        "newJob": "New position",
+        "newInstitution": "New educational institution",
+        "searchJobs": "Search positions…",
+        "searchInstitutions": "Search educational institutions…",
+        "resultsCount": "{count, plural, one {# result} other {# results}}",
+        "noResults": "No results found",
+        "changeSearch": "Change the search term.",
+        "jobsEmptyTitle": "The positions list is empty",
+        "institutionsEmptyTitle": "The educational institutions list is empty",
+        "emptyHint": "Use the button above to add the first entry.",
+        "confirmDeleteJob": "Delete the “{name}” position?",
+        "confirmDeleteInstitution": "Delete “{name}”?",
+        "editJob": "Edit position",
+        "editInstitution": "Edit educational institution",
+        "jobName": "Position name",
+        "institutionName": "Educational institution name",
+        "institutionTypes": {
+          "1": "University",
+          "2": "College"
+        }
+      }
+    }
+  }
+}

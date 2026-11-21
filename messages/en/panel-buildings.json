@@ -1,0 +1,252 @@
+{
+  "panel": {
+    "buildings": {
+      "pages": {
+        "apartments": {
+          "title": "Apartments",
+          "lead": "All apartments and ownership details — you can filter by building."
+        },
+        "buildingList": {
+          "title": "Buildings",
+          "lead": "All buildings and creating a new building/apartment."
+        },
+        "buildingDetail": {
+          "title": "Building",
+          "lead": "Building details, apartments and financial status."
+        },
+        "apartmentDetail": {
+          "title": "Apartment",
+          "lead": "Apartment details and ownership information."
+        },
+        "garages": {
+          "title": "Garages",
+          "lead": "All garages and ownership details."
+        },
+        "garageDetail": {
+          "title": "Garage",
+          "lead": "Garage details and ownership information."
+        },
+        "owners": {
+          "title": "Owners",
+          "lead": "All apartment owners and contact details."
+        },
+        "ownerDetail": {
+          "title": "Owner",
+          "lead": "The apartment owner's contact details and ownership summary."
+        }
+      },
+      "building": "Building",
+      "buildings": "Buildings",
+      "apartment": "Apartment",
+      "apartments": "Apartments",
+      "garage": "Garage",
+      "garages": "Garages",
+      "owner": "Owner",
+      "owners": "Owners",
+      "number": "Number",
+      "floor": "Floor",
+      "room": "Room",
+      "roomCount": "Number of rooms",
+      "area": "Area",
+      "areaSqm": "Area (m²)",
+      "ownerColumn": "Owner",
+      "noOwner": "No owner",
+      "floorLabel": "Floor {floor}",
+      "roomsLabel": "{count}-room",
+      "areaValue": "{area} m²",
+      "createdBy": "Performed by: {name}",
+      "createdByHeader": "Performed by",
+      "creator": "Created by",
+      "balance": "Balance",
+      "totalBalance": "Total balance",
+      "lastPayment": "Last payment",
+      "openDebt": "Outstanding debt",
+      "debt": "Debt",
+      "debtTag": "Debt",
+      "action": "Action",
+      "percentOnly": "{percent}%",
+      "clearFilters": "Clear filters",
+      "clearFiltersCount": "Clear filters ({count})",
+      "backToApartments": "Back to apartments",
+      "backToProfile": "Back to my profile",
+      "backToBuildings": "Back to buildings",
+      "goToApartment": "Go to apartment →",
+      "denied": "Access denied",
+      "apartmentNotYours": "This apartment is not registered in your name.",
+      "garageNotYours": "This garage is not registered in your name.",
+      "apartmentNotFound": "Apartment not found.",
+      "garageNotFound": "Garage not found.",
+      "ownerNotFound": "Owner not found.",
+      "status": {
+        "Active": "Active",
+        "Vacant": "Vacant",
+        "InTransfer": "In transfer",
+        "Inactive": "Inactive",
+        "UnderConstruction": "Under construction",
+        "UnderMaintenance": "Under maintenance"
+      },
+      "garageType": {
+        "OpenParking": "Open parking",
+        "CoveredGarage": "Covered garage",
+        "Storage": "Storage space"
+      },
+      "buildingsList": {
+        "newBuilding": "+ New building",
+        "empty": "No buildings registered yet.",
+        "rowTitle": "Go to the building page",
+        "occupancyShort": "{owned} owned, {vacant} vacant",
+        "noDebt": "No debt",
+        "debtorsCount": "{count, plural, one {# apartment in debt} other {# apartments in debt}}"
+      },
+      "createBuilding": {
+        "title": "New building",
+        "street": "Street",
+        "city": "City",
+        "district": "District"
+      },
+      "buildingHero": {
+        "scheme": "Scheme",
+        "apartmentTypes": "Apartment types",
+        "addApartment": "+ Apartment",
+        "apartmentsStat": "Apartment",
+        "ownedVacant": "Owned / vacant",
+        "totalArea": "Total area",
+        "openDebt": "Outstanding debt",
+        "debtorApartments": "Apartments in debt"
+      },
+      "apartmentsList": {
+        "searchPlaceholder": "Search (number, building, owner, status…)",
+        "totalPage": "Total {count, plural, one {# apartment} other {# apartments}} — page {page}/{pages}"
+      },
+      "apartmentsSection": {
+        "searchPlaceholder": "Search (apartment number, owner…)",
+        "count": "{count, plural, one {# apartment} other {# apartments}}",
+        "debtor": "In debt",
+        "clear": "No debt",
+        "emptyBuilding": "There are no apartments in this building yet."
+      },
+      "scheme": {
+        "title": "{building} — building scheme",
+        "loading": "Loading scheme…",
+        "loadFailed": "Apartments failed to load.",
+        "empty": "There are no apartments in this building yet — the scheme will appear once an apartment is added.",
+        "modeAria": "Scheme mode",
+        "modeOwnership": "Ownership",
+        "modeDebt": "Debt",
+        "modeRooms": "Number of rooms",
+        "categoryOwned": "Owned",
+        "categoryVacant": "Vacant",
+        "categoryNoDebt": "No debt",
+        "categoryLowDebt": "Low debt",
+        "categoryHighDebt": "High debt",
+        "debtBelow": "Debt < {amount}",
+        "debtAtLeast": "Debt ≥ {amount}",
+        "highlightOnly": "Highlight this group only",
+        "occupancy": "Occupancy",
+        "occupancyAria": "{owned} / {total} apartments are owned",
+        "occupancySummary": "{owned} owned · {vacant} vacant · {floors} floors",
+        "debtorsCount": "{count, plural, one {# apartment has debt} other {# apartments have debt}}",
+        "windowTitle": "Apartment {number} · {rooms} rooms · {area} m²",
+        "windowVacant": "vacant",
+        "windowDebt": "debt {amount}",
+        "windowAria": "Apartment {number}",
+        "selectedTitle": "Apartment {number}",
+        "roomArea": "Room / area",
+        "noDebt": "None",
+        "hint": "Click a window (apartment) for details."
+      },
+      "apartmentDetail": {
+        "title": "Apartment {number}",
+        "ownerSection": "Owner",
+        "transferOwnership": "Transfer ownership",
+        "noOwner": "This apartment currently has no owner (vacant).",
+        "assignOwner": "Assign owner",
+        "ownershipHistory": "Ownership history",
+        "noOwnershipHistory": "No ownership transfers recorded yet.",
+        "previousOwner": "Previous owner",
+        "newOwner": "New owner",
+        "chargesAndPayments": "Charges and payments",
+        "assign": "Assign",
+        "checkingDebt": "Checking debt…",
+        "debtCheckFailed": "Could not check the debt: {error}",
+        "retry": "Try again",
+        "debtBlockTransfer": "This apartment has an outstanding debt of <strong>{amount}</strong>. The debt must be paid first — an apartment with debt cannot be transferred.",
+        "debtCheckAborted": "The debt could not be checked, so the operation was stopped.",
+        "transferBlocked": "This apartment has an outstanding debt of {amount} — transfer is not possible.",
+        "transfer": "Transfer"
+      },
+      "apartmentForm": {
+        "title": "{building} — new apartment",
+        "created": "Apartment created successfully.",
+        "numberLabel": "Apartment number",
+        "typeLabel": "Apartment type",
+        "noTypesInBuilding": "No types in this building",
+        "selectPlaceholder": "Select…",
+        "addTypeFirst": "First add a type in the “Apartment types” section.",
+        "typeOption": "{rooms} rooms — {area} m²"
+      },
+      "apartmentTypes": {
+        "title": "{building} — apartment types",
+        "empty": "No types added yet.",
+        "add": "Add type"
+      },
+      "garageDetail": {
+        "title": "Garage {number}",
+        "noOwner": "This garage currently has no owner (vacant).",
+        "removeOwner": "Remove owner",
+        "debtBlockRemove": "This garage has an outstanding debt of {amount}. The debt must be paid first — the owner of a garage with debt cannot be removed.",
+        "debtBlockRemoveRich": "This garage has an outstanding debt of <strong>{amount}</strong>. The debt must be paid first — the owner of a garage with debt cannot be removed.",
+        "confirmRemoveOwner": "Remove <strong>{name}</strong> from the ownership of this garage?",
+        "removing": "Processing…",
+        "remove": "Remove",
+        "deleteTitle": "Delete garage",
+        "confirmDelete": "Delete <strong>Garage {number}</strong>? This action cannot be undone.",
+        "deleting": "Deleting…",
+        "editTitle": "{garage} — edit"
+      },
+      "garagesList": {
+        "searchPlaceholder": "Search (number, type, owner…)",
+        "newGarage": "+ New garage",
+        "createTitle": "New garage",
+        "ownerOptional": "Owner (optional)",
+        "totalPage": "Total {count, plural, one {# garage} other {# garages}} — page {page}/{pages}"
+      },
+      "ownersList": {
+        "searchPlaceholder": "Search (name, email, phone…)",
+        "newOwner": "+ New owner",
+        "fullName": "Full name",
+        "accountType": "Account type",
+        "registeredUser": "Registered user",
+        "passiveOwner": "Passive owner",
+        "active": "Active",
+        "inactive": "Inactive",
+        "totalPage": "Total {count, plural, one {# owner} other {# owners}} — page {page}/{pages}",
+        "createTitle": "New owner",
+        "createdTitle": "Owner with an account created",
+        "createdText": "The user account was created successfully. The owner record is generated automatically in the background — it will appear in the list within a few seconds (if it does not, refresh the page).",
+        "lastName": "Last name",
+        "password": "Password",
+        "passiveDescription": "An owner without an account — intended only for storing data (tracking charges/debt), cannot sign in to the system.",
+        "userDescription": "A full user account that can sign in to the system is created and automatically registered as an owner."
+      },
+      "ownerDetail": {
+        "tabApartments": "Apartments",
+        "tabGarages": "Garages",
+        "tabCharges": "Charges",
+        "tabPayments": "Payments",
+        "passiveOwnerNoAccount": "Passive owner (no account)",
+        "linkToAccount": "Link to account",
+        "noApartments": "No apartments are registered in this owner's name.",
+        "noGarages": "No garages are registered in this owner's name.",
+        "linkText": "Link this passive owner to an existing user account so that they can sign in themselves. After linking, remember to assign the “owner” role to that user separately in Identification → Roles.",
+        "link": "Link"
+      },
+      "pickers": {
+        "change": "Change",
+        "apartmentOption": "Apartment {number} — {building}",
+        "apartmentSearchPlaceholder": "Search by apartment number or building name…",
+        "ownerSearchPlaceholder": "Search by name, email or phone…"
+      }
+    }
+  }
+}

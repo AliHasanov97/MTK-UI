@@ -23,7 +23,8 @@
     "label": "Dil",
     "az": "AZ",
     "ru": "RU",
-    "kk": "KK"
+    "kk": "KK",
+    "en": "EN"
   },
   "nav": {
     "mainMenu": "Əsas menyu",
@@ -371,7 +372,8 @@
       "languages": {
         "az": "Azərbaycan dili",
         "ru": "Rus dili",
-        "kk": "Qazax dili"
+        "kk": "Qazax dili",
+        "en": "İngilis dili"
       }
     },
     "profile": {

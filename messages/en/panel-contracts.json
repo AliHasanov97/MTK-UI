@@ -1,0 +1,167 @@
+{
+  "panel": {
+    "contracts": {
+      "title": "Contracts",
+      "lead": "Service contracts concluded with vendors. Once contract services (e.g. monthly lift maintenance) are activated, they generate a charge every month.",
+      "detailTitle": "Contract",
+      "detailLead": "The contract's terms, services and status.",
+      "searchPlaceholder": "Search (contract number, note…)",
+      "partyFilter": "Contract party",
+      "party": {
+        "all": "All",
+        "vendor": "Vendor",
+        "customer": "Customer"
+      },
+      "newContract": "+ New contract",
+      "columns": {
+        "number": "Number",
+        "party": "Party",
+        "term": "Term",
+        "status": "Status"
+      },
+      "noResults": "No results found.",
+      "expired": "Expired",
+      "expiredInline": "expired",
+      "open": "Open",
+      "pagination": "Total {count} contracts — page {page}/{pages}",
+      "status": {
+        "Draft": "Draft",
+        "Active": "Active",
+        "Suspended": "Suspended",
+        "Terminated": "Terminated"
+      },
+      "billingPeriod": {
+        "Monthly": "Monthly",
+        "Quarterly": "Quarterly",
+        "Yearly": "Yearly",
+        "OneTime": "One-time"
+      },
+      "create": {
+        "title": "New contract",
+        "number": "Contract number",
+        "partyLabel": "Contract party",
+        "customer": "Customer",
+        "vendor": "Vendor",
+        "selectCustomer": "Select a customer.",
+        "selectVendor": "Select a vendor.",
+        "loadingCustomers": "Loading customers…",
+        "loadingVendors": "Loading vendors…",
+        "noActiveCustomers": "No active customers — first add one in the “Customers” section.",
+        "noActiveVendors": "No active vendors — first add one in the “Vendors” section.",
+        "customerPlaceholder": "Select a customer…",
+        "vendorPlaceholder": "Select a vendor…",
+        "startDate": "Start date",
+        "endDate": "End date",
+        "note": "Note"
+      },
+      "overview": {
+        "editDates": "Change term/note",
+        "activate": "Activate",
+        "suspend": "Suspend",
+        "terminate": "Terminate",
+        "delete": "Delete",
+        "generalInfo": "General information",
+        "number": "Number",
+        "partyNotFound": "Party not found",
+        "term": "Term",
+        "note": "Note",
+        "executedBy": "Performed by",
+        "monthlyLoad": "Monthly load",
+        "periodTotal": "Period total",
+        "serviceCount": "Number of services"
+      },
+      "services": {
+        "title": "Contract services",
+        "add": "+ Add service",
+        "empty": "No services yet. At least one service must be added before the contract can be activated.",
+        "columns": {
+          "service": "Service",
+          "type": "Type",
+          "price": "Price",
+          "status": "Status",
+          "creator": "Created by"
+        },
+        "paymentTerm": "payment in {days} days",
+        "notSet": "Not set",
+        "active": "Active",
+        "suspended": "Suspended",
+        "edit": "Edit",
+        "delete": "Delete",
+        "suspend": "Suspend",
+        "resume": "Resume",
+        "priceLockNote": "Service prices can only be changed during the “Draft” stage — changing an approved price on an active contract would violate the audit. Suspending an individual service is still possible."
+      },
+      "charges": {
+        "title": "Vendor debts",
+        "empty": "No charges have been generated for this contract yet. Service charges are generated automatically according to the schedule.",
+        "columns": {
+          "description": "Description",
+          "amount": "Amount",
+          "paid": "Paid",
+          "outstanding": "Outstanding",
+          "dueDate": "Due date",
+          "status": "Status"
+        },
+        "overdue": "overdue",
+        "pay": "Pay",
+        "cancel": "Cancel"
+      },
+      "dates": {
+        "title": "Contract term and note",
+        "startDate": "Start date",
+        "endDate": "End date",
+        "note": "Note",
+        "save": "Save"
+      },
+      "pay": {
+        "customerTitle": "Payment from customer",
+        "vendorTitle": "Payment to vendor",
+        "remaining": "outstanding debt",
+        "amountLabel": "Amount (₼)",
+        "positiveAmount": "The payment amount must be positive.",
+        "incomeNote": "Once recorded, the payment is posted to the transactions journal as income.",
+        "expenseNote": "Once recorded, the payment is posted to the transactions journal as an expense.",
+        "submit": "Pay",
+        "submitting": "Paying…"
+      },
+      "serviceForm": {
+        "editTitle": "Edit service",
+        "createTitle": "New service",
+        "name": "Service name",
+        "namePlaceholder": "Monthly lift maintenance",
+        "kind": "Service type",
+        "recurringOption": "Recurring — monthly/quarterly/yearly charge",
+        "oneTimeOption": "One-time — e.g. repairs, the price may not be known in advance",
+        "priceOptional": "Price (optional)",
+        "priceOptionalPlaceholder": "Leave blank if unknown — it will be specified when the expense is entered",
+        "price": "Price (₼)",
+        "billingPeriod": "Billing period",
+        "paymentTerm": "Payment term, days (optional)",
+        "startOptional": "Service start (optional)",
+        "endOptional": "Service end (optional)",
+        "datesHint": "If the dates are left blank, the contract term applies.",
+        "description": "Description",
+        "negativePrice": "The price cannot be negative.",
+        "priceRequired": "A price is required for a recurring service.",
+        "save": "Save",
+        "add": "Add"
+      },
+      "terminate": {
+        "title": "Terminate contract",
+        "lead": "A terminated contract no longer generates charges, and its end date is replaced with the date below.",
+        "date": "Termination date",
+        "reason": "Reason / note",
+        "submitting": "Submitting…",
+        "submit": "Terminate"
+      },
+      "detail": {
+        "back": "Back to contracts",
+        "notFound": "Contract not found.",
+        "confirmDelete": "Delete contract {number}?",
+        "confirmRemoveService": "Delete the “{name}” service?",
+        "confirmCancelCharge": "Cancel the “{description}” charge?",
+        "exportPdf": "Download document (PDF)"
+      }
+    }
+  }
+}

@@ -32,10 +32,19 @@ const ROLE_LABELS_KK: Record<Role, string> = {
   employee: "Қызметкер",
 };
 
+const ROLE_LABELS_EN: Record<Role, string> = {
+  admin: "Administrator",
+  accountant: "Accountant",
+  owner: "Apartment owner",
+  "building-manager": "Building manager",
+  employee: "Employee",
+};
+
 /** Rolun cari dildə adı (panel və ictimai səhifələr üçün). */
 export function roleLabel(role: Role, locale: string) {
   if (locale === "ru") return ROLE_LABELS_RU[role];
   if (locale === "kk") return ROLE_LABELS_KK[role];
+  if (locale === "en") return ROLE_LABELS_EN[role];
   return ROLE_LABELS[role];
 }
 

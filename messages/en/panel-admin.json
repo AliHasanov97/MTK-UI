@@ -1,0 +1,367 @@
+{
+  "panel": {
+    "users": {
+      "pages": {
+        "list": {
+          "title": "Users",
+          "lead": "Manage the users in the system and assign roles."
+        }
+      },
+      "searchPlaceholder": "Search (name, email, phone)…",
+      "newUser": "+ New user",
+      "empty": "No results found.",
+      "table": {
+        "fullName": "Full name",
+        "email": "Email",
+        "phone": "Phone",
+        "status": "Status"
+      },
+      "actions": {
+        "roles": "Roles"
+      },
+      "pagination": "{count, plural, one {Total # user} other {Total # users}} — page {page}/{pages}",
+      "status": {
+        "Active": "Active",
+        "Inactive": "Inactive",
+        "Blocked": "Blocked",
+        "Pending": "Pending"
+      },
+      "delete": {
+        "title": "Delete user",
+        "confirm": "Are you sure you want to delete the user “{name}”?"
+      },
+      "form": {
+        "createTitle": "New user",
+        "editTitle": "Edit user",
+        "email": "Email",
+        "firstName": "First name",
+        "lastName": "Last name",
+        "phone": "Phone",
+        "password": "Password"
+      },
+      "roles": {
+        "title": "{name} — roles"
+      }
+    },
+    "roles": {
+      "pages": {
+        "list": {
+          "title": "Roles",
+          "lead": "Manage system roles."
+        }
+      },
+      "searchPlaceholder": "Search roles…",
+      "newRole": "+ New role",
+      "empty": "No roles found.",
+      "table": {
+        "name": "Name",
+        "description": "Description",
+        "type": "Type",
+        "active": "Active"
+      },
+      "active": "Active",
+      "inactive": "Inactive",
+      "roleTypes": {
+        "System": "System",
+        "Custom": "Custom"
+      },
+      "form": {
+        "title": "New role",
+        "name": "Name",
+        "description": "Description"
+      },
+      "delete": {
+        "title": "Delete role",
+        "confirm": "Are you sure you want to delete the role “{name}”?"
+      }
+    },
+    "groups": {
+      "pages": {
+        "list": {
+          "title": "Groups",
+          "lead": "Manage user groups and their roles."
+        }
+      },
+      "newGroup": "+ New group",
+      "empty": "No groups found.",
+      "table": {
+        "name": "Name",
+        "description": "Description"
+      },
+      "actions": {
+        "details": "Details"
+      },
+      "delete": {
+        "title": "Delete group",
+        "confirm": "Are you sure you want to delete the group “{name}”?"
+      },
+      "form": {
+        "title": "New group",
+        "name": "Name",
+        "description": "Description"
+      },
+      "detail": {
+        "roles": "Roles",
+        "noRoles": "No roles assigned.",
+        "selectRole": "Select a role…",
+        "members": "Members",
+        "noMembers": "No members.",
+        "removeMember": "Remove",
+        "selectUser": "Select a user…"
+      }
+    },
+    "news": {
+      "title": "News",
+      "lead": "Create, edit, publish and delete news and announcements. Published items appear on the “News” page of the public site and on the home page.",
+      "newArticle": "+ New article",
+      "status": {
+        "Draft": "Draft",
+        "Published": "Published",
+        "Archived": "Archived"
+      },
+      "searchPlaceholder": "Search by title or content…",
+      "denied": "You do not have permission to access this section.",
+      "loadFailed": "Failed to load news. Please try again.",
+      "empty": {
+        "title": "No news",
+        "filtered": "No news matches these filters.",
+        "none": "Click “+ New article” to create the first article."
+      },
+      "filesCount": "{count, plural, one {# file} other {# files}}",
+      "table": {
+        "article": "Article",
+        "status": "Status",
+        "author": "Author",
+        "publishedAt": "Published at",
+        "views": "Views",
+        "actions": "Actions",
+        "language": "Language"
+      },
+      "actions": {
+        "view": "View",
+        "publish": "Publish"
+      },
+      "pagination": "{count, plural, one {Total # article} other {Total # articles}} — page {page}/{pages}",
+      "delete": {
+        "title": "Delete article",
+        "confirm": "Delete the article “{title}”? This action cannot be undone."
+      },
+      "form": {
+        "createTitle": "New article",
+        "editTitle": "Edit article",
+        "title": "Title",
+        "summary": "Summary",
+        "summaryPlaceholder": "1–2 sentences shown in the list and on the home page",
+        "content": "Body",
+        "imageHint": "To insert an image into the text, use the “Image” button in the toolbar (with the image URL).",
+        "attachments": "Attachments",
+        "deleteFileConfirm": "Delete?",
+        "download": "Download",
+        "remove": "Remove",
+        "noFiles": "No files have been attached to this article.",
+        "addFile": "+ Add file",
+        "filesNoteNew": "Files are uploaded when the article is saved.",
+        "filesNoteEdit": "Files are uploaded when you click “Save”.",
+        "filesPublic": "All files attached to an article are public: anyone on the site can download them.",
+        "tooBig": "“{name}” is too large (20 MB maximum).",
+        "uploadFailed": "The article was saved, but “{name}” failed to upload: {error}",
+        "saveDraft": "Save as draft",
+        "saveAndPublish": "Save and publish",
+        "language": "Article language",
+        "languageHint": "On the public site, the article appears only when that language is selected."
+      },
+      "languages": {
+        "az": "Azerbaijani",
+        "ru": "Russian",
+        "kk": "Kazakh",
+        "en": "English"
+      }
+    },
+    "profile": {
+      "pages": {
+        "profile": {
+          "title": "My profile",
+          "lead": "Your apartments/garages and financial details."
+        }
+      },
+      "ownerNotFound": "No owner record is linked to your name. Please contact an administrator.",
+      "active": "Active",
+      "inactive": "Inactive",
+      "totalBalance": "Total balance",
+      "lastPayment": "Last payment",
+      "createdBy": "Performed by: {name}",
+      "tabs": {
+        "apartments": "My apartments",
+        "garages": "My garages",
+        "charges": "Charges",
+        "payments": "Payments"
+      },
+      "apartments": {
+        "title": "My apartments",
+        "empty": "No apartments are registered under your name."
+      },
+      "garages": {
+        "title": "My garages",
+        "empty": "No garages are registered under your name."
+      },
+      "table": {
+        "building": "Building",
+        "number": "Number",
+        "floor": "Floor",
+        "room": "Room",
+        "area": "Area (m²)",
+        "status": "Status",
+        "balance": "Balance",
+        "type": "Type",
+        "note": "Note"
+      },
+      "status": {
+        "Active": "Active",
+        "Vacant": "Vacant",
+        "InTransfer": "In transfer",
+        "Inactive": "Inactive",
+        "UnderConstruction": "Under construction",
+        "UnderMaintenance": "Under maintenance"
+      },
+      "garageTypes": {
+        "OpenParking": "Open parking",
+        "CoveredGarage": "Covered garage",
+        "Storage": "Storage space"
+      }
+    },
+    "administration": {
+      "pages": {
+        "index": {
+          "title": "System administration",
+          "lead": "Additional system settings will be available here soon."
+        }
+      },
+      "errors": {
+        "adminOnly": "This action is for administrators only."
+      },
+      "profile": {
+        "title": "Company profile",
+        "lead": "These details appear on payroll receipts, payment receipts and order PDFs, as well as in the site header and footer."
+      },
+      "notFound": {
+        "title": "Company profile is not set up yet",
+        "manage": "Fill in the details below to create the profile.",
+        "contact": "Contact an administrator to set up the profile."
+      },
+      "fields": {
+        "companyName": "Company name",
+        "director": "Director",
+        "address": "Address",
+        "email": "Email",
+        "phone": "Phone",
+        "workHours": "Working hours"
+      },
+      "placeholders": {
+        "name": "E.g. Vahid MTK",
+        "director": "First name Last name Patronymic",
+        "address": "Street, building",
+        "toBeAdded": "To be added"
+      },
+      "saved": "✓ Changes saved",
+      "createProfile": "Create profile",
+      "preview": {
+        "title": "HOW IT WILL LOOK ON THE DOCUMENT",
+        "ariaLabel": "Document preview"
+      }
+    },
+    "audit": {
+      "pages": {
+        "log": {
+          "title": "Change history",
+          "lead": "History of data created, changed and deleted in the system."
+        }
+      },
+      "filters": {
+        "module": "Module",
+        "entity": "What changed",
+        "action": "Action",
+        "dateFrom": "Start date",
+        "dateTo": "End date"
+      },
+      "allEntities": "What changed? (all)",
+      "allActions": "All actions",
+      "empty": "No results found.",
+      "entityTypeLine": "Entity type: {type}",
+      "pagination": "{count, plural, one {Total # record} other {Total # records}} — page {page}/{pages}",
+      "table": {
+        "date": "Date",
+        "entity": "Entity",
+        "action": "Action",
+        "user": "User",
+        "field": "Field",
+        "previous": "Previous value",
+        "new": "New value",
+        "value": "Value"
+      },
+      "actions": {
+        "Created": "Created",
+        "Updated": "Updated",
+        "Deleted": "Deleted"
+      },
+      "modules": {
+        "identity": "Identity",
+        "buildings": "Buildings",
+        "payments": "Finance and payments",
+        "hr": "HR",
+        "warehouse": "Inventory (warehouse)"
+      },
+      "entities": {
+        "Charge": "Charge",
+        "Payment": "Payment",
+        "Contract": "Contract",
+        "Rate": "Rate",
+        "OwnerBalance": "Owner balance",
+        "Owner": "Owner",
+        "Apartment": "Apartment",
+        "Garage": "Garage",
+        "Building": "Building",
+        "Section": "Section",
+        "Floor": "Floor",
+        "Employee": "Employee",
+        "User": "User",
+        "Role": "Role",
+        "Invoice": "Invoice",
+        "Nomenclature": "Inventory item",
+        "Purchase": "Purchase",
+        "PaymentSource": "Payment source",
+        "Parent": "Parent"
+      },
+      "fields": {
+        "Amount": "Amount",
+        "PaidAmount": "Paid amount",
+        "RateAmount": "Rate amount",
+        "RateType": "Rate type",
+        "Period": "Period",
+        "Status": "Status",
+        "Description": "Description",
+        "IssuedOn": "Issued on",
+        "CreatedAt": "Created at",
+        "Name": "Name",
+        "Title": "Title",
+        "Email": "Email",
+        "Phone": "Phone",
+        "Number": "Number",
+        "Note": "Note",
+        "Date": "Date",
+        "StartDate": "Start date",
+        "EndDate": "End date",
+        "Balance": "Balance"
+      },
+      "fieldWithId": "{name} (ID)",
+      "diff": {
+        "showTechnical": "Show technical details",
+        "hideTechnical": "Hide technical details",
+        "noData": "No additional data.",
+        "created": "This record was created for the first time. There is no previous value.",
+        "deleted": "This record has been deleted. Values before deletion:",
+        "noChanges": "No fields changed.",
+        "changedFields": "Changed fields ({count}):"
+      }
+    }
+  }
+}

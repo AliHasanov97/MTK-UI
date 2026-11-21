@@ -1,0 +1,98 @@
+{
+  "panel": {
+    "reports": {
+      "title": "Reports",
+      "lead": "Annual payment schedule for all apartments and garages — paid/unpaid for each month.",
+      "overviewLead": "Income/expense report for the selected month — in a printable format.",
+      "months": {
+        "short": {
+          "1": "Jan",
+          "2": "Feb",
+          "3": "Mar",
+          "4": "Apr",
+          "5": "May",
+          "6": "Jun",
+          "7": "Jul",
+          "8": "Aug",
+          "9": "Sep",
+          "10": "Oct",
+          "11": "Nov",
+          "12": "Dec"
+        },
+        "long": {
+          "1": "January",
+          "2": "February",
+          "3": "March",
+          "4": "April",
+          "5": "May",
+          "6": "June",
+          "7": "July",
+          "8": "August",
+          "9": "September",
+          "10": "October",
+          "11": "November",
+          "12": "December"
+        }
+      },
+      "chart": {
+        "tableTitle": "Annual payment schedule",
+        "propertyCount": "{count, plural, one {# property} other {# properties}}",
+        "exportExcel": "Export to Excel",
+        "exporting": "Loading…",
+        "propertyTypeAria": "Property type",
+        "apartmentsTab": "Apartments",
+        "garagesTab": "Garages",
+        "searchPlaceholder": "Search (apartment, building, garage…)",
+        "clearFilters": "Clear filters ({count})",
+        "filterBuilding": "Building",
+        "filterProperty": "Property",
+        "filterDebt": "Debt",
+        "debtWith": "Has debt",
+        "debtClear": "No debt",
+        "emptyTitle": "No properties found",
+        "emptyText": "No apartment or garage matches this search/filter.",
+        "apartmentRow": "Apartment {number}",
+        "garageRow": "Garage {number}",
+        "tooltipNoCharge": "No charge has been created for this month",
+        "tooltipStatus": "Status: {status}",
+        "tooltipMonthlyFee": "Monthly fee: {amount}",
+        "tooltipPaid": "Paid: {amount}",
+        "tooltipRemaining": "Outstanding debt: {amount}",
+        "chargeStatus": {
+          "0": "Unpaid",
+          "1": "Partially paid",
+          "2": "Paid"
+        }
+      },
+      "summary": {
+        "prevMonth": "Previous month",
+        "nextMonth": "Next month",
+        "officialBalance": "Official balance:",
+        "print": "Print",
+        "pdfPreparing": "Preparing PDF…",
+        "downloadPdf": "Download PDF",
+        "reportTitle": "{month} report ({year})",
+        "incomeBand": "Report on monthly income (in manat)",
+        "expenseBand": "Report on monthly expenses (in manat)",
+        "summaryBand": "Summary report (in manat)",
+        "columns": {
+          "collected": "Actual collections this month",
+          "otherIncome": "Other income",
+          "previousBalance": "Previous balance",
+          "monthlyIncome": "Total income this month",
+          "category": "Category",
+          "description": "Description",
+          "amount": "Amount",
+          "currentMonthlyIncome": "Current monthly income",
+          "monthlyBalance": "Total monthly balance",
+          "totalMonthlyExpense": "Total monthly expense",
+          "finalBalance": "Final balance"
+        },
+        "emptyExpenses": "No expenses have been recorded for this month.",
+        "totalExpense": "Total expense",
+        "preparedOn": "Prepared on: {date}",
+        "officialBalanceAll": "Official balance (all time):"
+      }
+    }
+  }
+}

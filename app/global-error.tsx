@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-type Lang = "az" | "ru" | "kk";
+type Lang = "az" | "ru" | "kk" | "en";
 
 const COPY: Record<Lang, { title: string; text: string; retry: string; home: string; digest: string }> = {
   az: {
@@ -26,6 +26,13 @@ const COPY: Record<Lang, { title: string; text: string; retry: string; home: str
     home: "Басты бет",
     digest: "Қате коды",
   },
+  en: {
+    title: "A critical system error occurred",
+    text: "The page could not be loaded. Try again; if the problem continues, come back later or contact the administration.",
+    retry: "Try again",
+    home: "Home",
+    digest: "Error code",
+  },
 };
 
 /**
@@ -41,9 +48,10 @@ export default function GlobalError({ error, retry }: { error: Error & { digest?
     console.error(error);
     // Dil yalnız mount-dan sonra oxuna bilər: layout/provider işləmədiyi üçün
     // `useLocale()` yoxdur, URL isə SSR-də əlçatan deyil.
+    const segment = window.location.pathname.split("/")[1];
+    const next: Lang = segment === "ru" ? "ru" : segment === "kk" ? "kk" : segment === "en" ? "en" : "az";
     // eslint-disable-next-line react-hooks/set-state-in-effect
-    if (window.location.pathname.split("/")[1] === "ru") setLang("ru");
-    else if (window.location.pathname.split("/")[1] === "kk") setLang("kk");
+    setLang(next);
   }, [error]);
 
   const t = COPY[lang];

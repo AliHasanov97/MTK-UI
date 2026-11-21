@@ -1,0 +1,136 @@
+{
+  "panel": {
+    "vendors": {
+      "title": "Vendors",
+      "lead": "Goods and service vendors we have contracts with, and what we owe them. Service debts under a contract are created automatically, while goods debts come from invoices.",
+      "badge": "Procurement",
+      "segments": {
+        "label": "Section",
+        "vendors": "Vendors",
+        "debts": "Debts"
+      },
+      "type": {
+        "LegalEntity": "Legal entity",
+        "Individual": "Individual",
+        "SoleProprietor": "Sole proprietor"
+      },
+      "list": {
+        "searchPlaceholder": "Search (name, TIN, director, email…)",
+        "newVendor": "+ New vendor",
+        "registry": "Vendor registry",
+        "count": "{count} records",
+        "columns": {
+          "vendor": "Vendor",
+          "contact": "Contact",
+          "voen": "TIN",
+          "status": "Status"
+        },
+        "noResults": "No results found.",
+        "active": "Active",
+        "suspended": "Suspended",
+        "edit": "Edit",
+        "suspend": "Suspend",
+        "activate": "Activate",
+        "delete": "Delete",
+        "confirmDelete": "Delete {name}? This action cannot be undone."
+      },
+      "debts": {
+        "eyebrow": "VENDORS · FINANCE",
+        "title": "Vendor debts",
+        "lead": "Open service charges, overdue items and payments made to vendors.",
+        "summaryAria": "Vendor debt summary",
+        "openLabel": "Open debt",
+        "paidLabel": "Paid",
+        "filterAria": "Vendor debt search and filters",
+        "filterTitle": "Debt list",
+        "visibleCount": "Showing {count} charges",
+        "searchPlaceholder": "Search by vendor, service or period",
+        "scopeAria": "Debt scope",
+        "scopeOpen": "Open debts",
+        "scopeAll": "All",
+        "emptyOpenTitle": "No open debts",
+        "emptyOpenText": "All debts have been paid or cancelled.",
+        "emptyNoneTitle": "No matching debts found",
+        "emptyNoneText": "Change the search or select another filter.",
+        "loadingList": "Loading debts",
+        "groupAria": "{name} debts",
+        "chargesCount": "{count, plural, one {# charge} other {# charges}}",
+        "totalRemaining": "Total outstanding",
+        "note": "Service charges (technical inspection, insurance, etc.) are created automatically on the 1st of each month. Payments appear as expenses in the transactions journal.",
+        "pay": "Pay",
+        "allocations": "Allocation",
+        "confirmCancel": "Cancel the «{description}» debt?",
+        "vendorFallback": "Vendor",
+        "allocation": {
+          "title": "Payment allocation",
+          "chargeInfo": "Charge info",
+          "vendor": "Vendor",
+          "serviceAndPeriod": "Service and period",
+          "chargeAmount": "Charge amount",
+          "outstanding": "Outstanding debt",
+          "payments": "Payments",
+          "loadingPayments": "Loading payment details…",
+          "noPayments": "No payments have been applied to this debt yet.",
+          "paymentDate": "Payment date",
+          "amount": "Amount",
+          "source": "Source",
+          "executedBy": "Executed by",
+          "fromAdvance": "From advance",
+          "direct": "Direct payment"
+        }
+      },
+      "form": {
+        "editTitle": "Edit vendor",
+        "createTitle": "New vendor",
+        "name": "Name",
+        "type": "Type",
+        "voen": "TIN",
+        "director": "Director / representative",
+        "phone": "Phone",
+        "email": "Email",
+        "address": "Address",
+        "note": "Note",
+        "save": "Save",
+        "create": "Create"
+      },
+      "detail": {
+        "title": "Vendor",
+        "lead": "Vendor contact details, debts and payment history.",
+        "notFound": "Vendor not found.",
+        "back": "← Back to vendors",
+        "voen": "TIN: {value}",
+        "executedBy": "Transaction executed by",
+        "pay": "Make payment",
+        "active": "Active",
+        "suspended": "Suspended",
+        "openDebt": "Open debt",
+        "overdue": "Overdue",
+        "lastPayment": "Last payment",
+        "debtsTitle": "Debts",
+        "noDebts": "No debts have been created yet.",
+        "columns": {
+          "description": "Description",
+          "period": "Period",
+          "amount": "Amount (₼)",
+          "paid": "Paid (₼)",
+          "outstanding": "Outstanding (₼)",
+          "status": "Status"
+        },
+        "overdueNote": "Due date {date} — overdue",
+        "payRow": "Pay",
+        "cancel": "Cancel",
+        "confirmCancel": "Cancel the «{description}» debt?"
+      },
+      "payModal": {
+        "title": "Payment to vendor",
+        "remaining": "outstanding debt",
+        "totalOpen": "Total open debt",
+        "autoApply": "— the payment will be applied automatically to open debts, oldest first.",
+        "amountLabel": "Amount (₼)",
+        "positiveAmount": "The payment amount must be positive.",
+        "submit": "Pay",
+        "submitting": "Processing payment…"
+      }
+    }
+  }
+}

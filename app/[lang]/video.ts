@@ -45,10 +45,19 @@ const VIDEO_META: Record<Locale, VideoMeta> = {
       "MTK — ғимараттар, пәтерлер, қойма, қаржы, HR, тұрғындардың өтініштері мен рөлдерге арналған бірыңғай басқару жүйесі. 24 минуттық толық таныстырылым.",
     promoTitle: "MTK — Тұрғын үй кешенін басқару жүйесі | Қысқаша таныстырылым",
   },
+  en: {
+    title: "MTK — Housing Complex Management System | Presentation",
+    description:
+      "MTK — a single management system for buildings, apartments, inventory, finance, HR, resident appeals, and roles. Full 24-minute presentation.",
+    promoTitle: "MTK — Housing Complex Management System | Short presentation",
+  },
 };
 
 export function getVideoMeta(locale: string): VideoMeta {
-  return VIDEO_META[locale === "ru" ? "ru" : locale === "kk" ? "kk" : "az"];
+  if (locale === "ru") return VIDEO_META.ru;
+  if (locale === "kk") return VIDEO_META.kk;
+  if (locale === "en") return VIDEO_META.en;
+  return VIDEO_META.az;
 }
 
 export type GuideVideo = {
@@ -287,11 +296,73 @@ const GUIDE_VIDEO_TEXT: Record<Locale, Record<string, { title: string; summary: 
       summary: "Тұрғынның мобильді қосымшадағы қарызға, төлемдерге және өтініштерге қолжетімділігі.",
     },
   },
+  en: {
+    buildings: {
+      title: "Buildings, apartments, and owners",
+      summary: "Registering and managing building, apartment, garage, and owner data.",
+    },
+    inventory: {
+      title: "Inventory and warehouse",
+      summary: "Accounting for materials, warehouse receipts, issues, and expenses.",
+    },
+    contracts: {
+      title: "Contracts and operations",
+      summary: "Managing contracts, payments, rates, and operations in the system.",
+    },
+    debts: {
+      title: "Invoices, debts, and payments",
+      summary: "Working with monthly charges, debt data, and payment schedules.",
+    },
+    finance: {
+      title: "Financial operations",
+      summary: "Payments, expenses, extra income, rates, and contracts.",
+    },
+    transactions: {
+      title: "Transactions",
+      summary: "Tracking income and expenses in a single financial ledger.",
+    },
+    reports: {
+      title: "Reports and the financial picture",
+      summary: "Payment schedule, overview report, and financial metrics per building.",
+    },
+    appeals: {
+      title: "Resident appeals",
+      summary: "Registering an appeal, its status, the assignee, and the response.",
+    },
+    hr: {
+      title: "HR and payroll",
+      summary: "Employees, applications, orders, timesheets, and payroll processes.",
+    },
+    users: {
+      title: "Users, roles, and groups",
+      summary: "Creating users, assigning roles and groups, and access rights.",
+    },
+    administration: {
+      title: "System administration and audit",
+      summary: "Company profile, audit log, and security settings.",
+    },
+    profile: {
+      title: "Mobile app and resident profile",
+      summary: "A resident's access to debts, payments, and appeals in the mobile app.",
+    },
+  },
 };
 
 export function getGuideVideo(guideSlug: string, locale: string): GuideVideo | undefined {
   const media = GUIDE_VIDEO_MEDIA[guideSlug];
-  const text = GUIDE_VIDEO_TEXT[locale === "ru" ? "ru" : locale === "kk" ? "kk" : "az"][guideSlug];
+  if (locale === "ru") {
+    const text = GUIDE_VIDEO_TEXT.ru[guideSlug];
+    return media && text ? { ...media, ...text } : undefined;
+  }
+  if (locale === "kk") {
+    const text = GUIDE_VIDEO_TEXT.kk[guideSlug];
+    return media && text ? { ...media, ...text } : undefined;
+  }
+  if (locale === "en") {
+    const text = GUIDE_VIDEO_TEXT.en[guideSlug];
+    return media && text ? { ...media, ...text } : undefined;
+  }
+  const text = GUIDE_VIDEO_TEXT.az[guideSlug];
   if (!media || !text) return undefined;
   return { ...media, ...text };
 }
