@@ -1,0 +1,469 @@
+{
+  "panel": {
+    "finance": {
+      "home": {
+        "title": "Financial operations",
+        "lead": "Choose one of the operation groups below.",
+        "incomeExpense": "Income and expense operations",
+        "payments": "Record payments",
+        "expenses": "Record expenses",
+        "extraIncome": "Record extra income",
+        "supplyTariffs": "Supply and rates",
+        "tariffs": "Rates",
+        "purchases": "Purchases",
+        "payroll": "Payroll management",
+        "payrollPage": "Payroll",
+        "vacationPays": "Vacation payments"
+      },
+      "payments": {
+        "title": "Record payments",
+        "lead": "Search for and select an owner or a property directly, optionally target a specific apartment/garage, then record the payment. A payment targeted at a property can only pay that property's outstanding debt — choose “General” for an advance.",
+        "searchTitle": "Search",
+        "searchModeLabel": "Search by",
+        "searchByOwner": "By owner",
+        "searchByApartment": "By apartment",
+        "paymentTitle": "Payment",
+        "target": "Target",
+        "targetGeneral": "General (not tied to a specific apartment/garage)",
+        "apartmentOption": "Apartment {number} — {building}",
+        "garageOption": "Garage {number} ({type})",
+        "noOwner": "This apartment currently has no owner.",
+        "recentPayments": "Recent payments — {name}",
+        "historyHint": "See the <link>owner's profile</link> for the full history.",
+        "garageType": {
+          "OpenParking": "Open parking",
+          "CoveredGarage": "Covered garage",
+          "Storage": "Storage space"
+        }
+      },
+      "purchases": {
+        "title": "Purchases",
+        "badge": "Supply",
+        "lead": "Register purchased goods and services along with vendor and invoice details.",
+        "searchPlaceholder": "Search (invoice number, purchase description…)",
+        "newPurchase": "+ New purchase",
+        "colInvoice": "Invoice",
+        "colVendor": "Vendor",
+        "colDate": "Date",
+        "colReceived": "Received date",
+        "colStatus": "Status",
+        "colTotal": "Total",
+        "empty": "No purchases yet.",
+        "openDetailsAria": "Open {invoice} details",
+        "purchaseFallback": "Purchase",
+        "details": "Details",
+        "cancelling": "Cancelling…",
+        "cancelConfirm": "Cancel the drafted purchase?",
+        "totalCount": "Total {count} purchases — page {page}/{pages}",
+        "purchaseStatus": {
+          "0": "Draft",
+          "1": "Received",
+          "2": "Cancelled"
+        },
+        "purchaseStatusUnknown": "Unknown",
+        "modal": {
+          "titleEdit": "Edit purchase",
+          "titleNew": "New purchase",
+          "vendor": "Vendor",
+          "vendorsLoading": "Loading vendors…",
+          "noActiveVendors": "No active vendors — add one in the Vendors section first.",
+          "vendorPlaceholder": "Select vendor…",
+          "purchaseDate": "Purchase date",
+          "note": "Note",
+          "linesAria": "Purchase lines",
+          "linesTitle": "Purchase lines",
+          "linesHint": "Select items in bulk, then enter quantity and unit price.",
+          "addNomenclature": "+ Add item",
+          "nomenclaturesLoading": "Loading items…",
+          "colNomenclature": "Item",
+          "colUnit": "Unit of measure",
+          "colQuantity": "Quantity",
+          "colUnitPrice": "Unit price",
+          "colAmount": "Amount",
+          "rowActionsAria": "Row action",
+          "quantityAria": "{name} quantity",
+          "unitPriceAria": "{name} unit price",
+          "deleteRowAria": "Delete {name} row",
+          "linesEmpty": "No items have been added to the purchase — select them with the “Add item” button.",
+          "total": "Total amount",
+          "saveChanges": "Save changes",
+          "create": "Create purchase",
+          "pickerTitle": "Select items for the purchase"
+        },
+        "errors": {
+          "vendorRequired": "Select a vendor.",
+          "dateRequired": "Enter the purchase date.",
+          "linesRequired": "Add at least one item.",
+          "lineInvalid": "Select an item, a positive quantity and a valid price for each row."
+        },
+        "detailTitle": "Purchase details",
+        "backToList": "← Back to purchases",
+        "detailLead": "Information about the purchase, vendor and item lines.",
+        "detail": {
+          "errors": {
+            "denied": "You don't have permission to view this operation.",
+            "notFound": "Purchase not found.",
+            "loadFailed": "Failed to load data",
+            "title": "Could not load purchase"
+          },
+          "loading": "Loading purchase…",
+          "pdfPreparing": "Preparing PDF…",
+          "downloadPdf": "Download purchase document as PDF",
+          "cancelPurchase": "Cancel purchase",
+          "receiving": "Receiving…",
+          "receive": "Receive and send to warehouse",
+          "generalInfo": "General information",
+          "invoiceNumber": "Invoice number",
+          "totalAmount": "Total amount",
+          "lines": "Purchase lines",
+          "noLines": "No line data for this purchase.",
+          "colMaterial": "Material / service",
+          "backToList": "Back to list",
+          "notices": {
+            "received": "Purchase received and sent to the warehouse.",
+            "cancelled": "Purchase cancelled.",
+            "updated": "Purchase details updated."
+          }
+        }
+      },
+      "expenses": {
+        "title": "Record expenses",
+        "leadContract": "Record an expense for a one-time service in a vendor contract — the debt and payment are settled automatically and appear in the vendor balance.",
+        "leadFreeform": "Small, unexpected expenses that are not tied to any contract or vendor are recorded here. For recurring expenses, create a contract in the Vendors section.",
+        "readOnly": "This page only lets you record a new expense; there is no list here — past expenses appear in the Transactions section.",
+        "modeAria": "Expense type",
+        "tabContract": "Contract service",
+        "tabFreeform": "Free-form expense",
+        "contractTitle": "Expense for a contract service",
+        "vendor": "Vendor",
+        "vendorsLoading": "Loading vendors…",
+        "noVendors": "No active vendors — add one in the Vendors section first.",
+        "vendorPlaceholder": "Select vendor…",
+        "oneTimeService": "One-time service",
+        "servicesLoading": "Loading services…",
+        "noServices": "No one-time services found for this vendor — add one in the Contracts section.",
+        "servicePlaceholder": "Select service…",
+        "amountLabel": "Amount (₼)",
+        "notesOptional": "Note (optional)",
+        "invoiceDoc": "Invoice/document (optional)",
+        "submit": "Record expense",
+        "savedContract": "{name} — {amount} recorded and paid.",
+        "freeformTitle": "New free-form expense",
+        "category": "Category",
+        "categoryName": "Category name",
+        "customCategoryPlaceholder": "e.g. Intercom service",
+        "savedFreeform": "{category} — {amount} recorded.",
+        "errors": {
+          "serviceRequired": "Select a service.",
+          "amountPositive": "Amount must be greater than 0.",
+          "categoryRequired": "Category is required."
+        },
+        "categories": {
+          "electricity": "AzərIşıq (electricity)",
+          "water": "Sukanal (water)",
+          "gas": "Azəriqaz (gas)",
+          "heating": "Heating",
+          "garbage": "Waste collection",
+          "cleaning": "Cleaning service",
+          "security": "Security",
+          "elevator": "Elevator service",
+          "currentRepair": "Routine repairs",
+          "majorRepair": "Major repairs",
+          "yard": "Yard improvement",
+          "bankFee": "Bank fee",
+          "insurance": "Insurance",
+          "legal": "Legal / accounting service",
+          "office": "Office expenses",
+          "other": "Other"
+        }
+      },
+      "extraIncome": {
+        "title": "Record extra income",
+        "lead": "Residents' apartment/garage fee payments are recorded automatically (Record payments section). Extra income not related to them (rent, penalties, interest, etc.) is recorded here. Recorded income can be viewed in the Transactions section.",
+        "readOnly": "This page only lets you record new income; there is no list here — recorded income appears in the Transactions section.",
+        "sectionTitle": "New income",
+        "category": "Category",
+        "categoryName": "Category name",
+        "customCategoryPlaceholder": "e.g. Rooftop equipment rent",
+        "amountLabel": "Amount (₼)",
+        "notesOptional": "Note (optional)",
+        "docOptional": "Document (optional)",
+        "submit": "Record income",
+        "saved": "{category} — {amount} recorded.",
+        "errors": {
+          "categoryRequired": "Category is required.",
+          "amountPositive": "Amount must be greater than 0."
+        },
+        "categories": {
+          "commonAreaRent": "Common area rent",
+          "parking": "Parking (guest) fee",
+          "advertising": "Advertising / antenna placement",
+          "fine": "Penalty",
+          "bankInterest": "Bank interest",
+          "sponsorship": "Sponsorship / donation",
+          "soldMaterial": "Value of sold material",
+          "other": "Other"
+        }
+      },
+      "tariffs": {
+        "title": "Rates",
+        "lead": "Monthly fee generation is based on these rates: per m² for apartments, fixed for garages (optionally specific to a garage type).",
+        "newRate": "+ New rate",
+        "modalTitle": "New rate",
+        "currentTitle": "Current rates",
+        "empty": "No rates have been set yet.",
+        "appliesFrom": "Applies from {date}",
+        "noCurrent": "No rate is currently in effect.",
+        "upcoming": "Upcoming",
+        "upcomingFrom": "From {date}: <b>{amount} / {unit}</b>",
+        "history": "History ({count})",
+        "apartmentLabel": "Apartment — per m²",
+        "garageLabel": "Garage — {type}",
+        "allGarageTypes": "All types (default)",
+        "unitGarage": "garage",
+        "unitM2": "m²",
+        "rateTypes": {
+          "PerSquareMeter": "Per m² (apartment)",
+          "FixedGarage": "Fixed (garage)"
+        },
+        "garageTypes": {
+          "OpenParking": "Open parking",
+          "CoveredGarage": "Covered garage",
+          "Storage": "Storage space"
+        },
+        "form": {
+          "type": "Type",
+          "garageType": "Garage type",
+          "amount": "Amount (₼)",
+          "effectiveFrom": "Effective from",
+          "description": "Description",
+          "submit": "Create rate"
+        },
+        "errors": {
+          "amountPositive": "Amount must be greater than 0."
+        }
+      },
+      "payroll": {
+        "title": "Payroll",
+        "lead": "Calculate the monthly payroll for all employees. Bonuses and adjustments from HR are added automatically.",
+        "previousMonth": "Previous month",
+        "nextMonth": "Next month",
+        "period": "Period",
+        "calculating": "Calculating...",
+        "calculated": "Calculated",
+        "calculate": "Calculate",
+        "locked": "Locked",
+        "periodNote": "Payroll is calculated after the month ends — for now a new calculation can only be created for <strong>{period}</strong>. Earlier months can still be viewed.",
+        "empty": {
+          "title": "Payroll for {period} has not been calculated",
+          "hint": "Click “Calculate” — payroll will be calculated automatically for all employees.",
+          "locked": "A new calculation cannot be created for this period. Select the {period} period to calculate."
+        },
+        "stats": {
+          "gross": "Gross total",
+          "grossCaption": "Base salary + bonus + adjustments",
+          "net": "Net total",
+          "netCaption": "Payable after taxes and deductions",
+          "cost": "Employer cost",
+          "costCaption": "Net amount + employer taxes and deductions",
+          "count": "Employee count",
+          "countCaption": "{period} period"
+        },
+        "table": {
+          "employees": "Employees",
+          "approve": "Approve",
+          "approving": "Approving...",
+          "paymentMethod": "Payment method",
+          "payAll": "Pay all",
+          "payingAll": "Paying...",
+          "recalculate": "Recalculate",
+          "recalculating": "Calculating...",
+          "recalculateHint": "Rebuilds the calculation to include bonuses/adjustments added later",
+          "exportAll": "PDF (All)",
+          "exporting": "Exporting...",
+          "colEmployee": "Employee",
+          "colBase": "Base salary",
+          "colBonus": "Bonus",
+          "colAdjustment": "Adjustment",
+          "colGross": "Gross",
+          "colNet": "Net",
+          "colPayment": "Payment",
+          "paid": "Paid",
+          "paidWithMethod": "Paid ({method})",
+          "unpaid": "Unpaid",
+          "pay": "Pay",
+          "pdf": "PDF"
+        },
+        "runStatus": {
+          "1": "Draft",
+          "2": "Calculated",
+          "3": "Approved",
+          "4": "Paid"
+        },
+        "method": {
+          "Cash": "Cash",
+          "BankTransfer": "Bank transfer",
+          "Card": "Card"
+        },
+        "confirms": {
+          "approve": "Approve the payroll calculation?",
+          "payAll": "Mark all payroll payments as paid?",
+          "recalculate": "The calculation will be rebuilt and bonuses/adjustments added later will be included. Continue?",
+          "paySlip": "Mark this employee's payroll as paid?"
+        }
+      },
+      "vacationPays": {
+        "title": "Vacation payments",
+        "lead": "List and manage vacation pay payments across all employees.",
+        "errorTitle": "Error",
+        "periodRange": "{start} - {end}",
+        "totalCount": "Total {count} payments — page {page}/{pages}",
+        "filters": {
+          "employeePlaceholder": "Employee name...",
+          "allStatuses": "All statuses",
+          "clear": "Clear filters ({count})"
+        },
+        "table": {
+          "employee": "Employee",
+          "period": "Vacation period",
+          "days": "Days",
+          "avgMonthly": "Monthly average",
+          "avgDaily": "Daily average",
+          "amount": "Amount",
+          "dueDate": "Due date",
+          "overdue": "(overdue)",
+          "pay": "Pay",
+          "paid": "✓ Paid"
+        },
+        "status": {
+          "1": "Pending",
+          "2": "Paid"
+        },
+        "method": {
+          "Cash": "Cash",
+          "BankTransfer": "Bank transfer",
+          "Card": "Card"
+        },
+        "payModal": {
+          "title": "Pay vacation pay",
+          "employee": "Employee:",
+          "period": "Period:",
+          "days": "Days:",
+          "amount": "Amount:",
+          "dueDate": "Due date:",
+          "paymentMethod": "Payment method",
+          "paying": "Paying…",
+          "pay": "Pay"
+        }
+      }
+    },
+    "sharedFinance": {
+      "common": {
+        "date": "Date",
+        "amount": "Amount",
+        "status": "Status",
+        "method": "Method",
+        "note": "Note",
+        "property": "Property"
+      },
+      "status": {
+        "Unpaid": "Unpaid",
+        "PartiallyPaid": "Partially paid",
+        "Paid": "Paid",
+        "Cancelled": "Cancelled",
+        "Pending": "Pending",
+        "Completed": "Completed"
+      },
+      "method": {
+        "Cash": "Cash",
+        "BankTransfer": "Bank transfer",
+        "Card": "Card"
+      },
+      "balance": {
+        "debt": "{amount} debt",
+        "credit": "{amount} advance",
+        "settled": "Settled"
+      },
+      "charge": {
+        "perSquareMeter": "Monthly apartment fee ({period}): {area} m² × {rate}/m²",
+        "fixedGarage": "Monthly garage fee ({period}): fixed {amount}",
+        "fallback": "Fee ({period})"
+      },
+      "charges": {
+        "title": "Charges",
+        "empty": "No charges have been generated yet.",
+        "colProperty": "Property",
+        "colDate": "Calculation date",
+        "colDescription": "Description",
+        "colAmount": "Amount",
+        "colPaid": "Paid",
+        "colRemaining": "Outstanding",
+        "colStatus": "Status"
+      },
+      "payments": {
+        "title": "Payments",
+        "empty": "No payments have been made yet.",
+        "colDate": "Payment date",
+        "colAmount": "Amount",
+        "colMethod": "Method",
+        "colStatus": "Status"
+      },
+      "pay": {
+        "button": "Pay",
+        "modalTitle": "Record payment",
+        "amountLabel": "Amount (₼)",
+        "amountWithDebt": " — debt: {amount}",
+        "notes": "Note",
+        "receiptOptional": "Receipt/document (optional)",
+        "submit": "Record",
+        "amountPositive": "Amount must be greater than 0.",
+        "exceedsDebt": "A payment for a property cannot exceed the outstanding debt (debt: {amount}). For an advance, make a general owner payment without selecting a property."
+      },
+      "chargeDetail": {
+        "title": "Charge details",
+        "paid": "Paid",
+        "description": "Description",
+        "createdBy": "Processed by: <strong>{name}</strong>",
+        "allocationTitle": "Allocation — which payments covered this charge",
+        "allocationLoading": "Loading allocation…",
+        "allocationEmpty": "No payments have been applied to this charge yet.",
+        "colPaymentDate": "Payment date",
+        "colApplied": "Applied to this charge (₼)",
+        "colRemaining": "Remaining (₼)",
+        "colExecutor": "Processed by",
+        "remainingDebt": "Outstanding debt:"
+      },
+      "paymentDetail": {
+        "title": "Payment document",
+        "downloading": "Loading…",
+        "downloadReceipt": "Download receipt (PDF)",
+        "downloadFailed": "Could not download the receipt.",
+        "errorStatus": "Error ({status})",
+        "pendingNote": "This payment is still pending and has not been completed.",
+        "allocationTitle": "Allocation — where this payment went",
+        "allocationEmpty": "This payment has not been applied to any charge yet — the full {amount} is held as an advance on the owner's account.",
+        "colCharge": "Charge",
+        "colAmount": "Amount (₼)",
+        "colApplied": "Applied (₼)",
+        "colRemaining": "Remaining (₼)",
+        "leftover": "The remaining <strong>{amount}</strong> is held as an advance on the owner's account and will be applied automatically to the next charge."
+      },
+      "ownerCharges": {
+        "searchPlaceholder": "Search (description, period…)",
+        "loading": "Loading…",
+        "empty": "No results found.",
+        "total": "Total {count} charges — page {page}/{pages}",
+        "prev": "Previous",
+        "next": "Next"
+      },
+      "ownerPayments": {
+        "searchPlaceholder": "Search (note…)",
+        "total": "Total {count} payments — page {page}/{pages}"
+      },
+      "ownerPanels": {
+        "loading": "Loading…",
+        "empty": "No results found."
+      }
+    }
+  }
+}

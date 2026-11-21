@@ -30,6 +30,18 @@ function Flag({ code }: { code: string }) {
     );
   }
 
+  if (code === "en") {
+    return (
+      <svg className="lang-select-flag" viewBox="0 0 30 20" aria-hidden="true">
+        <rect width="30" height="20" fill="#012169" />
+        <path d="M0 0l30 20M30 0L0 20" stroke="#fff" strokeWidth="4" />
+        <path d="M0 0l30 20M30 0L0 20" stroke="#c8102e" strokeWidth="2" />
+        <path d="M15 0v20M0 10h30" stroke="#fff" strokeWidth="6" />
+        <path d="M15 0v20M0 10h30" stroke="#c8102e" strokeWidth="3.4" />
+      </svg>
+    );
+  }
+
   if (code === "kk") {
     return (
       <svg className="lang-select-flag" viewBox="0 0 30 20" aria-hidden="true">
@@ -72,12 +84,21 @@ export function LangSwitcher({ className }: { className?: string }) {
   const rootRef = useRef<HTMLDivElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
 
-  // Ekran oxuyucusu "AZ" əvəzinə dilin tam adını eşitsin.
+  // Dil adları heç vaxt tərcümə olunmur — hər dil öz adı ilə göstərilir
+  // (məs. KK seçildikdə də “Azərbaycanca” / “Русский” kimi qalır).
   const names: Record<string, string> = {
-    az: t("azName"),
-    ru: t("ruName"),
-    kk: t("kkName"),
+    az: "Azərbaycanca",
+    ru: "Русский",
+    kk: "Қазақша",
+    en: "English",
   };
+
+  // Menyu sırası UI qərarıdır — `routing.locales` sırasından asılı deyil.
+  // Siyahıda olmayan yeni dil varsa, avtomatik olaraq sona əlavə olunur.
+  const menuOrder = ["az", "en", "ru", "kk"];
+  const menuLocales = [...routing.locales].sort(
+    (a, b) => (menuOrder.indexOf(a) + 1 || 99) - (menuOrder.indexOf(b) + 1 || 99),
+  );
 
   const closeMenu = () => setOpen(false);
 
@@ -147,7 +168,7 @@ export function LangSwitcher({ className }: { className?: string }) {
 
       {open && (
         <div ref={menuRef} className="lang-select-menu" role="menu" aria-label={t("label")}>
-          {routing.locales.map((code) => {
+          {menuLocales.map((code) => {
             const active = code === locale;
             return (
               <button

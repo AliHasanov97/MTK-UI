@@ -1,0 +1,3405 @@
+{
+  "meta": {
+    "description": "A single management system for buildings, apartments, utility charges, finance, inventory and staff in the neighborhood.",
+    "brandSubtitle": "Management system"
+  },
+  "common": {
+    "loading": "Loading…",
+    "back": "← Go back",
+    "home": "Home",
+    "homeAria": "{name} home",
+    "retry": "Try again",
+    "panel": "Go to panel",
+    "done": "Operation completed.",
+    "errorCode": "Error code: {code}",
+    "errorCodeLabel": "Error code",
+    "themeToggleAria": "Switch light / dark mode",
+    "themeTitle": "Light / dark mode",
+    "backToTop": "Back to top",
+    "contentAzOnly": "News content is currently available in Azerbaijani only.",
+    "fallbackColumn": "Details"
+  },
+  "lang": {
+    "label": "Language",
+    "az": "AZ",
+    "ru": "RU",
+    "kk": "KK",
+    "en": "EN"
+  },
+  "nav": {
+    "mainMenu": "Main menu",
+    "mobileMenu": "Mobile menu",
+    "home": "Home",
+    "breadcrumb": "Breadcrumb",
+    "sistem": "System",
+    "telimat": "Guides",
+    "xeberler": "News",
+    "haqqimizda": "About us",
+    "faq": "FAQ",
+    "elaqe": "Contact"
+  },
+  "video": {
+    "play": "Play",
+    "pause": "Pause",
+    "replay": "Replay video",
+    "playVideo": "Play video",
+    "position": "Video position",
+    "unmute": "Unmute",
+    "mute": "Mute",
+    "fullscreen": "Fullscreen",
+    "exitFullscreen": "Exit fullscreen",
+    "loadError": "The video failed to load. Check the YouTube link and the embed permission."
+  },
+  "confirm": {
+    "deleteTitle": "Confirm deletion",
+    "cancelTitle": "Confirm cancellation",
+    "defaultTitle": "Confirmation required",
+    "deleteConfirm": "Yes, delete",
+    "cancelConfirm": "Yes, cancel",
+    "defaultConfirm": "Yes, confirm",
+    "no": "No"
+  },
+  "assistant": {
+    "title": "AI assistant",
+    "subtitle": "Ask about apartments, debts and payments",
+    "newConversation": "New chat",
+    "clearTitle": "Clear chat",
+    "close": "Close",
+    "openAria": "Open the AI assistant",
+    "closeAria": "Close the AI assistant",
+    "fabLabel": "AI assistant",
+    "fabClose": "Close",
+    "closeChatAria": "Close chat",
+    "conversationAria": "Chat",
+    "emptyTitle": "How can I help?",
+    "emptyText": "Just type an apartment number, an owner's name or an amount.",
+    "suggestions": [
+      "How much debt does apartment 290 have?",
+      "How much has been collected in payments this month?",
+      "What are the current tariffs?",
+      "How much money is in the cash desk?"
+    ],
+    "thinkingAria": "Preparing the answer",
+    "downloading": "Loading…",
+    "downloadPdf": "Download PDF",
+    "closeDownloadAria": "Close the download card",
+    "inputPlaceholder": "For example: apartment 290 made a payment of 100 manat",
+    "inputAria": "Your message",
+    "micStopAria": "Stop listening",
+    "micStartAria": "Dictate",
+    "micStopTitle": "Stop",
+    "micStartTitle": "Dictate",
+    "sendAria": "Send",
+    "sendTitle": "Send (Enter)",
+    "listening": "Listening… please speak",
+    "hintEnter": "Enter — send",
+    "hintMic": "Microphone — dictate",
+    "hintConfirm": "Payments are only recorded after confirmation",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "executing": "Executing…",
+    "paymentIncomplete": "The payment details are incomplete. Please ask again.",
+    "actionIncomplete": "The action details are incomplete. Please ask again.",
+    "paymentRecorded": "Payment recorded: {amount} ₼. You can download the receipt below.",
+    "receiptTitle": "Payment receipt",
+    "receiptDownload": "Download receipt (PDF)",
+    "done": "Operation completed.",
+    "sessionExpired": "Your session has expired. Please sign in again.",
+    "httpError": "An error occurred (HTTP {status}).",
+    "unexpectedError": "An unexpected error occurred.",
+    "speechUnsupported": "This browser does not support voice input.",
+    "micError": "Could not start the microphone.",
+    "micNotAllowed": "Microphone access was not granted. Enable it in your browser settings.",
+    "micBlocked": "The microphone is blocked in this browser.",
+    "micNotFound": "No microphone found.",
+    "micNoSpeech": "No speech detected — please try again.",
+    "micNetwork": "Could not connect to the speech recognition service.",
+    "micLanguageUnsupported": "This language is not recognized by speech in this browser.",
+    "micGenericError": "Speech was not recognized. Please try again."
+  },
+  "dateInput": {
+    "selectMonth": "Select month",
+    "datePlaceholder": "dd.mm.yyyy",
+    "openCalendar": "Open calendar",
+    "selectDate": "Date selection",
+    "prevMonth": "Previous month",
+    "prevYear": "Previous year",
+    "nextMonth": "Next month",
+    "nextYear": "Next year",
+    "today": "Today",
+    "thisMonth": "This month",
+    "clear": "Clear"
+  },
+  "editor": {
+    "write": "Write",
+    "preview": "Preview",
+    "placeholder": "Type your text. Add formatting from the toolbar.\nSeparate paragraphs with a blank line.",
+    "emptyPreview": "Type some text to preview it.",
+    "tools": {
+      "bold": "Bold (Ctrl+B)",
+      "italic": "Italic (Ctrl+I)",
+      "underline": "Underline (Ctrl+U)",
+      "strike": "Strikethrough",
+      "h2": "Large heading",
+      "h3": "Small heading",
+      "bulletList": "Bulleted list",
+      "numberedList": "Numbered list",
+      "quote": "Quote",
+      "link": "Link",
+      "image": "Image (with URL)",
+      "hr": "Divider line"
+    },
+    "labels": {
+      "bulletList": "• List",
+      "numberedList": "1. List",
+      "quote": "❝ Quote",
+      "link": "Link",
+      "image": "Image"
+    },
+    "insert": {
+      "bold": "bold text",
+      "italic": "italic text",
+      "underline": "text",
+      "strike": "text",
+      "h2": "Heading",
+      "h3": "Subheading",
+      "bulletList": "item",
+      "numberedList": "item",
+      "quote": "quote",
+      "link": "link text",
+      "image": "https://…"
+    }
+  },
+  "auth": {
+    "login": "Sign in",
+    "logout": "Sign out",
+    "manageAccount": "Manage account",
+    "panel": "Go to panel",
+    "roleNone": "No role assigned",
+    "loginFailed": "Sign-in failed",
+    "signingIn": "Signing in…",
+    "pleaseWait": "Please wait.",
+    "backHome": "Back to home",
+    "callbackNoCode": "No sign-in code found.",
+    "callbackNoSession": "The sign-in session has expired. Please try again.",
+    "callbackExchangeFailed": "Token exchange failed."
+  },
+  "notFound": {
+    "metaTitle": "Page not found",
+    "title": "Page not found",
+    "text": "The page you are looking for does not exist, has been deleted or its address has changed. Check the URL or go back to the home page.",
+    "usefulLinks": "Useful links",
+    "backHome": "Back to home"
+  },
+  "error": {
+    "title": "An unexpected error occurred",
+    "text": "There was a problem while loading the page. This may be temporary, please try again. If it continues, notify the administration.",
+    "criticalTitle": "A critical system error occurred",
+    "criticalText": "The page could not be loaded. Try again; if it continues, come back later or notify the administration.",
+    "metaTitle": "Unexpected error"
+  },
+  "panel": {
+    "users": {
+      "pages": {
+        "list": {
+          "title": "Users",
+          "lead": "Manage the users in the system and assign roles."
+        }
+      },
+      "searchPlaceholder": "Search (name, email, phone)…",
+      "newUser": "+ New user",
+      "empty": "No results found.",
+      "table": {
+        "fullName": "Full name",
+        "email": "Email",
+        "phone": "Phone",
+        "status": "Status"
+      },
+      "actions": {
+        "roles": "Roles"
+      },
+      "pagination": "{count, plural, one {Total # user} other {Total # users}} — page {page}/{pages}",
+      "status": {
+        "Active": "Active",
+        "Inactive": "Inactive",
+        "Blocked": "Blocked",
+        "Pending": "Pending"
+      },
+      "delete": {
+        "title": "Delete user",
+        "confirm": "Are you sure you want to delete the user “{name}”?"
+      },
+      "form": {
+        "createTitle": "New user",
+        "editTitle": "Edit user",
+        "email": "Email",
+        "firstName": "First name",
+        "lastName": "Last name",
+        "phone": "Phone",
+        "password": "Password"
+      },
+      "roles": {
+        "title": "{name} — roles"
+      }
+    },
+    "roles": {
+      "pages": {
+        "list": {
+          "title": "Roles",
+          "lead": "Manage system roles."
+        }
+      },
+      "searchPlaceholder": "Search roles…",
+      "newRole": "+ New role",
+      "empty": "No roles found.",
+      "table": {
+        "name": "Name",
+        "description": "Description",
+        "type": "Type",
+        "active": "Active"
+      },
+      "active": "Active",
+      "inactive": "Inactive",
+      "roleTypes": {
+        "System": "System",
+        "Custom": "Custom"
+      },
+      "form": {
+        "title": "New role",
+        "name": "Name",
+        "description": "Description"
+      },
+      "delete": {
+        "title": "Delete role",
+        "confirm": "Are you sure you want to delete the role “{name}”?"
+      }
+    },
+    "groups": {
+      "pages": {
+        "list": {
+          "title": "Groups",
+          "lead": "Manage user groups and their roles."
+        }
+      },
+      "newGroup": "+ New group",
+      "empty": "No groups found.",
+      "table": {
+        "name": "Name",
+        "description": "Description"
+      },
+      "actions": {
+        "details": "Details"
+      },
+      "delete": {
+        "title": "Delete group",
+        "confirm": "Are you sure you want to delete the group “{name}”?"
+      },
+      "form": {
+        "title": "New group",
+        "name": "Name",
+        "description": "Description"
+      },
+      "detail": {
+        "roles": "Roles",
+        "noRoles": "No roles assigned.",
+        "selectRole": "Select a role…",
+        "members": "Members",
+        "noMembers": "No members.",
+        "removeMember": "Remove",
+        "selectUser": "Select a user…"
+      }
+    },
+    "news": {
+      "title": "News",
+      "lead": "Create, edit, publish and delete news and announcements. Published items appear on the “News” page of the public site and on the home page.",
+      "newArticle": "+ New article",
+      "status": {
+        "Draft": "Draft",
+        "Published": "Published",
+        "Archived": "Archived"
+      },
+      "searchPlaceholder": "Search by title or content…",
+      "denied": "You do not have permission to access this section.",
+      "loadFailed": "Failed to load news. Please try again.",
+      "empty": {
+        "title": "No news",
+        "filtered": "No news matches these filters.",
+        "none": "Click “+ New article” to create the first article."
+      },
+      "filesCount": "{count, plural, one {# file} other {# files}}",
+      "table": {
+        "article": "Article",
+        "status": "Status",
+        "author": "Author",
+        "publishedAt": "Published at",
+        "views": "Views",
+        "actions": "Actions",
+        "language": "Language"
+      },
+      "actions": {
+        "view": "View",
+        "publish": "Publish"
+      },
+      "pagination": "{count, plural, one {Total # article} other {Total # articles}} — page {page}/{pages}",
+      "delete": {
+        "title": "Delete article",
+        "confirm": "Delete the article “{title}”? This action cannot be undone."
+      },
+      "form": {
+        "createTitle": "New article",
+        "editTitle": "Edit article",
+        "title": "Title",
+        "summary": "Summary",
+        "summaryPlaceholder": "1–2 sentences shown in the list and on the home page",
+        "content": "Body",
+        "imageHint": "To insert an image into the text, use the “Image” button in the toolbar (with the image URL).",
+        "attachments": "Attachments",
+        "deleteFileConfirm": "Delete?",
+        "download": "Download",
+        "remove": "Remove",
+        "noFiles": "No files have been attached to this article.",
+        "addFile": "+ Add file",
+        "filesNoteNew": "Files are uploaded when the article is saved.",
+        "filesNoteEdit": "Files are uploaded when you click “Save”.",
+        "filesPublic": "All files attached to an article are public: anyone on the site can download them.",
+        "tooBig": "“{name}” is too large (20 MB maximum).",
+        "uploadFailed": "The article was saved, but “{name}” failed to upload: {error}",
+        "saveDraft": "Save as draft",
+        "saveAndPublish": "Save and publish",
+        "language": "Article language",
+        "languageHint": "On the public site, the article appears only when that language is selected."
+      },
+      "languages": {
+        "az": "Azerbaijani",
+        "ru": "Russian",
+        "kk": "Kazakh",
+        "en": "English"
+      }
+    },
+    "profile": {
+      "pages": {
+        "profile": {
+          "title": "My profile",
+          "lead": "Your apartments/garages and financial details."
+        }
+      },
+      "ownerNotFound": "No owner record is linked to your name. Please contact an administrator.",
+      "active": "Active",
+      "inactive": "Inactive",
+      "totalBalance": "Total balance",
+      "lastPayment": "Last payment",
+      "createdBy": "Performed by: {name}",
+      "tabs": {
+        "apartments": "My apartments",
+        "garages": "My garages",
+        "charges": "Charges",
+        "payments": "Payments"
+      },
+      "apartments": {
+        "title": "My apartments",
+        "empty": "No apartments are registered under your name."
+      },
+      "garages": {
+        "title": "My garages",
+        "empty": "No garages are registered under your name."
+      },
+      "table": {
+        "building": "Building",
+        "number": "Number",
+        "floor": "Floor",
+        "room": "Room",
+        "area": "Area (m²)",
+        "status": "Status",
+        "balance": "Balance",
+        "type": "Type",
+        "note": "Note"
+      },
+      "status": {
+        "Active": "Active",
+        "Vacant": "Vacant",
+        "InTransfer": "In transfer",
+        "Inactive": "Inactive",
+        "UnderConstruction": "Under construction",
+        "UnderMaintenance": "Under maintenance"
+      },
+      "garageTypes": {
+        "OpenParking": "Open parking",
+        "CoveredGarage": "Covered garage",
+        "Storage": "Storage space"
+      }
+    },
+    "administration": {
+      "pages": {
+        "index": {
+          "title": "System administration",
+          "lead": "Additional system settings will be available here soon."
+        }
+      },
+      "errors": {
+        "adminOnly": "This action is for administrators only."
+      },
+      "profile": {
+        "title": "Company profile",
+        "lead": "These details appear on payroll receipts, payment receipts and order PDFs, as well as in the site header and footer."
+      },
+      "notFound": {
+        "title": "Company profile is not set up yet",
+        "manage": "Fill in the details below to create the profile.",
+        "contact": "Contact an administrator to set up the profile."
+      },
+      "fields": {
+        "companyName": "Company name",
+        "director": "Director",
+        "address": "Address",
+        "email": "Email",
+        "phone": "Phone",
+        "workHours": "Working hours"
+      },
+      "placeholders": {
+        "name": "E.g. Vahid MTK",
+        "director": "First name Last name Patronymic",
+        "address": "Street, building",
+        "toBeAdded": "To be added"
+      },
+      "saved": "✓ Changes saved",
+      "createProfile": "Create profile",
+      "preview": {
+        "title": "HOW IT WILL LOOK ON THE DOCUMENT",
+        "ariaLabel": "Document preview"
+      }
+    },
+    "audit": {
+      "pages": {
+        "log": {
+          "title": "Change history",
+          "lead": "History of data created, changed and deleted in the system."
+        }
+      },
+      "filters": {
+        "module": "Module",
+        "entity": "What changed",
+        "action": "Action",
+        "dateFrom": "Start date",
+        "dateTo": "End date"
+      },
+      "allEntities": "What changed? (all)",
+      "allActions": "All actions",
+      "empty": "No results found.",
+      "entityTypeLine": "Entity type: {type}",
+      "pagination": "{count, plural, one {Total # record} other {Total # records}} — page {page}/{pages}",
+      "table": {
+        "date": "Date",
+        "entity": "Entity",
+        "action": "Action",
+        "user": "User",
+        "field": "Field",
+        "previous": "Previous value",
+        "new": "New value",
+        "value": "Value"
+      },
+      "actions": {
+        "Created": "Created",
+        "Updated": "Updated",
+        "Deleted": "Deleted"
+      },
+      "modules": {
+        "identity": "Identity",
+        "buildings": "Buildings",
+        "payments": "Finance and payments",
+        "hr": "HR",
+        "warehouse": "Inventory (warehouse)"
+      },
+      "entities": {
+        "Charge": "Charge",
+        "Payment": "Payment",
+        "Contract": "Contract",
+        "Rate": "Rate",
+        "OwnerBalance": "Owner balance",
+        "Owner": "Owner",
+        "Apartment": "Apartment",
+        "Garage": "Garage",
+        "Building": "Building",
+        "Section": "Section",
+        "Floor": "Floor",
+        "Employee": "Employee",
+        "User": "User",
+        "Role": "Role",
+        "Invoice": "Invoice",
+        "Nomenclature": "Inventory item",
+        "Purchase": "Purchase",
+        "PaymentSource": "Payment source",
+        "Parent": "Parent"
+      },
+      "fields": {
+        "Amount": "Amount",
+        "PaidAmount": "Paid amount",
+        "RateAmount": "Rate amount",
+        "RateType": "Rate type",
+        "Period": "Period",
+        "Status": "Status",
+        "Description": "Description",
+        "IssuedOn": "Issued on",
+        "CreatedAt": "Created at",
+        "Name": "Name",
+        "Title": "Title",
+        "Email": "Email",
+        "Phone": "Phone",
+        "Number": "Number",
+        "Note": "Note",
+        "Date": "Date",
+        "StartDate": "Start date",
+        "EndDate": "End date",
+        "Balance": "Balance"
+      },
+      "fieldWithId": "{name} (ID)",
+      "diff": {
+        "showTechnical": "Show technical details",
+        "hideTechnical": "Hide technical details",
+        "noData": "No additional data.",
+        "created": "This record was created for the first time. There is no previous value.",
+        "deleted": "This record has been deleted. Values before deletion:",
+        "noChanges": "No fields changed.",
+        "changedFields": "Changed fields ({count}):"
+      }
+    },
+    "appeals": {
+      "title": "Appeals",
+      "titleMine": "My appeals",
+      "leadStaff": "Receive and resolve resident appeals.",
+      "leadOwner": "Send your problems, suggestions and questions here and follow their progress.",
+      "newAppeal": "+ New appeal",
+      "statusAria": "Status",
+      "all": "All",
+      "allCategories": "All categories",
+      "allPriorities": "All priorities",
+      "clearFilters": "Clear filters",
+      "errorTitle": "Error",
+      "loading": "Loading…",
+      "emptyFilteredTitle": "No appeals match these filters",
+      "emptyTitle": "No appeals yet",
+      "emptyFilteredText": "Change or clear the filters.",
+      "emptyStaffText": "Resident appeals will appear here.",
+      "emptyOwnerText": "Send your first appeal when you need help.",
+      "sendFirst": "Send the first appeal",
+      "columns": {
+        "appeal": "Appeal",
+        "category": "Category",
+        "status": "Status",
+        "priority": "Priority",
+        "submitter": "Submitter",
+        "comments": "Comments",
+        "date": "Date"
+      },
+      "pagination": "Total {count, plural, one {# appeal} other {# appeals}} — page {page}/{pages}",
+      "status": {
+        "1": "Submitted",
+        "2": "In progress",
+        "3": "Resolved",
+        "4": "Closed",
+        "5": "Rejected"
+      },
+      "category": {
+        "1": "Repair and maintenance",
+        "2": "Technical",
+        "3": "Finance",
+        "4": "Cleaning",
+        "5": "Security",
+        "6": "Parking",
+        "7": "Noise",
+        "8": "General"
+      },
+      "priority": {
+        "1": "Normal",
+        "2": "High",
+        "3": "Urgent"
+      },
+      "denied": {
+        "list": "You don't have access to this section.",
+        "detail": "You don't have access to this appeal.",
+        "create": "You don't have permission to send an appeal."
+      },
+      "create": {
+        "title": "New appeal",
+        "category": "Category",
+        "titleLabel": "Title",
+        "titlePlaceholder": "e.g. Elevator not working",
+        "description": "Description",
+        "descriptionPlaceholder": "Describe the problem in detail: where, since when, what is happening…",
+        "submitting": "Sending…",
+        "submit": "Send"
+      },
+      "detail": {
+        "back": "← Back to appeals",
+        "notOpened": "The appeal could not be opened",
+        "loading": "Loading…",
+        "sentBy": "Sent by {name} on {date}",
+        "unknownSubmitter": "Unknown",
+        "description": "Description",
+        "conversation": "Conversation ({count})",
+        "noComments": "No comments yet.",
+        "closed": "This appeal is closed; new comments can't be added.",
+        "commentAria": "Comment",
+        "commentPlaceholder": "Write a comment…",
+        "sending": "Sending…",
+        "send": "Send",
+        "fromSubmitter": "Submitter",
+        "fromAdministration": "Administration",
+        "info": "Info",
+        "assignee": "Assignee",
+        "object": "Property",
+        "apartment": "Apartment {label}",
+        "garage": "Garage {label}",
+        "updatedAt": "Last updated",
+        "resolvedAt": "Resolved",
+        "closedAt": "Closed",
+        "manage": "Management",
+        "changeStatus": "Change status",
+        "statusChanged": "Status changed"
+      }
+    },
+    "buildings": {
+      "pages": {
+        "apartments": {
+          "title": "Apartments",
+          "lead": "All apartments and ownership details — you can filter by building."
+        },
+        "buildingList": {
+          "title": "Buildings",
+          "lead": "All buildings and creating a new building/apartment."
+        },
+        "buildingDetail": {
+          "title": "Building",
+          "lead": "Building details, apartments and financial status."
+        },
+        "apartmentDetail": {
+          "title": "Apartment",
+          "lead": "Apartment details and ownership information."
+        },
+        "garages": {
+          "title": "Garages",
+          "lead": "All garages and ownership details."
+        },
+        "garageDetail": {
+          "title": "Garage",
+          "lead": "Garage details and ownership information."
+        },
+        "owners": {
+          "title": "Owners",
+          "lead": "All apartment owners and contact details."
+        },
+        "ownerDetail": {
+          "title": "Owner",
+          "lead": "The apartment owner's contact details and ownership summary."
+        }
+      },
+      "building": "Building",
+      "buildings": "Buildings",
+      "apartment": "Apartment",
+      "apartments": "Apartments",
+      "garage": "Garage",
+      "garages": "Garages",
+      "owner": "Owner",
+      "owners": "Owners",
+      "number": "Number",
+      "floor": "Floor",
+      "room": "Room",
+      "roomCount": "Number of rooms",
+      "area": "Area",
+      "areaSqm": "Area (m²)",
+      "ownerColumn": "Owner",
+      "noOwner": "No owner",
+      "floorLabel": "Floor {floor}",
+      "roomsLabel": "{count}-room",
+      "areaValue": "{area} m²",
+      "createdBy": "Performed by: {name}",
+      "createdByHeader": "Performed by",
+      "creator": "Created by",
+      "balance": "Balance",
+      "totalBalance": "Total balance",
+      "lastPayment": "Last payment",
+      "openDebt": "Outstanding debt",
+      "debt": "Debt",
+      "debtTag": "Debt",
+      "action": "Action",
+      "percentOnly": "{percent}%",
+      "clearFilters": "Clear filters",
+      "clearFiltersCount": "Clear filters ({count})",
+      "backToApartments": "Back to apartments",
+      "backToProfile": "Back to my profile",
+      "backToBuildings": "Back to buildings",
+      "goToApartment": "Go to apartment →",
+      "denied": "Access denied",
+      "apartmentNotYours": "This apartment is not registered in your name.",
+      "garageNotYours": "This garage is not registered in your name.",
+      "apartmentNotFound": "Apartment not found.",
+      "garageNotFound": "Garage not found.",
+      "ownerNotFound": "Owner not found.",
+      "status": {
+        "Active": "Active",
+        "Vacant": "Vacant",
+        "InTransfer": "In transfer",
+        "Inactive": "Inactive",
+        "UnderConstruction": "Under construction",
+        "UnderMaintenance": "Under maintenance"
+      },
+      "garageType": {
+        "OpenParking": "Open parking",
+        "CoveredGarage": "Covered garage",
+        "Storage": "Storage space"
+      },
+      "buildingsList": {
+        "newBuilding": "+ New building",
+        "empty": "No buildings registered yet.",
+        "rowTitle": "Go to the building page",
+        "occupancyShort": "{owned} owned, {vacant} vacant",
+        "noDebt": "No debt",
+        "debtorsCount": "{count, plural, one {# apartment in debt} other {# apartments in debt}}"
+      },
+      "createBuilding": {
+        "title": "New building",
+        "street": "Street",
+        "city": "City",
+        "district": "District"
+      },
+      "buildingHero": {
+        "scheme": "Scheme",
+        "apartmentTypes": "Apartment types",
+        "addApartment": "+ Apartment",
+        "apartmentsStat": "Apartment",
+        "ownedVacant": "Owned / vacant",
+        "totalArea": "Total area",
+        "openDebt": "Outstanding debt",
+        "debtorApartments": "Apartments in debt"
+      },
+      "apartmentsList": {
+        "searchPlaceholder": "Search (number, building, owner, status…)",
+        "totalPage": "Total {count, plural, one {# apartment} other {# apartments}} — page {page}/{pages}"
+      },
+      "apartmentsSection": {
+        "searchPlaceholder": "Search (apartment number, owner…)",
+        "count": "{count, plural, one {# apartment} other {# apartments}}",
+        "debtor": "In debt",
+        "clear": "No debt",
+        "emptyBuilding": "There are no apartments in this building yet."
+      },
+      "scheme": {
+        "title": "{building} — building scheme",
+        "loading": "Loading scheme…",
+        "loadFailed": "Apartments failed to load.",
+        "empty": "There are no apartments in this building yet — the scheme will appear once an apartment is added.",
+        "modeAria": "Scheme mode",
+        "modeOwnership": "Ownership",
+        "modeDebt": "Debt",
+        "modeRooms": "Number of rooms",
+        "categoryOwned": "Owned",
+        "categoryVacant": "Vacant",
+        "categoryNoDebt": "No debt",
+        "categoryLowDebt": "Low debt",
+        "categoryHighDebt": "High debt",
+        "debtBelow": "Debt < {amount}",
+        "debtAtLeast": "Debt ≥ {amount}",
+        "highlightOnly": "Highlight this group only",
+        "occupancy": "Occupancy",
+        "occupancyAria": "{owned} / {total} apartments are owned",
+        "occupancySummary": "{owned} owned · {vacant} vacant · {floors} floors",
+        "debtorsCount": "{count, plural, one {# apartment has debt} other {# apartments have debt}}",
+        "windowTitle": "Apartment {number} · {rooms} rooms · {area} m²",
+        "windowVacant": "vacant",
+        "windowDebt": "debt {amount}",
+        "windowAria": "Apartment {number}",
+        "selectedTitle": "Apartment {number}",
+        "roomArea": "Room / area",
+        "noDebt": "None",
+        "hint": "Click a window (apartment) for details."
+      },
+      "apartmentDetail": {
+        "title": "Apartment {number}",
+        "ownerSection": "Owner",
+        "transferOwnership": "Transfer ownership",
+        "noOwner": "This apartment currently has no owner (vacant).",
+        "assignOwner": "Assign owner",
+        "ownershipHistory": "Ownership history",
+        "noOwnershipHistory": "No ownership transfers recorded yet.",
+        "previousOwner": "Previous owner",
+        "newOwner": "New owner",
+        "chargesAndPayments": "Charges and payments",
+        "assign": "Assign",
+        "checkingDebt": "Checking debt…",
+        "debtCheckFailed": "Could not check the debt: {error}",
+        "retry": "Try again",
+        "debtBlockTransfer": "This apartment has an outstanding debt of <strong>{amount}</strong>. The debt must be paid first — an apartment with debt cannot be transferred.",
+        "debtCheckAborted": "The debt could not be checked, so the operation was stopped.",
+        "transferBlocked": "This apartment has an outstanding debt of {amount} — transfer is not possible.",
+        "transfer": "Transfer"
+      },
+      "apartmentForm": {
+        "title": "{building} — new apartment",
+        "created": "Apartment created successfully.",
+        "numberLabel": "Apartment number",
+        "typeLabel": "Apartment type",
+        "noTypesInBuilding": "No types in this building",
+        "selectPlaceholder": "Select…",
+        "addTypeFirst": "First add a type in the “Apartment types” section.",
+        "typeOption": "{rooms} rooms — {area} m²"
+      },
+      "apartmentTypes": {
+        "title": "{building} — apartment types",
+        "empty": "No types added yet.",
+        "add": "Add type"
+      },
+      "garageDetail": {
+        "title": "Garage {number}",
+        "noOwner": "This garage currently has no owner (vacant).",
+        "removeOwner": "Remove owner",
+        "debtBlockRemove": "This garage has an outstanding debt of {amount}. The debt must be paid first — the owner of a garage with debt cannot be removed.",
+        "debtBlockRemoveRich": "This garage has an outstanding debt of <strong>{amount}</strong>. The debt must be paid first — the owner of a garage with debt cannot be removed.",
+        "confirmRemoveOwner": "Remove <strong>{name}</strong> from the ownership of this garage?",
+        "removing": "Processing…",
+        "remove": "Remove",
+        "deleteTitle": "Delete garage",
+        "confirmDelete": "Delete <strong>Garage {number}</strong>? This action cannot be undone.",
+        "deleting": "Deleting…",
+        "editTitle": "{garage} — edit"
+      },
+      "garagesList": {
+        "searchPlaceholder": "Search (number, type, owner…)",
+        "newGarage": "+ New garage",
+        "createTitle": "New garage",
+        "ownerOptional": "Owner (optional)",
+        "totalPage": "Total {count, plural, one {# garage} other {# garages}} — page {page}/{pages}"
+      },
+      "ownersList": {
+        "searchPlaceholder": "Search (name, email, phone…)",
+        "newOwner": "+ New owner",
+        "fullName": "Full name",
+        "accountType": "Account type",
+        "registeredUser": "Registered user",
+        "passiveOwner": "Passive owner",
+        "active": "Active",
+        "inactive": "Inactive",
+        "totalPage": "Total {count, plural, one {# owner} other {# owners}} — page {page}/{pages}",
+        "createTitle": "New owner",
+        "createdTitle": "Owner with an account created",
+        "createdText": "The user account was created successfully. The owner record is generated automatically in the background — it will appear in the list within a few seconds (if it does not, refresh the page).",
+        "lastName": "Last name",
+        "password": "Password",
+        "passiveDescription": "An owner without an account — intended only for storing data (tracking charges/debt), cannot sign in to the system.",
+        "userDescription": "A full user account that can sign in to the system is created and automatically registered as an owner."
+      },
+      "ownerDetail": {
+        "tabApartments": "Apartments",
+        "tabGarages": "Garages",
+        "tabCharges": "Charges",
+        "tabPayments": "Payments",
+        "passiveOwnerNoAccount": "Passive owner (no account)",
+        "linkToAccount": "Link to account",
+        "noApartments": "No apartments are registered in this owner's name.",
+        "noGarages": "No garages are registered in this owner's name.",
+        "linkText": "Link this passive owner to an existing user account so that they can sign in themselves. After linking, remember to assign the “owner” role to that user separately in Identification → Roles.",
+        "link": "Link"
+      },
+      "pickers": {
+        "change": "Change",
+        "apartmentOption": "Apartment {number} — {building}",
+        "apartmentSearchPlaceholder": "Search by apartment number or building name…",
+        "ownerSearchPlaceholder": "Search by name, email or phone…"
+      }
+    },
+    "shell": {
+      "title": "Management panel",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu",
+      "nav": "Panel navigation",
+      "viewSite": "View site",
+      "tabsAria": "{name} sections"
+    },
+    "modules": {
+      "overview": "Overview",
+      "buildings": "Buildings",
+      "apartments": "Apartments",
+      "garages": "Garages",
+      "owners": "Owners",
+      "inventory": "Inventory",
+      "warehouse": "Warehouse",
+      "materials": "Materials",
+      "receipts": "Receipts",
+      "issues": "Issues",
+      "operations": "Operations",
+      "finance": "Financial transactions",
+      "debts": "Debts",
+      "contracts": "Contracts",
+      "vendors": "Vendors",
+      "customers": "Customers",
+      "tariffs": "Tariffs",
+      "transactions": "Transactions",
+      "reports": "Reports",
+      "paymentSchedule": "Payment schedule",
+      "overviewReport": "Summary report",
+      "appeals": "Appeals",
+      "hr": "HR",
+      "employees": "Employees",
+      "requests": "Applications",
+      "orders": "Orders",
+      "timesheet": "Timesheet",
+      "calendar": "Calendar",
+      "dictionaries": "Dictionaries",
+      "identification": "Identification",
+      "users": "Users",
+      "roles": "Roles",
+      "groups": "Groups",
+      "news": "News",
+      "profile": "My profile",
+      "administration": "Administration",
+      "systemAdmin": "System administration",
+      "auditLog": "Change history"
+    },
+    "overview": {
+      "greeting": "Welcome, {name}",
+      "lead": "This is the overview of your management panel. The modules below are shown according to your role.",
+      "sectionsLabel": "Sections",
+      "defaultHint": "Go to the module page",
+      "goToModule": "Go to module",
+      "hints": {
+        "tariffs": "Tariff parameters and prices",
+        "transactions": "Payment and document operations",
+        "appeals": "Resident appeal tracking",
+        "news": "Managing website news",
+        "profile": "Personal account details"
+      }
+    },
+    "common": {
+      "save": "Save",
+      "saving": "Saving…",
+      "cancel": "Cancel",
+      "close": "Close",
+      "delete": "Delete",
+      "edit": "Edit",
+      "add": "Add",
+      "create": "Create",
+      "search": "Search",
+      "searchPlaceholder": "Search…",
+      "clear": "Clear",
+      "loading": "Loading…",
+      "noResults": "No results found",
+      "notFound": "No data found",
+      "all": "All",
+      "total": "Total",
+      "actions": "Actions",
+      "details": "Details",
+      "view": "View",
+      "download": "Download",
+      "upload": "Upload",
+      "back": "Back",
+      "yes": "Yes",
+      "no": "No",
+      "emptyValue": "—",
+      "required": "This field is required.",
+      "optional": "optional",
+      "name": "Name",
+      "code": "Code",
+      "date": "Date",
+      "period": "Period",
+      "amount": "Amount",
+      "quantity": "Quantity",
+      "price": "Price",
+      "unitPrice": "Unit price",
+      "notes": "Note",
+      "status": "Status",
+      "type": "Type",
+      "description": "Description",
+      "address": "Address",
+      "phone": "Phone",
+      "email": "Email",
+      "role": "Role",
+      "user": "User",
+      "from": "From",
+      "to": "To",
+      "page": "Page",
+      "rows": "{count} rows",
+      "totalRows": "{count} records total",
+      "saveFailed": "Could not save.",
+      "loadFailed": "Failed to load data"
+    },
+    "errors": {
+      "denied": "You do not have permission for this action.",
+      "deniedTitle": "Access denied",
+      "deniedRoles": "Only users with the {roles} role can access this section.",
+      "connection": "Could not connect to the backend.",
+      "backend": "Backend error",
+      "notFound": "No data found",
+      "generic": "An unexpected error occurred.",
+      "loadTitle": "Failed to load data",
+      "pageTitle": "An error occurred on this page",
+      "pageText": "An unexpected problem occurred while loading the data. Try again; if it continues, notify the administration.",
+      "errorCode": "Error code: {code}"
+    },
+    "ui": {
+      "modalEyebrow": "Panel action",
+      "close": "Close",
+      "filter": "Filter",
+      "searchInList": "Search…",
+      "noMatches": "No matches",
+      "clear": "Clear",
+      "filtersAria": "Filters",
+      "clearCount": "Clear ({count})",
+      "prev": "Previous",
+      "next": "Next",
+      "pageOf": "Page {page}/{pages}",
+      "pageOfTotal": "Page {page}/{pages} — {count} records"
+    },
+    "documents": {
+      "title": "Documents",
+      "view": "View",
+      "download": "Download",
+      "delete": "Delete",
+      "deleteConfirm": "Are you sure you want to delete this document?",
+      "upload": "Upload document",
+      "uploading": "Uploading…",
+      "openPdf": "Open PDF",
+      "close": "Close"
+    },
+    "bulk": {
+      "title": "Add nomenclature in bulk",
+      "available": "Available nomenclature",
+      "selectedTitle": "Selected nomenclature ({count})",
+      "searchPlaceholder": "Search nomenclature…",
+      "searchAria": "Search nomenclature",
+      "nomenclature": "Nomenclature",
+      "unit": "Unit of measure",
+      "onHand": "On hand",
+      "add": "Add",
+      "alreadySelected": "Already selected",
+      "outOfStock": "Out of stock",
+      "outOfStockAria": "{name} is out of stock",
+      "alreadySelectedAria": "{name} is already selected",
+      "addAria": "Add {name}",
+      "quantityAria": "{name} quantity",
+      "unitPriceAria": "{name} unit price",
+      "noteAria": "{name} note",
+      "removeAria": "Remove {name}",
+      "empty": "No nomenclature found.",
+      "noneSelected": "No nomenclature selected",
+      "selectedCount": "Selected: {count}",
+      "total": "Total {amount}",
+      "minOne": "Select at least one nomenclature item.",
+      "positiveQuantity": "Enter a positive quantity for “{name}”.",
+      "insufficientStock": "Not enough stock for “{name}”. Available: {count}.",
+      "invalidUnitPrice": "Enter a valid unit price for “{name}”.",
+      "noteTooLong": "The note for “{name}” can be at most 500 characters."
+    },
+    "units": {
+      "piece": "Piece",
+      "meter": "Meter",
+      "kilogram": "Kilogram",
+      "liter": "Liter",
+      "set": "Set",
+      "squareMeter": "sq. meter",
+      "cubicMeter": "cubic meter",
+      "box": "Box",
+      "package": "Package",
+      "sack": "Sack"
+    },
+    "contracts": {
+      "title": "Contracts",
+      "lead": "Service contracts concluded with vendors. Once contract services (e.g. monthly lift maintenance) are activated, they generate a charge every month.",
+      "detailTitle": "Contract",
+      "detailLead": "The contract's terms, services and status.",
+      "searchPlaceholder": "Search (contract number, note…)",
+      "partyFilter": "Contract party",
+      "party": {
+        "all": "All",
+        "vendor": "Vendor",
+        "customer": "Customer"
+      },
+      "newContract": "+ New contract",
+      "columns": {
+        "number": "Number",
+        "party": "Party",
+        "term": "Term",
+        "status": "Status"
+      },
+      "noResults": "No results found.",
+      "expired": "Expired",
+      "expiredInline": "expired",
+      "open": "Open",
+      "pagination": "Total {count} contracts — page {page}/{pages}",
+      "status": {
+        "Draft": "Draft",
+        "Active": "Active",
+        "Suspended": "Suspended",
+        "Terminated": "Terminated"
+      },
+      "billingPeriod": {
+        "Monthly": "Monthly",
+        "Quarterly": "Quarterly",
+        "Yearly": "Yearly",
+        "OneTime": "One-time"
+      },
+      "create": {
+        "title": "New contract",
+        "number": "Contract number",
+        "partyLabel": "Contract party",
+        "customer": "Customer",
+        "vendor": "Vendor",
+        "selectCustomer": "Select a customer.",
+        "selectVendor": "Select a vendor.",
+        "loadingCustomers": "Loading customers…",
+        "loadingVendors": "Loading vendors…",
+        "noActiveCustomers": "No active customers — first add one in the “Customers” section.",
+        "noActiveVendors": "No active vendors — first add one in the “Vendors” section.",
+        "customerPlaceholder": "Select a customer…",
+        "vendorPlaceholder": "Select a vendor…",
+        "startDate": "Start date",
+        "endDate": "End date",
+        "note": "Note"
+      },
+      "overview": {
+        "editDates": "Change term/note",
+        "activate": "Activate",
+        "suspend": "Suspend",
+        "terminate": "Terminate",
+        "delete": "Delete",
+        "generalInfo": "General information",
+        "number": "Number",
+        "partyNotFound": "Party not found",
+        "term": "Term",
+        "note": "Note",
+        "executedBy": "Performed by",
+        "monthlyLoad": "Monthly load",
+        "periodTotal": "Period total",
+        "serviceCount": "Number of services"
+      },
+      "services": {
+        "title": "Contract services",
+        "add": "+ Add service",
+        "empty": "No services yet. At least one service must be added before the contract can be activated.",
+        "columns": {
+          "service": "Service",
+          "type": "Type",
+          "price": "Price",
+          "status": "Status",
+          "creator": "Created by"
+        },
+        "paymentTerm": "payment in {days} days",
+        "notSet": "Not set",
+        "active": "Active",
+        "suspended": "Suspended",
+        "edit": "Edit",
+        "delete": "Delete",
+        "suspend": "Suspend",
+        "resume": "Resume",
+        "priceLockNote": "Service prices can only be changed during the “Draft” stage — changing an approved price on an active contract would violate the audit. Suspending an individual service is still possible."
+      },
+      "charges": {
+        "title": "Vendor debts",
+        "empty": "No charges have been generated for this contract yet. Service charges are generated automatically according to the schedule.",
+        "columns": {
+          "description": "Description",
+          "amount": "Amount",
+          "paid": "Paid",
+          "outstanding": "Outstanding",
+          "dueDate": "Due date",
+          "status": "Status"
+        },
+        "overdue": "overdue",
+        "pay": "Pay",
+        "cancel": "Cancel"
+      },
+      "dates": {
+        "title": "Contract term and note",
+        "startDate": "Start date",
+        "endDate": "End date",
+        "note": "Note",
+        "save": "Save"
+      },
+      "pay": {
+        "customerTitle": "Payment from customer",
+        "vendorTitle": "Payment to vendor",
+        "remaining": "outstanding debt",
+        "amountLabel": "Amount (₼)",
+        "positiveAmount": "The payment amount must be positive.",
+        "incomeNote": "Once recorded, the payment is posted to the transactions journal as income.",
+        "expenseNote": "Once recorded, the payment is posted to the transactions journal as an expense.",
+        "submit": "Pay",
+        "submitting": "Paying…"
+      },
+      "serviceForm": {
+        "editTitle": "Edit service",
+        "createTitle": "New service",
+        "name": "Service name",
+        "namePlaceholder": "Monthly lift maintenance",
+        "kind": "Service type",
+        "recurringOption": "Recurring — monthly/quarterly/yearly charge",
+        "oneTimeOption": "One-time — e.g. repairs, the price may not be known in advance",
+        "priceOptional": "Price (optional)",
+        "priceOptionalPlaceholder": "Leave blank if unknown — it will be specified when the expense is entered",
+        "price": "Price (₼)",
+        "billingPeriod": "Billing period",
+        "paymentTerm": "Payment term, days (optional)",
+        "startOptional": "Service start (optional)",
+        "endOptional": "Service end (optional)",
+        "datesHint": "If the dates are left blank, the contract term applies.",
+        "description": "Description",
+        "negativePrice": "The price cannot be negative.",
+        "priceRequired": "A price is required for a recurring service.",
+        "save": "Save",
+        "add": "Add"
+      },
+      "terminate": {
+        "title": "Terminate contract",
+        "lead": "A terminated contract no longer generates charges, and its end date is replaced with the date below.",
+        "date": "Termination date",
+        "reason": "Reason / note",
+        "submitting": "Submitting…",
+        "submit": "Terminate"
+      },
+      "detail": {
+        "back": "Back to contracts",
+        "notFound": "Contract not found.",
+        "confirmDelete": "Delete contract {number}?",
+        "confirmRemoveService": "Delete the “{name}” service?",
+        "confirmCancelCharge": "Cancel the “{description}” charge?",
+        "exportPdf": "Download document (PDF)"
+      }
+    },
+    "customers": {
+      "title": "Customers",
+      "lead": "External parties who pay us. Unlike vendors, customers owe us money.",
+      "badge": "Revenue",
+      "segments": {
+        "label": "Section",
+        "customers": "Customers",
+        "debts": "Debts"
+      },
+      "type": {
+        "LegalEntity": "Legal entity",
+        "Individual": "Individual",
+        "SoleProprietor": "Sole proprietor"
+      },
+      "list": {
+        "searchPlaceholder": "Search (name, Tax ID, director, email…)",
+        "newCustomer": "+ New customer",
+        "registry": "Customer registry",
+        "count": "{count} records",
+        "columns": {
+          "customer": "Customer",
+          "contact": "Contact",
+          "voen": "Tax ID",
+          "status": "Status"
+        },
+        "noResults": "No results found.",
+        "active": "Active",
+        "suspended": "Suspended",
+        "edit": "Edit",
+        "suspend": "Suspend",
+        "activate": "Activate",
+        "delete": "Delete",
+        "confirmDelete": "Delete {name}? This action cannot be undone."
+      },
+      "debts": {
+        "summaryAria": "Customer debt summary",
+        "openLabel": "Expected receipts",
+        "paidLabel": "Received",
+        "searchPlaceholder": "Search by customer, service or period",
+        "scopeAria": "Debt scope",
+        "scopeOpen": "Open debts",
+        "scopeAll": "All",
+        "writeCharge": "+ Write charge",
+        "emptyOpenTitle": "No open debts",
+        "emptyNoneTitle": "No matching debts",
+        "emptyText": "Customer charges are created automatically on the 1st of each month under the contract; you can also add them manually with “Write charge”.",
+        "groupAria": "{name} debts",
+        "chargesCount": "{count, plural, one {# charge} other {# charges}}",
+        "totalRemaining": "Total outstanding",
+        "receivePayment": "Receive payment",
+        "note": "Customer payments appear as revenue in the transactions journal. Any amount paid above the debt remains as an advance and is applied automatically to the next charge.",
+        "confirmCancel": "Cancel the “{description}” charge?",
+        "customerFallback": "Customer"
+      },
+      "form": {
+        "editTitle": "Edit customer",
+        "createTitle": "New customer",
+        "name": "Name",
+        "type": "Type",
+        "voen": "Tax ID",
+        "director": "Director / representative",
+        "phone": "Phone",
+        "email": "Email",
+        "address": "Address",
+        "note": "Note",
+        "save": "Save",
+        "create": "Create"
+      },
+      "chargeModal": {
+        "title": "Write a charge to customer",
+        "customer": "Customer",
+        "selectRequired": "Select a customer.",
+        "positiveAmount": "Amount must be positive.",
+        "loadingCustomers": "Loading customers…",
+        "noActiveCustomers": "No active customers.",
+        "customerPlaceholder": "Select a customer…",
+        "description": "Description",
+        "descriptionPlaceholder": "e.g. Additional service fee",
+        "amountLabel": "Amount (₼)",
+        "dueDate": "Due date",
+        "submit": "Write"
+      },
+      "receiveModal": {
+        "title": "Payment from customer",
+        "remaining": "outstanding balance",
+        "amountLabel": "Amount (₼)",
+        "positiveAmount": "Payment amount must be positive.",
+        "method": "Payment method",
+        "methods": {
+          "Cash": "Cash",
+          "BankTransfer": "Bank transfer",
+          "Card": "Card"
+        },
+        "notes": "Note",
+        "hint": "Payments are applied starting with the oldest debt; any excess remains as an advance.",
+        "submit": "Receive"
+      },
+      "detail": {
+        "title": "Customer",
+        "lead": "The customer's contact details, contracts, debts and payment history.",
+        "notFound": "Customer not found.",
+        "back": "← Back to customers",
+        "voen": "Tax ID: {value}",
+        "executedBy": "Performed by",
+        "writeCharge": "+ Write charge",
+        "receivePayment": "Receive payment",
+        "active": "Active",
+        "suspended": "Suspended",
+        "openDebt": "Open debt",
+        "advance": "Advance",
+        "overdue": "Overdue",
+        "lastPayment": "Last payment",
+        "contractsTitle": "Contracts",
+        "noContracts": "No contracts have been signed with this customer yet.",
+        "contractColumns": {
+          "number": "Number",
+          "term": "Term",
+          "status": "Status"
+        },
+        "debtsTitle": "Debts",
+        "noDebts": "No debts have been created yet.",
+        "debtColumns": {
+          "description": "Description",
+          "period": "Period",
+          "amount": "Amount (₼)",
+          "paid": "Paid (₼)",
+          "outstanding": "Outstanding (₼)",
+          "status": "Status"
+        },
+        "overdueNote": "Due date {date} — overdue",
+        "cancel": "Cancel",
+        "confirmCancel": "Cancel the “{description}” charge?",
+        "paymentsTitle": "Incoming payments",
+        "related": {
+          "debts": "Debts",
+          "payments": "Payments",
+          "advance": "Advance",
+          "contracts": "Contracts"
+        }
+      }
+    },
+    "debts": {
+      "title": "Debts",
+      "eyebrow": "FINANCE TRACKING",
+      "lead": "Track open charges, payments and outstanding debts for residents.",
+      "generateForPeriod": "Generate debts for period",
+      "addCharge": "+ Add charge",
+      "loadingList": "Loading debts",
+      "empty": {
+        "openTitle": "No open debts",
+        "openText": "All charges are paid.",
+        "noneTitle": "No matching debts",
+        "noneText": "Change your search or select a different filter."
+      },
+      "pagination": "{count, plural, one {# charge} other {# charges}} · Page {page}/{pages}",
+      "previous": "Previous",
+      "next": "Next",
+      "residentFallback": "Resident",
+      "chargesCount": "{count, plural, one {# charge} other {# charges}}",
+      "groupAria": "{name} debts",
+      "addPaymentToAccount": "Add payment to account",
+      "pageRemaining": "Remaining on page",
+      "columns": {
+        "property": "Property",
+        "period": "Period",
+        "amount": "Amount",
+        "paid": "Paid",
+        "outstanding": "Outstanding",
+        "status": "Status"
+      },
+      "paidFromAdvance": "Paid from advance",
+      "allocations": "Allocations",
+      "status": {
+        "Unpaid": "Unpaid",
+        "PartiallyPaid": "Partially paid",
+        "Paid": "Paid",
+        "Cancelled": "Cancelled"
+      },
+      "filter": {
+        "aria": "Debt search and filters",
+        "title": "Debt list",
+        "count": "{count, plural, one {# charge} other {# charges}}",
+        "searchPlaceholder": "Search by resident, apartment/garage number or period",
+        "statusAria": "Debt status",
+        "open": "Open debts",
+        "paid": "Paid",
+        "all": "All"
+      },
+      "addModal": {
+        "title": "Add charge",
+        "ownerRequired": "Owner and property must be selected.",
+        "amountPositive": "Amount must be greater than 0.",
+        "property": "Property",
+        "selectPlaceholder": "Select…",
+        "apartmentOption": "Apartment {number} — {building}",
+        "garageOption": "Garage {number} ({type})",
+        "amountLabel": "Amount (₼)",
+        "descriptionLabel": "Description (e.g. “Damage fee”)"
+      },
+      "garageType": {
+        "OpenParking": "Open parking",
+        "CoveredGarage": "Covered garage",
+        "Storage": "Storage space"
+      },
+      "allocation": {
+        "title": "Payment allocation",
+        "createdBy": "Charge created by",
+        "chargeInfo": "Charge information",
+        "resident": "Resident",
+        "propertyAndPeriod": "Property and period",
+        "chargeAmount": "Charge amount",
+        "outstanding": "Outstanding debt",
+        "payments": "Payments",
+        "loadingPayments": "Loading payment details…",
+        "noPayments": "No payments have been applied to this charge yet.",
+        "paymentDate": "Payment date",
+        "amount": "Amount",
+        "source": "Source",
+        "executedBy": "Executed by",
+        "fromAdvance": "From advance",
+        "direct": "Direct payment"
+      },
+      "generate": {
+        "title": "Generate debts for period",
+        "intro": "Debts are created for the selected month for apartments, garages and contract services that do not yet have a debt. Those who already have a debt are left untouched, so running the operation again is safe. A debt is re-created for the property of a cancelled debt.",
+        "month": "Month",
+        "year": "Year",
+        "months": {
+          "1": "January",
+          "2": "February",
+          "3": "March",
+          "4": "April",
+          "5": "May",
+          "6": "June",
+          "7": "July",
+          "8": "August",
+          "9": "September",
+          "10": "October",
+          "11": "November",
+          "12": "December"
+        },
+        "submit": "Generate for {period}",
+        "creating": "Creating…",
+        "adminOnly": "This action is for administrators only.",
+        "createdNotice": "{count} debts created for <strong>{period}</strong>.",
+        "residentCharges": "Resident charges",
+        "vendorCharges": "Vendor charges",
+        "nothingCreated": "All debts for this period have already been generated; no new debts were needed.",
+        "skippedNoRate": "Not charged because no rate was found: {apartments} apartments. Add a rate and run the operation again.",
+        "skippedNoRateWithGarages": "Not charged because no rate was found: {apartments} apartments, {garages} garages. Add a rate and run the operation again."
+      }
+    },
+    "finance": {
+      "home": {
+        "title": "Financial operations",
+        "lead": "Choose one of the operation groups below.",
+        "incomeExpense": "Income and expense operations",
+        "payments": "Record payments",
+        "expenses": "Record expenses",
+        "extraIncome": "Record extra income",
+        "supplyTariffs": "Supply and rates",
+        "tariffs": "Rates",
+        "purchases": "Purchases",
+        "payroll": "Payroll management",
+        "payrollPage": "Payroll",
+        "vacationPays": "Vacation payments"
+      },
+      "payments": {
+        "title": "Record payments",
+        "lead": "Search for and select an owner or a property directly, optionally target a specific apartment/garage, then record the payment. A payment targeted at a property can only pay that property's outstanding debt — choose “General” for an advance.",
+        "searchTitle": "Search",
+        "searchModeLabel": "Search by",
+        "searchByOwner": "By owner",
+        "searchByApartment": "By apartment",
+        "paymentTitle": "Payment",
+        "target": "Target",
+        "targetGeneral": "General (not tied to a specific apartment/garage)",
+        "apartmentOption": "Apartment {number} — {building}",
+        "garageOption": "Garage {number} ({type})",
+        "noOwner": "This apartment currently has no owner.",
+        "recentPayments": "Recent payments — {name}",
+        "historyHint": "See the <link>owner's profile</link> for the full history.",
+        "garageType": {
+          "OpenParking": "Open parking",
+          "CoveredGarage": "Covered garage",
+          "Storage": "Storage space"
+        }
+      },
+      "purchases": {
+        "title": "Purchases",
+        "badge": "Supply",
+        "lead": "Register purchased goods and services along with vendor and invoice details.",
+        "searchPlaceholder": "Search (invoice number, purchase description…)",
+        "newPurchase": "+ New purchase",
+        "colInvoice": "Invoice",
+        "colVendor": "Vendor",
+        "colDate": "Date",
+        "colReceived": "Received date",
+        "colStatus": "Status",
+        "colTotal": "Total",
+        "empty": "No purchases yet.",
+        "openDetailsAria": "Open {invoice} details",
+        "purchaseFallback": "Purchase",
+        "details": "Details",
+        "cancelling": "Cancelling…",
+        "cancelConfirm": "Cancel the drafted purchase?",
+        "totalCount": "Total {count} purchases — page {page}/{pages}",
+        "purchaseStatus": {
+          "0": "Draft",
+          "1": "Received",
+          "2": "Cancelled"
+        },
+        "purchaseStatusUnknown": "Unknown",
+        "modal": {
+          "titleEdit": "Edit purchase",
+          "titleNew": "New purchase",
+          "vendor": "Vendor",
+          "vendorsLoading": "Loading vendors…",
+          "noActiveVendors": "No active vendors — add one in the Vendors section first.",
+          "vendorPlaceholder": "Select vendor…",
+          "purchaseDate": "Purchase date",
+          "note": "Note",
+          "linesAria": "Purchase lines",
+          "linesTitle": "Purchase lines",
+          "linesHint": "Select items in bulk, then enter quantity and unit price.",
+          "addNomenclature": "+ Add item",
+          "nomenclaturesLoading": "Loading items…",
+          "colNomenclature": "Item",
+          "colUnit": "Unit of measure",
+          "colQuantity": "Quantity",
+          "colUnitPrice": "Unit price",
+          "colAmount": "Amount",
+          "rowActionsAria": "Row action",
+          "quantityAria": "{name} quantity",
+          "unitPriceAria": "{name} unit price",
+          "deleteRowAria": "Delete {name} row",
+          "linesEmpty": "No items have been added to the purchase — select them with the “Add item” button.",
+          "total": "Total amount",
+          "saveChanges": "Save changes",
+          "create": "Create purchase",
+          "pickerTitle": "Select items for the purchase"
+        },
+        "errors": {
+          "vendorRequired": "Select a vendor.",
+          "dateRequired": "Enter the purchase date.",
+          "linesRequired": "Add at least one item.",
+          "lineInvalid": "Select an item, a positive quantity and a valid price for each row."
+        },
+        "detailTitle": "Purchase details",
+        "backToList": "← Back to purchases",
+        "detailLead": "Information about the purchase, vendor and item lines.",
+        "detail": {
+          "errors": {
+            "denied": "You don't have permission to view this operation.",
+            "notFound": "Purchase not found.",
+            "loadFailed": "Failed to load data",
+            "title": "Could not load purchase"
+          },
+          "loading": "Loading purchase…",
+          "pdfPreparing": "Preparing PDF…",
+          "downloadPdf": "Download purchase document as PDF",
+          "cancelPurchase": "Cancel purchase",
+          "receiving": "Receiving…",
+          "receive": "Receive and send to warehouse",
+          "generalInfo": "General information",
+          "invoiceNumber": "Invoice number",
+          "totalAmount": "Total amount",
+          "lines": "Purchase lines",
+          "noLines": "No line data for this purchase.",
+          "colMaterial": "Material / service",
+          "backToList": "Back to list",
+          "notices": {
+            "received": "Purchase received and sent to the warehouse.",
+            "cancelled": "Purchase cancelled.",
+            "updated": "Purchase details updated."
+          }
+        }
+      },
+      "expenses": {
+        "title": "Record expenses",
+        "leadContract": "Record an expense for a one-time service in a vendor contract — the debt and payment are settled automatically and appear in the vendor balance.",
+        "leadFreeform": "Small, unexpected expenses that are not tied to any contract or vendor are recorded here. For recurring expenses, create a contract in the Vendors section.",
+        "readOnly": "This page only lets you record a new expense; there is no list here — past expenses appear in the Transactions section.",
+        "modeAria": "Expense type",
+        "tabContract": "Contract service",
+        "tabFreeform": "Free-form expense",
+        "contractTitle": "Expense for a contract service",
+        "vendor": "Vendor",
+        "vendorsLoading": "Loading vendors…",
+        "noVendors": "No active vendors — add one in the Vendors section first.",
+        "vendorPlaceholder": "Select vendor…",
+        "oneTimeService": "One-time service",
+        "servicesLoading": "Loading services…",
+        "noServices": "No one-time services found for this vendor — add one in the Contracts section.",
+        "servicePlaceholder": "Select service…",
+        "amountLabel": "Amount (₼)",
+        "notesOptional": "Note (optional)",
+        "invoiceDoc": "Invoice/document (optional)",
+        "submit": "Record expense",
+        "savedContract": "{name} — {amount} recorded and paid.",
+        "freeformTitle": "New free-form expense",
+        "category": "Category",
+        "categoryName": "Category name",
+        "customCategoryPlaceholder": "e.g. Intercom service",
+        "savedFreeform": "{category} — {amount} recorded.",
+        "errors": {
+          "serviceRequired": "Select a service.",
+          "amountPositive": "Amount must be greater than 0.",
+          "categoryRequired": "Category is required."
+        },
+        "categories": {
+          "electricity": "AzərIşıq (electricity)",
+          "water": "Sukanal (water)",
+          "gas": "Azəriqaz (gas)",
+          "heating": "Heating",
+          "garbage": "Waste collection",
+          "cleaning": "Cleaning service",
+          "security": "Security",
+          "elevator": "Elevator service",
+          "currentRepair": "Routine repairs",
+          "majorRepair": "Major repairs",
+          "yard": "Yard improvement",
+          "bankFee": "Bank fee",
+          "insurance": "Insurance",
+          "legal": "Legal / accounting service",
+          "office": "Office expenses",
+          "other": "Other"
+        }
+      },
+      "extraIncome": {
+        "title": "Record extra income",
+        "lead": "Residents' apartment/garage fee payments are recorded automatically (Record payments section). Extra income not related to them (rent, penalties, interest, etc.) is recorded here. Recorded income can be viewed in the Transactions section.",
+        "readOnly": "This page only lets you record new income; there is no list here — recorded income appears in the Transactions section.",
+        "sectionTitle": "New income",
+        "category": "Category",
+        "categoryName": "Category name",
+        "customCategoryPlaceholder": "e.g. Rooftop equipment rent",
+        "amountLabel": "Amount (₼)",
+        "notesOptional": "Note (optional)",
+        "docOptional": "Document (optional)",
+        "submit": "Record income",
+        "saved": "{category} — {amount} recorded.",
+        "errors": {
+          "categoryRequired": "Category is required.",
+          "amountPositive": "Amount must be greater than 0."
+        },
+        "categories": {
+          "commonAreaRent": "Common area rent",
+          "parking": "Parking (guest) fee",
+          "advertising": "Advertising / antenna placement",
+          "fine": "Penalty",
+          "bankInterest": "Bank interest",
+          "sponsorship": "Sponsorship / donation",
+          "soldMaterial": "Value of sold material",
+          "other": "Other"
+        }
+      },
+      "tariffs": {
+        "title": "Rates",
+        "lead": "Monthly fee generation is based on these rates: per m² for apartments, fixed for garages (optionally specific to a garage type).",
+        "newRate": "+ New rate",
+        "modalTitle": "New rate",
+        "currentTitle": "Current rates",
+        "empty": "No rates have been set yet.",
+        "appliesFrom": "Applies from {date}",
+        "noCurrent": "No rate is currently in effect.",
+        "upcoming": "Upcoming",
+        "upcomingFrom": "From {date}: <b>{amount} / {unit}</b>",
+        "history": "History ({count})",
+        "apartmentLabel": "Apartment — per m²",
+        "garageLabel": "Garage — {type}",
+        "allGarageTypes": "All types (default)",
+        "unitGarage": "garage",
+        "unitM2": "m²",
+        "rateTypes": {
+          "PerSquareMeter": "Per m² (apartment)",
+          "FixedGarage": "Fixed (garage)"
+        },
+        "garageTypes": {
+          "OpenParking": "Open parking",
+          "CoveredGarage": "Covered garage",
+          "Storage": "Storage space"
+        },
+        "form": {
+          "type": "Type",
+          "garageType": "Garage type",
+          "amount": "Amount (₼)",
+          "effectiveFrom": "Effective from",
+          "description": "Description",
+          "submit": "Create rate"
+        },
+        "errors": {
+          "amountPositive": "Amount must be greater than 0."
+        }
+      },
+      "payroll": {
+        "title": "Payroll",
+        "lead": "Calculate the monthly payroll for all employees. Bonuses and adjustments from HR are added automatically.",
+        "previousMonth": "Previous month",
+        "nextMonth": "Next month",
+        "period": "Period",
+        "calculating": "Calculating...",
+        "calculated": "Calculated",
+        "calculate": "Calculate",
+        "locked": "Locked",
+        "periodNote": "Payroll is calculated after the month ends — for now a new calculation can only be created for <strong>{period}</strong>. Earlier months can still be viewed.",
+        "empty": {
+          "title": "Payroll for {period} has not been calculated",
+          "hint": "Click “Calculate” — payroll will be calculated automatically for all employees.",
+          "locked": "A new calculation cannot be created for this period. Select the {period} period to calculate."
+        },
+        "stats": {
+          "gross": "Gross total",
+          "grossCaption": "Base salary + bonus + adjustments",
+          "net": "Net total",
+          "netCaption": "Payable after taxes and deductions",
+          "cost": "Employer cost",
+          "costCaption": "Net amount + employer taxes and deductions",
+          "count": "Employee count",
+          "countCaption": "{period} period"
+        },
+        "table": {
+          "employees": "Employees",
+          "approve": "Approve",
+          "approving": "Approving...",
+          "paymentMethod": "Payment method",
+          "payAll": "Pay all",
+          "payingAll": "Paying...",
+          "recalculate": "Recalculate",
+          "recalculating": "Calculating...",
+          "recalculateHint": "Rebuilds the calculation to include bonuses/adjustments added later",
+          "exportAll": "PDF (All)",
+          "exporting": "Exporting...",
+          "colEmployee": "Employee",
+          "colBase": "Base salary",
+          "colBonus": "Bonus",
+          "colAdjustment": "Adjustment",
+          "colGross": "Gross",
+          "colNet": "Net",
+          "colPayment": "Payment",
+          "paid": "Paid",
+          "paidWithMethod": "Paid ({method})",
+          "unpaid": "Unpaid",
+          "pay": "Pay",
+          "pdf": "PDF"
+        },
+        "runStatus": {
+          "1": "Draft",
+          "2": "Calculated",
+          "3": "Approved",
+          "4": "Paid"
+        },
+        "method": {
+          "Cash": "Cash",
+          "BankTransfer": "Bank transfer",
+          "Card": "Card"
+        },
+        "confirms": {
+          "approve": "Approve the payroll calculation?",
+          "payAll": "Mark all payroll payments as paid?",
+          "recalculate": "The calculation will be rebuilt and bonuses/adjustments added later will be included. Continue?",
+          "paySlip": "Mark this employee's payroll as paid?"
+        }
+      },
+      "vacationPays": {
+        "title": "Vacation payments",
+        "lead": "List and manage vacation pay payments across all employees.",
+        "errorTitle": "Error",
+        "periodRange": "{start} - {end}",
+        "totalCount": "Total {count} payments — page {page}/{pages}",
+        "filters": {
+          "employeePlaceholder": "Employee name...",
+          "allStatuses": "All statuses",
+          "clear": "Clear filters ({count})"
+        },
+        "table": {
+          "employee": "Employee",
+          "period": "Vacation period",
+          "days": "Days",
+          "avgMonthly": "Monthly average",
+          "avgDaily": "Daily average",
+          "amount": "Amount",
+          "dueDate": "Due date",
+          "overdue": "(overdue)",
+          "pay": "Pay",
+          "paid": "✓ Paid"
+        },
+        "status": {
+          "1": "Pending",
+          "2": "Paid"
+        },
+        "method": {
+          "Cash": "Cash",
+          "BankTransfer": "Bank transfer",
+          "Card": "Card"
+        },
+        "payModal": {
+          "title": "Pay vacation pay",
+          "employee": "Employee:",
+          "period": "Period:",
+          "days": "Days:",
+          "amount": "Amount:",
+          "dueDate": "Due date:",
+          "paymentMethod": "Payment method",
+          "paying": "Paying…",
+          "pay": "Pay"
+        }
+      }
+    },
+    "sharedFinance": {
+      "common": {
+        "date": "Date",
+        "amount": "Amount",
+        "status": "Status",
+        "method": "Method",
+        "note": "Note",
+        "property": "Property"
+      },
+      "status": {
+        "Unpaid": "Unpaid",
+        "PartiallyPaid": "Partially paid",
+        "Paid": "Paid",
+        "Cancelled": "Cancelled",
+        "Pending": "Pending",
+        "Completed": "Completed"
+      },
+      "method": {
+        "Cash": "Cash",
+        "BankTransfer": "Bank transfer",
+        "Card": "Card"
+      },
+      "balance": {
+        "debt": "{amount} debt",
+        "credit": "{amount} advance",
+        "settled": "Settled"
+      },
+      "charge": {
+        "perSquareMeter": "Monthly apartment fee ({period}): {area} m² × {rate}/m²",
+        "fixedGarage": "Monthly garage fee ({period}): fixed {amount}",
+        "fallback": "Fee ({period})"
+      },
+      "charges": {
+        "title": "Charges",
+        "empty": "No charges have been generated yet.",
+        "colProperty": "Property",
+        "colDate": "Calculation date",
+        "colDescription": "Description",
+        "colAmount": "Amount",
+        "colPaid": "Paid",
+        "colRemaining": "Outstanding",
+        "colStatus": "Status"
+      },
+      "payments": {
+        "title": "Payments",
+        "empty": "No payments have been made yet.",
+        "colDate": "Payment date",
+        "colAmount": "Amount",
+        "colMethod": "Method",
+        "colStatus": "Status"
+      },
+      "pay": {
+        "button": "Pay",
+        "modalTitle": "Record payment",
+        "amountLabel": "Amount (₼)",
+        "amountWithDebt": " — debt: {amount}",
+        "notes": "Note",
+        "receiptOptional": "Receipt/document (optional)",
+        "submit": "Record",
+        "amountPositive": "Amount must be greater than 0.",
+        "exceedsDebt": "A payment for a property cannot exceed the outstanding debt (debt: {amount}). For an advance, make a general owner payment without selecting a property."
+      },
+      "chargeDetail": {
+        "title": "Charge details",
+        "paid": "Paid",
+        "description": "Description",
+        "createdBy": "Processed by: <strong>{name}</strong>",
+        "allocationTitle": "Allocation — which payments covered this charge",
+        "allocationLoading": "Loading allocation…",
+        "allocationEmpty": "No payments have been applied to this charge yet.",
+        "colPaymentDate": "Payment date",
+        "colApplied": "Applied to this charge (₼)",
+        "colRemaining": "Remaining (₼)",
+        "colExecutor": "Processed by",
+        "remainingDebt": "Outstanding debt:"
+      },
+      "paymentDetail": {
+        "title": "Payment document",
+        "downloading": "Loading…",
+        "downloadReceipt": "Download receipt (PDF)",
+        "downloadFailed": "Could not download the receipt.",
+        "errorStatus": "Error ({status})",
+        "pendingNote": "This payment is still pending and has not been completed.",
+        "allocationTitle": "Allocation — where this payment went",
+        "allocationEmpty": "This payment has not been applied to any charge yet — the full {amount} is held as an advance on the owner's account.",
+        "colCharge": "Charge",
+        "colAmount": "Amount (₼)",
+        "colApplied": "Applied (₼)",
+        "colRemaining": "Remaining (₼)",
+        "leftover": "The remaining <strong>{amount}</strong> is held as an advance on the owner's account and will be applied automatically to the next charge."
+      },
+      "ownerCharges": {
+        "searchPlaceholder": "Search (description, period…)",
+        "loading": "Loading…",
+        "empty": "No results found.",
+        "total": "Total {count} charges — page {page}/{pages}",
+        "prev": "Previous",
+        "next": "Next"
+      },
+      "ownerPayments": {
+        "searchPlaceholder": "Search (note…)",
+        "total": "Total {count} payments — page {page}/{pages}"
+      },
+      "ownerPanels": {
+        "loading": "Loading…",
+        "empty": "No results found."
+      }
+    },
+    "hr": {
+      "requests": {
+        "title": "Applications",
+        "lead": "Employees' vacation, leave, position change and other applications.",
+        "newRequest": "New application",
+        "clearFiltersCount": "Clear filters ({count})",
+        "applicationNo": "Application No.",
+        "employeeOrApplicant": "Employee / candidate",
+        "createdBy": "Created by",
+        "openRelatedOrder": "Open related order",
+        "convertedToOrderWithNumber": "Converted to order · No. {number}",
+        "convertedToOrder": "Converted to order",
+        "types": {
+          "JobApplication": "Job application",
+          "ChangeOfPosition": "Change of position",
+          "VacationCompensation": "Vacation compensation",
+          "UnpaidLeave": "Unpaid leave",
+          "Vacation": "Annual leave",
+          "EducationLeave": "Study leave",
+          "EmploymentStatusChange": "Employment type change",
+          "VacationReturn": "Recall from vacation"
+        },
+        "status": {
+          "PendingApproval": "Pending",
+          "ConvertedToOrder": "Converted to order"
+        }
+      },
+      "orders": {
+        "title": "Orders",
+        "lead": "List of employment, vacation, bonus, penalty and other orders.",
+        "newOrder": "New order",
+        "clearFiltersCount": "Clear filters ({count})",
+        "orderNo": "Order No.",
+        "employeeOrApplicant": "Employee / candidate",
+        "createdBy": "Created by",
+        "allEmployees": "All employees",
+        "types": {
+          "Employment": "Employment",
+          "ChangeOfPosition": "Change of position",
+          "UnexcusedAbsence": "Unexcused absence",
+          "Warning": "Warning",
+          "VacationCompensation": "Vacation compensation",
+          "UnpaidLeave": "Unpaid leave",
+          "Vacation": "Annual leave",
+          "EducationLeave": "Study leave",
+          "Reprimand": "Reprimand",
+          "SevereReprimand": "Severe reprimand",
+          "Bonus": "Bonus",
+          "WorkOnNonWorkday": "Work on a day off/holiday",
+          "EmploymentStatusChange": "Employment type change",
+          "VacationReturn": "Recall from vacation"
+        }
+      },
+      "timesheet": {
+        "title": "Timesheet",
+        "lead": "Monthly record of employees' working time.",
+        "prevMonth": "Previous month",
+        "nextMonth": "Next month",
+        "month": "Month",
+        "year": "Year",
+        "thisMonth": "This month",
+        "exportExcel": "Export to Excel",
+        "exporting": "Preparing…",
+        "employees": "Employee",
+        "calendarDays": "Calendar days",
+        "weekendDays": "Saturday and Sunday",
+        "normWorkingDays": "Working day norm",
+        "employee": "Employee",
+        "normHeader": "Norm",
+        "actualHeader": "Actual",
+        "vacationHeader": "Vacation",
+        "daysHours": "days / hours",
+        "days": "days",
+        "noEmployees": "No employees for this month.",
+        "cellTitle": "{date} · {hours} hours",
+        "legend": {
+          "workRest": "Work and rest",
+          "leaves": "Leaves",
+          "other": "Other",
+          "weekendTitle": "Weekend",
+          "weekendChip": "Sat · Sun",
+          "weekendHint": "Saturday and Sunday columns are highlighted with an orange background"
+        },
+        "codes": {
+          "İ": "Working day (hours worked shown below)",
+          "Q": "Non-working day (rest day)",
+          "B": "Holiday / commemoration day",
+          "H": "Holiday / commemoration day",
+          "M": "Annual leave",
+          "TM": "Study leave",
+          "ÖM": "Unpaid leave",
+          "Y": "Social leave",
+          "X": "Sick leave",
+          "E": "Business trip",
+          "İG": "Absence from work (unexcused)"
+        },
+        "months": [
+          "January",
+          "February",
+          "March",
+          "April",
+          "May",
+          "June",
+          "July",
+          "August",
+          "September",
+          "October",
+          "November",
+          "December"
+        ],
+        "weekdays": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ]
+      },
+      "calendar": {
+        "title": "Production calendar",
+        "lead": "Holidays and non-working days. The timesheet and vacation duration are calculated based on this calendar.",
+        "prevYear": "Previous year",
+        "nextYear": "Next year",
+        "workWeekAria": "Work week",
+        "scheduleTab": "{days}-day work week",
+        "bulkAdd": "Bulk add",
+        "addDay": "Add day",
+        "workingDays": "Working days",
+        "nonWorkingDays": "Non-working days",
+        "markedDays": "Marked days",
+        "workingDaysSchedules": "Working days: {five} / {six}-day",
+        "confirmDelete": "{date} — delete “{name}”?",
+        "legend": {
+          "holiday": "Holiday",
+          "replacement": "Substitute working day",
+          "nonWorking": "Non-working day (marked)",
+          "weekend": "Weekend",
+          "hint": "Click a day to add or edit it"
+        },
+        "monthSummary": "<b>{working}</b> working days · {nonWorking} non-working",
+        "entryTitle": "{name} · {type}",
+        "noEntries": "No entries",
+        "scheduleDays": "{days} days",
+        "dayTypes": {
+          "1": {
+            "label": "Holiday",
+            "hint": "Holiday or commemoration day — non-working day"
+          },
+          "2": {
+            "label": "Working day",
+            "hint": "A day worked in place of a rest day"
+          },
+          "3": {
+            "label": "Non-working day",
+            "hint": "Additional rest day"
+          }
+        },
+        "dayType": "Day type",
+        "dayTypeAria": "Day type",
+        "scheduleAria": "Work schedule",
+        "scheduleAll": "Everyone",
+        "scheduleOnly": "Only {days}-day",
+        "editDayTitle": "Edit calendar day",
+        "newDayTitle": "New calendar day",
+        "namePlaceholder": "e.g. Novruz holiday",
+        "appliesTo": "Which work schedule it applies to",
+        "reasonOptional": "Reason (optional)",
+        "bulkTitle": "Bulk add calendar days",
+        "start": "Start",
+        "endOptional": "End (1 day if empty)",
+        "end": "End",
+        "addRow": "Add row",
+        "deleteRow": "Delete row",
+        "totalDays": "Total {count} days",
+        "skipNote": "Dates that already exist are skipped.",
+        "endBeforeStart": "End date cannot be before start date",
+        "bulkSaved": "{created, plural, one {# day added} other {# days added}}.",
+        "bulkSavedSkipped": "{created} days added, {skipped} skipped because they already exist.",
+        "months": [
+          "January",
+          "February",
+          "March",
+          "April",
+          "May",
+          "June",
+          "July",
+          "August",
+          "September",
+          "October",
+          "November",
+          "December"
+        ],
+        "weekdays": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ]
+      },
+      "dictionaries": {
+        "title": "Dictionaries",
+        "lead": "Positions and educational institutions used as options in the employee profile, applications and orders.",
+        "navAria": "Dictionaries",
+        "sections": {
+          "jobs": {
+            "title": "Positions",
+            "hint": "Positions selected in the employee profile, applications and orders"
+          },
+          "institutions": {
+            "title": "Educational institutions",
+            "hint": "Universities and colleges — for employee education records"
+          }
+        },
+        "newJob": "New position",
+        "newInstitution": "New educational institution",
+        "searchJobs": "Search positions…",
+        "searchInstitutions": "Search educational institutions…",
+        "resultsCount": "{count, plural, one {# result} other {# results}}",
+        "noResults": "No results found",
+        "changeSearch": "Change the search term.",
+        "jobsEmptyTitle": "The positions list is empty",
+        "institutionsEmptyTitle": "The educational institutions list is empty",
+        "emptyHint": "Use the button above to add the first entry.",
+        "confirmDeleteJob": "Delete the “{name}” position?",
+        "confirmDeleteInstitution": "Delete “{name}”?",
+        "editJob": "Edit position",
+        "editInstitution": "Edit educational institution",
+        "jobName": "Position name",
+        "institutionName": "Educational institution name",
+        "institutionTypes": {
+          "1": "University",
+          "2": "College"
+        }
+      },
+      "common": {
+        "loading": "Loading…",
+        "confirmDeleteTitle": "Confirm deletion",
+        "selectEmployee": "Select employee…",
+        "selectJob": "Select position…",
+        "selectInstitution": "Select educational institution…"
+      },
+      "enums": {
+        "months": {
+          "1": "January",
+          "2": "February",
+          "3": "March",
+          "4": "April",
+          "5": "May",
+          "6": "June",
+          "7": "July",
+          "8": "August",
+          "9": "September",
+          "10": "October",
+          "11": "November",
+          "12": "December"
+        },
+        "gender": {
+          "1": "Male",
+          "2": "Female"
+        },
+        "text": {
+          "Male": "Male",
+          "Female": "Female",
+          "FullTime": "Full-time",
+          "HalfTime": "Part-time"
+        },
+        "maritalStatuses": {
+          "0": "Single",
+          "1": "Married"
+        },
+        "militaryServices": {
+          "1": "Not served",
+          "2": "Served",
+          "3": "Exempt from military service"
+        },
+        "educationLevels": {
+          "0": "None",
+          "1": "Higher (bachelor's)",
+          "2": "Higher (master's)",
+          "3": "Higher (doctorate)",
+          "4": "General secondary",
+          "5": "Complete secondary",
+          "6": "Primary vocational",
+          "7": "Secondary vocational",
+          "8": "Secondary vocational (based on general secondary)",
+          "9": "Secondary vocational (based on complete secondary)",
+          "10": "Higher (incomplete, before 1993)",
+          "11": "Higher (complete, before 1997)"
+        },
+        "employmentTypes": {
+          "1": "Full-time",
+          "2": "Part-time"
+        },
+        "employeeStatuses": {
+          "1": "Active",
+          "2": "Inactive"
+        },
+        "workingDays": {
+          "1": "5-day work week",
+          "2": "6-day work week"
+        },
+        "disciplinaryTypes": {
+          "1": "Warning",
+          "2": "Reprimand",
+          "3": "Severe reprimand"
+        },
+        "paymentMethods": {
+          "Cash": "Cash",
+          "BankTransfer": "Bank transfer",
+          "Card": "Card"
+        },
+        "payrollStatus": {
+          "1": "Draft",
+          "2": "Calculated",
+          "3": "Approved",
+          "4": "Paid"
+        },
+        "salaryPaymentStatus": {
+          "1": "Draft",
+          "2": "Paid"
+        },
+        "vacationPayStatus": {
+          "1": "Pending",
+          "2": "Paid"
+        },
+        "applicationStatus": {
+          "PendingApproval": "Pending",
+          "ConvertedToOrder": "Converted to order"
+        }
+      },
+      "forms": {
+        "selectPlaceholder": "Select…",
+        "fieldRequired": "The “{field}” field is required.",
+        "applicationKinds": {
+          "JobApplication": "Job application",
+          "ChangeOfPosition": "Change of position",
+          "VacationCompensation": "Vacation compensation",
+          "UnpaidLeave": "Unpaid leave",
+          "Vacation": "Annual leave",
+          "EducationLeave": "Study leave",
+          "EmploymentStatusChange": "Employment type change",
+          "VacationReturn": "Recall from vacation"
+        },
+        "orderKinds": {
+          "Employment": "Employment",
+          "ChangeOfPosition": "Change of position",
+          "UnexcusedAbsence": "Unexcused absence",
+          "Warning": "Warning / reprimand",
+          "VacationCompensation": "Vacation compensation",
+          "UnpaidLeave": "Unpaid leave",
+          "Vacation": "Annual leave",
+          "EducationLeave": "Study leave",
+          "Reprimand": "Reprimand",
+          "SevereReprimand": "Severe reprimand",
+          "Bonus": "Bonus",
+          "WorkOnNonWorkday": "Work on a day off / holiday",
+          "EmploymentStatusChange": "Employment type change",
+          "VacationReturn": "Recall from vacation"
+        },
+        "labels": {
+          "surname": "Last name",
+          "name": "First name",
+          "fathersName": "Father's name",
+          "gender": "Gender",
+          "telephone": "Phone",
+          "homePhone": "Home phone",
+          "address": "Address",
+          "job": "Position",
+          "jobStartDate": "Employment start date",
+          "employee": "Employee",
+          "newJob": "New position",
+          "changeDate": "Change date",
+          "compensationDays": "Number of days to compensate",
+          "notes": "Note",
+          "startDate": "Start date",
+          "endDate": "End date",
+          "daysCount": "Number of days",
+          "reason": "Reason",
+          "newEmploymentType": "New employment type",
+          "orderSupervisor": "Order execution supervisor",
+          "returnDate": "Return-to-work date",
+          "bonusAmount": "Bonus amount (₼)",
+          "salaryMonth": "Salary month",
+          "salaryYear": "Salary year",
+          "absenceDate": "Absence date",
+          "type": "Type",
+          "date": "Date"
+        },
+        "hints": {
+          "vacationEnd": "Fill in only one of the end date or number of days. Holidays are deducted automatically.",
+          "workOnNonWorkdayEnd": "If left blank, only the start day is counted."
+        }
+      },
+      "documents": {
+        "createApplication": {
+          "title": "New application",
+          "kind": "Application type",
+          "pastDateWarning": "⚠️ A past date was selected. Make sure the PayrollRun has not been finalized."
+        },
+        "createOrder": {
+          "title": "New order",
+          "kind": "Order type",
+          "lead": "Only orders issued without an application are created here. Employment, vacation, position and employment type change orders are generated automatically when the corresponding application is approved.",
+          "payrollFinalized": "⚠️ The PayrollRun for {year}/{month} is already finalized (status: {status}). A bonus cannot be added!"
+        },
+        "detail": {
+          "application": "Application",
+          "order": "Order",
+          "title": "{kind} · {type}",
+          "titleWithNumber": "{kind} No. {number} · {type}",
+          "back": "← Back",
+          "noData": "No additional information.",
+          "relatedDocument": "Related document",
+          "related": {
+            "orderNumber": "Order No. {number}",
+            "applicationNumber": "Application No. {number}",
+            "application": "Related application"
+          },
+          "convertedNotice": "The application was converted to an order.",
+          "deleteConfirm": "Delete {what} No. {number}?",
+          "deleteConfirmNoNumber": "Delete {what}?",
+          "deleting": "Deleting…",
+          "delete": "Delete",
+          "preparing": "Preparing…",
+          "converting": "Converting…",
+          "convert": "Convert to order",
+          "downloadPdf": "Download document (PDF)",
+          "candidate": "Candidate",
+          "percentValue": "{value}%",
+          "daysCount": "{count, plural, one {# day} other {# days}}",
+          "laborCase": {
+            "withArticle": "Labor Code, article {article} · clause {clause}",
+            "withoutArticle": "Labor Code · clause {clause}"
+          },
+          "fields": {
+            "employee": "Employee",
+            "currentJob": "Current position",
+            "newJob": "New position",
+            "job": "Position",
+            "jobApplication": "Job application",
+            "laborCodeCase": "Fixed-term contract basis",
+            "orderExecutionSupervisor": "Order execution supervisor",
+            "startDate": "Start date",
+            "endDate": "End date",
+            "setDate": "Date",
+            "returnDate": "Return-to-work date",
+            "returnToWorkDate": "First day back at work",
+            "unusedDaysReturned": "Days returned to balance",
+            "requestedDays": "Number of days",
+            "totalRequestedDays": "Number of days",
+            "vacationDays": "Vacation days",
+            "compensatedDays": "Compensated days",
+            "workYearStart": "Work year start",
+            "workYearEnd": "Work year end",
+            "notes": "Note",
+            "reason": "Reason",
+            "currentEmploymentType": "Current employment type",
+            "newEmploymentType": "New employment type",
+            "bonusQuantity": "Bonus amount",
+            "salaryMonth": "Salary month",
+            "salaryYear": "Salary year",
+            "district": "District / court",
+            "judgementNo": "Decision No.",
+            "judgementDate": "Decision date",
+            "percentageSalary": "Deduction percentage",
+            "stateFee": "State fee",
+            "creditor": "Creditor (recipient)",
+            "debt": "Debt",
+            "totalPaid": "Amount paid",
+            "remainingDebt": "Remaining debt",
+            "disciplinaryType": "Disciplinary type",
+            "name": "First name",
+            "surname": "Last name",
+            "fathersName": "Father's name",
+            "gender": "Gender",
+            "telephone": "Phone",
+            "homeTelephoneNumber": "Home phone",
+            "address": "Address",
+            "createdBy": "Created by",
+            "createdAt": "Created at",
+            "updatedAt": "Last updated"
+          }
+        },
+        "signed": {
+          "title": "Signed document",
+          "note": "Download the document as a PDF, print and sign it, then upload the scanned copy here.",
+          "upload": "+ Upload signed document",
+          "uploading": "Uploading…",
+          "empty": "No signed document has been uploaded yet.",
+          "view": "View",
+          "download": "Download",
+          "delete": "Delete",
+          "deleteConfirm": "Delete “{name}”?",
+          "popupBlocked": "The browser blocked the new tab. Allow pop-ups or use the “Download” button.",
+          "tooLarge": "The file size cannot exceed 20 MB."
+        },
+        "convertJobApplication": {
+          "title": "{name} — employment order",
+          "contractStart": "Contract start",
+          "contractEnd": "Contract end",
+          "basis": "Fixed-term contract basis",
+          "basisHint": "The relevant article and clause of the Labor Code of the Republic of Azerbaijan must be selected.",
+          "caseRequired": "A fixed-term contract basis must be selected.",
+          "submit": "Convert to order"
+        },
+        "laborCase": {
+          "placeholder": "Select an article and clause…",
+          "searchPlaceholder": "Search by clause…",
+          "noResults": "No results found",
+          "article": "Article {code}",
+          "shortArticle": "art. {code}"
+        }
+      },
+      "employees": {
+        "experience": "{years, plural, one {# year} other {# years}}, {months, plural, one {# month} other {# months}}, {days, plural, one {# day} other {# days}}",
+        "list": {
+          "title": "Employees",
+          "lead": "Employee list with position and salary details.",
+          "searchPlaceholder": "Search by first name, last name or father's name…",
+          "clearFilters": "Clear filters",
+          "clearFiltersCount": "Clear filters ({count})",
+          "add": "+ New employee",
+          "filtersAria": "Filters",
+          "sortAria": "Sort",
+          "columns": {
+            "no": "No.",
+            "employee": "Employee",
+            "job": "Position",
+            "fin": "FIN",
+            "phone": "Phone",
+            "employmentType": "Employment type",
+            "startWork": "Employment start",
+            "status": "Status"
+          },
+          "sort": {
+            "registerAsc": "Timesheet No. ↑",
+            "registerDesc": "Timesheet No. ↓",
+            "surnameAsc": "Last name A→Z",
+            "surnameDesc": "Last name Z→A",
+            "newest": "Newest hire",
+            "oldest": "Oldest hire"
+          },
+          "emptyNotFoundTitle": "No results found",
+          "emptyFilterHint": "Change the search or filters.",
+          "emptyTitle": "No employees yet",
+          "emptyHint": "Use the “+ New employee” button to add the first employee.",
+          "open": "Open",
+          "deleteConfirm": "Delete {name}?",
+          "tenureYears": "{count, plural, one {# year} other {# years}}",
+          "tenureMonths": "{count, plural, one {# month} other {# months}}",
+          "tenureLessThanMonth": "Less than a month",
+          "loadFailedTitle": "Could not load data",
+          "createTitle": "New employee",
+          "jobRequired": "A position must be selected."
+        },
+        "detail": {
+          "title": "Employee profile",
+          "lead": "Personal information, work schedule, previous employment and education.",
+          "back": "← Back to employees",
+          "errorTitle": "Could not load employee",
+          "jobNotAssigned": "No position assigned",
+          "registerNumber": "Timesheet No. {number}",
+          "startedAt": "Employment start",
+          "inThisOrganization": "At this organization",
+          "employmentType": "Employment type",
+          "tabs": {
+            "info": "Details",
+            "schedule": "Work schedule",
+            "work": "Employment history",
+            "education": "Education",
+            "vacation": "Vacation balance",
+            "documents": "Applications and orders",
+            "payments": "Salary payments"
+          }
+        },
+        "fields": {
+          "surname": "Last name",
+          "name": "First name",
+          "fathersName": "Father's name",
+          "gender": "Gender",
+          "birthDate": "Date of birth",
+          "nationality": "Nationality",
+          "finCode": "FIN code",
+          "idCardNumber": "ID card number",
+          "socialSecurityNumber": "Social security number (SSN)",
+          "maritalStatus": "Marital status",
+          "numberOfChildren": "Number of children",
+          "childrenUnder14Count": "Number of children under 14",
+          "militaryService": "Military service",
+          "education": "Education",
+          "veteran": "Veteran",
+          "disability": "Disability",
+          "karabakhWorker": "Works in Karabakh and liberated territories",
+          "singleParent": "Single parent",
+          "disabledChild": "Has a child with a disability",
+          "phoneNumber": "Mobile phone",
+          "homePhoneNumber": "Home phone",
+          "email": "Email",
+          "registeredAddress": "Registered address",
+          "currentAddress": "Actual address",
+          "job": "Position",
+          "startWorkDate": "Employment start date",
+          "employmentType": "Employment type",
+          "workingDays": "Work week",
+          "vacationDays": "Annual base leave (days)",
+          "status": "Status",
+          "contractNumber": "Employment contract number",
+          "baseSalary": "Base salary (₼)",
+          "salaryBank": "Salary bank",
+          "bankAccount": "Bank account"
+        },
+        "sections": {
+          "personal": "Personal information",
+          "family": "Family and social status",
+          "contact": "Contact",
+          "work": "Work information",
+          "bank": "Contract and bank",
+          "jobChangeNote": "Position changes are made through the corresponding application and order."
+        },
+        "info": {
+          "gender": "Gender",
+          "birthDate": "Date of birth",
+          "nationality": "Nationality",
+          "finCode": "FIN code",
+          "idCardNumber": "ID card",
+          "ssn": "SSN",
+          "maritalStatus": "Marital status",
+          "numberOfChildren": "Number of children",
+          "childrenUnder14Count": "Children under 14",
+          "militaryService": "Military service",
+          "education": "Education",
+          "veteran": "Veteran",
+          "disability": "Disability",
+          "karabakhWorker": "Karabakh and liberated territories",
+          "singleParent": "Single parent",
+          "disabledChild": "Has a child with a disability",
+          "phoneNumber": "Mobile phone",
+          "homePhoneNumber": "Home phone",
+          "email": "Email",
+          "registeredAddress": "Registered address",
+          "currentAddress": "Actual address",
+          "job": "Position",
+          "employmentType": "Employment type",
+          "workingDays": "Work week",
+          "annualVacation": "Annual base leave",
+          "totalExperience": "Total work experience",
+          "organizationExperience": "Tenure at this organization",
+          "contractNumber": "Employment contract No.",
+          "baseSalary": "Base salary",
+          "salaryBank": "Salary bank",
+          "bankAccount": "Bank account",
+          "createdBy": "Created by",
+          "daysCount": "{count, plural, one {# day} other {# days}}"
+        },
+        "schedule": {
+          "title": "Weekly work schedule",
+          "note": "Set the working hours for each day and turn off rest days. A new schedule takes effect on the day it is saved, and the timesheet is calculated according to the employee's schedule",
+          "currentScheduleFrom": " (current schedule from {date}).",
+          "presetsLabel": "Preset",
+          "presets": {
+            "fiveDays": "5 days · 8 hours",
+            "sixDays": "6 days · 8 hours",
+            "partTime": "Part-time · 4 hours"
+          },
+          "days": {
+            "monday": "Monday",
+            "tuesday": "Tuesday",
+            "wednesday": "Wednesday",
+            "thursday": "Thursday",
+            "friday": "Friday",
+            "saturday": "Saturday",
+            "sunday": "Sunday"
+          },
+          "workDay": "Work day",
+          "restDay": "Rest",
+          "dayHoursAria": "{day} working hours",
+          "hoursUnit": "hours",
+          "workDaysStat": "Work days",
+          "weeklyHoursStat": "Weekly hours",
+          "saved": "Schedule saved ✓",
+          "save": "Save schedule"
+        },
+        "vacation": {
+          "title": "Vacation balance",
+          "recalculate": "Recalculate",
+          "recalculating": "Calculating…",
+          "recalculated": "✓ Balance recalculated",
+          "emptyTitle": "No vacation balance",
+          "emptyText": "No vacation balance has been created for the employee yet.",
+          "summaryTitle": "Total across all years",
+          "workYears": "{count, plural, one {# work year} other {# work years}}",
+          "totals": {
+            "entitled": "Total entitlement",
+            "used": "Used",
+            "compensated": "Compensated",
+            "remaining": "Remaining"
+          },
+          "byYears": "By work year ({count, plural, one {# year} other {# years}})",
+          "columns": {
+            "workYear": "Work year",
+            "base": "Base",
+            "experience": "Tenure",
+            "karabakh": "Karabakh",
+            "child": "Child",
+            "disabled": "Disability",
+            "yearTotal": "Year total",
+            "used": "Used",
+            "comp": "Comp.",
+            "remaining": "Remaining"
+          },
+          "note": "The employee's vacation balance is calculated based on the anniversary of the start date. Unused days carry over to the next year. A green dot indicates the current work year."
+        },
+        "workHistory": {
+          "title": "Previous employment",
+          "add": "+ Add workplace",
+          "note": "The employee's workplaces before this organization. The periods entered here are included in the total work experience calculation.",
+          "emptyTitle": "No previous employment recorded",
+          "emptyText": "Add the employee's previous workplaces so tenure is calculated correctly.",
+          "ongoing": "ongoing",
+          "deleteConfirm": "Delete the {name} record?",
+          "modalTitle": "Previous workplace",
+          "company": "Organization",
+          "position": "Position",
+          "startDate": "Start date",
+          "endDate": "End date",
+          "notes": "Note"
+        },
+        "education": {
+          "title": "Education",
+          "add": "+ Add education",
+          "note": "Educational institutions the employee graduated from or is attending, and diploma details.",
+          "emptyTitle": "No education records",
+          "emptyText": "Add the employee's educational institution and diploma details.",
+          "ongoing": "ongoing",
+          "fallback": "Education",
+          "deleteConfirm": "Delete the {name} record?",
+          "diploma": "Diploma:",
+          "registerNumber": "Registration No.:",
+          "modalTitle": "Education details",
+          "institution": "Educational institution",
+          "level": "Education level",
+          "faculty": "Faculty",
+          "specialty": "Specialty",
+          "startDate": "Start",
+          "endDate": "End",
+          "diplomaNumber": "Diploma series and number",
+          "registerNumberLabel": "Registration number",
+          "institutionRequired": "An educational institution must be selected."
+        },
+        "documents": {
+          "applications": "Applications",
+          "addApplication": "+ New application",
+          "noApplicationsTitle": "No applications",
+          "noApplicationsText": "No applications for this employee have been created yet.",
+          "orders": "Orders",
+          "addOrder": "+ New order",
+          "noOrdersTitle": "No orders",
+          "noOrdersText": "No orders for this employee have been created yet.",
+          "columns": {
+            "no": "No.",
+            "kind": "Type",
+            "date": "Date",
+            "status": "Status"
+          },
+          "pending": "Pending",
+          "converted": "Converted to order",
+          "convertedWithOrder": "Converted to order · No. {number} →",
+          "openOrder": "Open related order"
+        },
+        "payments": {
+          "title": "Salary payments",
+          "note": "All salary payments for {name}: automatic payroll, manual payments and vacation pay.",
+          "payslipTab": "Salary payments (Payslip)",
+          "vacationTab": "Vacation payments",
+          "payslips": {
+            "emptyTitle": "No payslips",
+            "emptyText": "No payroll has been calculated for this employee yet.",
+            "columns": {
+              "period": "Period",
+              "baseSalary": "Base salary",
+              "bonus": "Bonus",
+              "adjustment": "Adjustment",
+              "gross": "Gross",
+              "net": "Net",
+              "employerCost": "Employer cost",
+              "status": "Status",
+              "actions": "Actions"
+            },
+            "paid": "Paid",
+            "pay": "Pay",
+            "payTitle": "Pay salary",
+            "baseSalaryLabel": "Base salary:",
+            "bonusLabel": "Bonus:",
+            "adjustmentLabel": "Adjustment:",
+            "grossLabel": "Gross:",
+            "netLabel": "Net:",
+            "employerCostLabel": "Employer cost:",
+            "paymentMethod": "Payment method",
+            "paying": "Paying…",
+            "paySubmit": "Make payment"
+          },
+          "vacationPays": {
+            "emptyTitle": "No vacation payments",
+            "emptyText": "No vacation order has been issued for the employee, or no vacation payment has been created.",
+            "columns": {
+              "vacationPeriod": "Vacation period",
+              "days": "Days",
+              "avgMonthly": "Monthly average",
+              "avgDaily": "Daily average",
+              "amount": "Amount",
+              "dueDate": "Due date",
+              "status": "Status",
+              "actions": "Actions"
+            },
+            "overdue": "(overdue)",
+            "pay": "Pay",
+            "payTitle": "Pay vacation pay",
+            "vacationLabel": "Vacation:",
+            "daysLabel": "Days:",
+            "avgMonthlyLabel": "Average monthly salary:",
+            "avgDailyLabel": "Daily average:",
+            "dueDateLabel": "Due date:",
+            "amountLabel": "Amount:",
+            "paymentMethod": "Payment method",
+            "paying": "Paying…",
+            "paySubmit": "Make payment"
+          },
+          "salaryPayments": {
+            "emptyTitle": "No manual payments",
+            "emptyText": "No individual salary payment has been made to the employee yet.",
+            "columns": {
+              "date": "Date",
+              "period": "Period (Month/Year)",
+              "baseSalary": "Base salary",
+              "bonuses": "Bonuses",
+              "adjustments": "Adjustments",
+              "total": "Total amount",
+              "paymentMethod": "Payment method",
+              "status": "Status"
+            },
+            "monthYear": "{month}/{year}"
+          }
+        }
+      }
+    },
+    "inventory": {
+      "categories": {
+        "Material": "Material",
+        "Equipment": "Equipment",
+        "Service": "Service",
+        "Supply": "Supply",
+        "Other": "Other"
+      },
+      "purchaseStatus": {
+        "0": "Preparing",
+        "1": "Received",
+        "2": "Cancelled",
+        "unknown": "Unknown"
+      },
+      "recordStatus": {
+        "active": "Active",
+        "inactive": "Inactive"
+      },
+      "fields": {
+        "material": "Material",
+        "nomenclature": "Nomenclature",
+        "invoice": "Invoice",
+        "document": "Document",
+        "total": "Total",
+        "currentStock": "Current stock",
+        "unit": "Unit of measure",
+        "category": "Category",
+        "minStock": "Min. stock",
+        "minStockFull": "Minimum stock",
+        "lastTransaction": "Last transaction",
+        "stock": "Stock",
+        "deficit": "Shortfall",
+        "purchasePrice": "Purchase price",
+        "unitPurchasePrice": "Unit purchase price",
+        "lineTotal": "Line total",
+        "vendor": "Vendor",
+        "lineCount": "Line count",
+        "issueNumber": "Document number",
+        "onHand": "On hand",
+        "description": "Description"
+      },
+      "pages": {
+        "warehouse": {
+          "title": "Warehouse",
+          "badge": "Warehouse",
+          "lead": "Real-time stock of materials. Receipts increase stock, issues decrease it."
+        },
+        "materials": {
+          "title": "Materials",
+          "badge": "Nomenclature",
+          "lead": "Nomenclature registry of the goods and services used in the warehouse. Each material has a unique code, category and unit of measure."
+        },
+        "receipts": {
+          "title": "Receipts",
+          "badge": "Receipt",
+          "lead": "Goods entering the warehouse. Items are purchased and received in the purchases under the Payments section — this page only shows the history of those receipts."
+        },
+        "issues": {
+          "title": "Issues",
+          "badge": "Issue",
+          "lead": "Issue documents and the warehouse journal. Stock decreases as soon as the document is created."
+        },
+        "issueDetail": {
+          "title": "Issue document",
+          "back": "← Back to issues",
+          "lead": "Document, lines and the nomenclature items issued."
+        },
+        "nomenclatureDetail": {
+          "title": "Nomenclature details",
+          "back": "← Back to materials",
+          "lead": "Material details and previous purchase prices."
+        }
+      },
+      "actions": {
+        "newIssue": "+ New issue",
+        "newMaterial": "+ New material",
+        "addNomenclature": "+ Add nomenclature",
+        "record": "Record",
+        "recording": "Recording…",
+        "recordIssue": "Record issue",
+        "details": "Details"
+      },
+      "movement": {
+        "typeReceipt": "Receipt",
+        "typeIssue": "Issue",
+        "totalEntries": "total entries",
+        "thisMonth": "This month",
+        "materialKinds": "{count, plural, one {# material type} other {# material types}}",
+        "totalAmount": "Total amount",
+        "materialKindLabel": "Material type",
+        "distinctIssued": "distinct materials issued",
+        "searchReceipt": "Search (code, material, invoice, note…)",
+        "searchIssue": "Search (code, material, category, note…)",
+        "receiptsTitle": "Receipts",
+        "issuesTitle": "Issues",
+        "visibleCount": "{count, plural, one {# record} other {# records}}",
+        "emptyReceipts": "No receipts yet — purchases are received in the Payments section.",
+        "emptyIssues": "No issues yet.",
+        "viewInvoice": "View invoice",
+        "viewDocument": "View document",
+        "noMaterials": "No materials",
+        "newIssue": "New issue",
+        "materialRequired": "A material must be selected.",
+        "quantityPositive": "Quantity must be greater than 0.",
+        "issueRecorded": "Issue recorded."
+      },
+      "warehouse": {
+        "segmentsLabel": "Section",
+        "stockTab": "Stock",
+        "lowTab": "Low stock",
+        "inStock": "In stock",
+        "inStockCaption": "materials in stock",
+        "low": "Low",
+        "lowCaption": "below minimum stock",
+        "out": "Out of stock",
+        "outCaption": "stock is zero",
+        "searchPlaceholder": "Search (code, name…)",
+        "stockTitle": "Warehouse stock",
+        "materialCount": "{count, plural, one {# material} other {# materials}}",
+        "notFoundTitle": "No material found",
+        "notFoundSearch": "No material matches this search.",
+        "notFoundEmpty": "No materials have been added yet.",
+        "lowTitle": "Below minimum stock",
+        "allSufficientTitle": "All stock levels are sufficient",
+        "allSufficientText": "No material is below its minimum stock level.",
+        "stockStatus": {
+          "ok": "Sufficient",
+          "low": "Low",
+          "out": "Out of stock",
+          "none": "Not set"
+        }
+      },
+      "materials": {
+        "searchPlaceholder": "Search (code, name…)",
+        "registerTitle": "Material registry",
+        "count": "{count, plural, one {# record} other {# records}}",
+        "noResults": "No results found.",
+        "purchaseHistory": "Purchase history",
+        "deleteConfirm": "Delete “{name}”?",
+        "historyTitle": "{name} — purchase history",
+        "historyEmpty": "No purchase records for this material.",
+        "viewInvoice": "View invoice",
+        "formNew": "New material",
+        "formEdit": "Edit material",
+        "minStockNegative": "Minimum stock level cannot be negative."
+      },
+      "nomenclature": {
+        "errorDenied": "You do not have permission to view this data.",
+        "errorNotFound": "Nomenclature not found.",
+        "loadFailed": "Failed to load data",
+        "backToList": "Back to materials",
+        "loading": "Loading data…",
+        "generalInfo": "General information",
+        "lastPurchasePrice": "Last purchase price",
+        "vendorUnknown": "Vendor unknown",
+        "noAcceptedPurchase": "No accepted purchase records.",
+        "previousPrices": "Previous purchase prices",
+        "neverPurchased": "This nomenclature item has not been purchased yet.",
+        "viewPurchase": "View purchase",
+        "issuesTitle": "Issues for this nomenclature item",
+        "noIssues": "No issue records for this nomenclature item yet."
+      },
+      "issues": {
+        "tabsLabel": "Issue sections",
+        "tabDocuments": "Documents",
+        "tabJournal": "Journal",
+        "searchPlaceholder": "Search (document number, note…)",
+        "noResults": "No results found.",
+        "empty": "No issue documents yet — create one with “New issue”.",
+        "rowAria": "Open details for document {number}",
+        "pagination": "Total {count} documents — page {page}/{pages}",
+        "newDocument": "New issue document",
+        "issueDate": "Issue date",
+        "dateRequired": "Enter the issue date.",
+        "linesRequired": "Add at least one nomenclature item.",
+        "invalidLines": "Select a nomenclature item and a positive quantity in each line.",
+        "insufficientStock": "Not enough stock for “{name}”. Available: {count}.",
+        "nomenclatureFallback": "Nomenclature",
+        "linesAria": "Issue lines",
+        "linesTitle": "Issue lines",
+        "linesHint": "Select nomenclature items in bulk and enter the quantity and note. Stock is deducted as soon as the document is created.",
+        "loadingNomenclatures": "Loading nomenclature…",
+        "lineActionsAria": "Line actions",
+        "quantityAria": "{name} quantity",
+        "noteAria": "{name} note",
+        "removeAria": "Delete the {name} line",
+        "emptyLines": "No nomenclature items have been added to the issue — select them with the “Add nomenclature” button.",
+        "bulkTitle": "Add issue lines in bulk"
+      },
+      "issueDetail": {
+        "loadFailed": "Failed to load issue document",
+        "errorDenied": "You do not have permission to view this document.",
+        "errorNotFound": "Issue document not found.",
+        "statusPrefix": "Failed to load data",
+        "backToList": "Back to list",
+        "loading": "Loading issue document…",
+        "generalInfo": "General information",
+        "status": "Status",
+        "registered": "Registered",
+        "linesTitle": "Issue lines",
+        "noLines": "No line data for this document."
+      }
+    },
+    "reports": {
+      "title": "Reports",
+      "lead": "Annual payment schedule for all apartments and garages — paid/unpaid for each month.",
+      "overviewLead": "Income/expense report for the selected month — in a printable format.",
+      "months": {
+        "short": {
+          "1": "Jan",
+          "2": "Feb",
+          "3": "Mar",
+          "4": "Apr",
+          "5": "May",
+          "6": "Jun",
+          "7": "Jul",
+          "8": "Aug",
+          "9": "Sep",
+          "10": "Oct",
+          "11": "Nov",
+          "12": "Dec"
+        },
+        "long": {
+          "1": "January",
+          "2": "February",
+          "3": "March",
+          "4": "April",
+          "5": "May",
+          "6": "June",
+          "7": "July",
+          "8": "August",
+          "9": "September",
+          "10": "October",
+          "11": "November",
+          "12": "December"
+        }
+      },
+      "chart": {
+        "tableTitle": "Annual payment schedule",
+        "propertyCount": "{count, plural, one {# property} other {# properties}}",
+        "exportExcel": "Export to Excel",
+        "exporting": "Loading…",
+        "propertyTypeAria": "Property type",
+        "apartmentsTab": "Apartments",
+        "garagesTab": "Garages",
+        "searchPlaceholder": "Search (apartment, building, garage…)",
+        "clearFilters": "Clear filters ({count})",
+        "filterBuilding": "Building",
+        "filterProperty": "Property",
+        "filterDebt": "Debt",
+        "debtWith": "Has debt",
+        "debtClear": "No debt",
+        "emptyTitle": "No properties found",
+        "emptyText": "No apartment or garage matches this search/filter.",
+        "apartmentRow": "Apartment {number}",
+        "garageRow": "Garage {number}",
+        "tooltipNoCharge": "No charge has been created for this month",
+        "tooltipStatus": "Status: {status}",
+        "tooltipMonthlyFee": "Monthly fee: {amount}",
+        "tooltipPaid": "Paid: {amount}",
+        "tooltipRemaining": "Outstanding debt: {amount}",
+        "chargeStatus": {
+          "0": "Unpaid",
+          "1": "Partially paid",
+          "2": "Paid"
+        }
+      },
+      "summary": {
+        "prevMonth": "Previous month",
+        "nextMonth": "Next month",
+        "officialBalance": "Official balance:",
+        "print": "Print",
+        "pdfPreparing": "Preparing PDF…",
+        "downloadPdf": "Download PDF",
+        "reportTitle": "{month} report ({year})",
+        "incomeBand": "Report on monthly income (in manat)",
+        "expenseBand": "Report on monthly expenses (in manat)",
+        "summaryBand": "Summary report (in manat)",
+        "columns": {
+          "collected": "Actual collections this month",
+          "otherIncome": "Other income",
+          "previousBalance": "Previous balance",
+          "monthlyIncome": "Total income this month",
+          "category": "Category",
+          "description": "Description",
+          "amount": "Amount",
+          "currentMonthlyIncome": "Current monthly income",
+          "monthlyBalance": "Total monthly balance",
+          "totalMonthlyExpense": "Total monthly expense",
+          "finalBalance": "Final balance"
+        },
+        "emptyExpenses": "No expenses have been recorded for this month.",
+        "totalExpense": "Total expense",
+        "preparedOn": "Prepared on: {date}",
+        "officialBalanceAll": "Official balance (all time):"
+      }
+    },
+    "sharedDebts": {
+      "columns": {
+        "service": "Service",
+        "period": "Period",
+        "dueDate": "Due date",
+        "amount": "Amount",
+        "paid": "Paid",
+        "outstanding": "Outstanding",
+        "status": "Status"
+      },
+      "serviceCharge": "Service charge",
+      "overdue": "overdue",
+      "overdueBadge": "Overdue",
+      "status": {
+        "Unpaid": "Unpaid",
+        "PartiallyPaid": "Partially paid",
+        "Paid": "Paid",
+        "Cancelled": "Cancelled"
+      },
+      "summary": {
+        "overdueLabel": "Overdue",
+        "openCount": "{count, plural, one {# unpaid charge} other {# unpaid charges}}",
+        "overdueCount": "{count, plural, one {# debt past its due date} other {# debts past their due date}}",
+        "allPeriods": "Across all periods"
+      }
+    },
+    "transactions": {
+      "title": "Transactions",
+      "badge": "Automatic journal",
+      "lead": "Resident payments are recorded automatically as income entries, while a cancelled payment creates a reversal entry.",
+      "note": "Entries created from resident/vendor payments are automatic and can't be deleted — when a payment is cancelled, the original entry isn't deleted; an offsetting (reversal) entry is added instead. Direct expenses and income that aren't tied to a vendor/contract are added from the Enter expenses / Additional income sections.",
+      "summary": {
+        "income": "Inflow",
+        "expense": "Expense",
+        "net": "Net",
+        "count": "{count, plural, one {# transaction} other {# transactions}}",
+        "periodAll": "All time",
+        "periodFromBeginning": "from the beginning",
+        "periodUntilToday": "through today",
+        "periodRange": "{from} – {to}"
+      },
+      "quickRange": {
+        "currentMonth": "This month",
+        "previousMonth": "Last month",
+        "currentYear": "This year",
+        "all": "All"
+      },
+      "filters": {
+        "startDate": "Start",
+        "endDate": "End",
+        "search": "Search",
+        "searchPlaceholder": "By category or note…",
+        "kindAria": "Transaction type",
+        "category": "Category",
+        "kind": {
+          "all": "All",
+          "income": "Income",
+          "expense": "Expense"
+        }
+      },
+      "table": {
+        "title": "Transactions",
+        "clearCategory": "Clear category filter ({count})",
+        "count": "{count, plural, one {# entry} other {# entries}}",
+        "emptyTitle": "No transactions in this range",
+        "emptyText": "Widen the date range or clear the search.",
+        "openDocument": "View related document",
+        "columns": {
+          "date": "Date",
+          "kind": "Type",
+          "category": "Category",
+          "note": "Note",
+          "amount": "Amount (₼)",
+          "creator": "Created by"
+        },
+        "monthMeta": "{count, plural, one {# transaction} other {# transactions}} · Inflow {income} · Expense {expense}",
+        "monthNet": "Net {amount}"
+      },
+      "direction": {
+        "Income": "Income",
+        "Expense": "Expense"
+      },
+      "method": {
+        "Cash": "Cash",
+        "BankTransfer": "Bank transfer",
+        "Card": "Card"
+      },
+      "paymentStatus": {
+        "Pending": "Pending",
+        "Completed": "Completed"
+      },
+      "purchaseStatus": {
+        "0": "Preparing",
+        "1": "Accepted",
+        "2": "Cancelled"
+      },
+      "purchaseStatusUnknown": "Unknown",
+      "modal": {
+        "titlePurchase": "Purchase invoice",
+        "titleVendorPayment": "Vendor payment",
+        "titleResidentPayment": "Resident payment",
+        "titleTransaction": "Transaction document",
+        "transactionHeading": "Transaction details",
+        "date": "Date",
+        "kind": "Type",
+        "category": "Category",
+        "amount": "Amount",
+        "description": "Description",
+        "loading": "Loading related document…",
+        "purchaseHeading": "Purchase invoice {number}",
+        "preparingPdf": "Preparing PDF…",
+        "downloadPdf": "Download PDF",
+        "purchaseDetails": "Purchase details",
+        "vendor": "Vendor",
+        "vendorFallback": "Vendor",
+        "status": "Status",
+        "total": "Total",
+        "note": "Note",
+        "purchaseColumns": {
+          "nomenclature": "Item",
+          "quantity": "Quantity",
+          "unitPrice": "Unit price",
+          "amount": "Amount"
+        },
+        "nomenclatureFallback": "Item",
+        "paymentHeading": "Payment details",
+        "openingReceipt": "Opening receipt…",
+        "viewReceipt": "View receipt",
+        "receiptNumber": "Receipt no.",
+        "payer": "Payer",
+        "property": "Related property",
+        "generalPayment": "General payment",
+        "paymentDate": "Date",
+        "paymentMethod": "Payment method",
+        "allocationColumns": {
+          "property": "Property",
+          "period": "Period",
+          "charge": "Charge",
+          "paid": "Paid"
+        },
+        "monthlyFee": "Monthly fee"
+      }
+    },
+    "vendors": {
+      "title": "Vendors",
+      "lead": "Goods and service vendors we have contracts with, and what we owe them. Service debts under a contract are created automatically, while goods debts come from invoices.",
+      "badge": "Procurement",
+      "segments": {
+        "label": "Section",
+        "vendors": "Vendors",
+        "debts": "Debts"
+      },
+      "type": {
+        "LegalEntity": "Legal entity",
+        "Individual": "Individual",
+        "SoleProprietor": "Sole proprietor"
+      },
+      "list": {
+        "searchPlaceholder": "Search (name, TIN, director, email…)",
+        "newVendor": "+ New vendor",
+        "registry": "Vendor registry",
+        "count": "{count} records",
+        "columns": {
+          "vendor": "Vendor",
+          "contact": "Contact",
+          "voen": "TIN",
+          "status": "Status"
+        },
+        "noResults": "No results found.",
+        "active": "Active",
+        "suspended": "Suspended",
+        "edit": "Edit",
+        "suspend": "Suspend",
+        "activate": "Activate",
+        "delete": "Delete",
+        "confirmDelete": "Delete {name}? This action cannot be undone."
+      },
+      "debts": {
+        "eyebrow": "VENDORS · FINANCE",
+        "title": "Vendor debts",
+        "lead": "Open service charges, overdue items and payments made to vendors.",
+        "summaryAria": "Vendor debt summary",
+        "openLabel": "Open debt",
+        "paidLabel": "Paid",
+        "filterAria": "Vendor debt search and filters",
+        "filterTitle": "Debt list",
+        "visibleCount": "Showing {count} charges",
+        "searchPlaceholder": "Search by vendor, service or period",
+        "scopeAria": "Debt scope",
+        "scopeOpen": "Open debts",
+        "scopeAll": "All",
+        "emptyOpenTitle": "No open debts",
+        "emptyOpenText": "All debts have been paid or cancelled.",
+        "emptyNoneTitle": "No matching debts found",
+        "emptyNoneText": "Change the search or select another filter.",
+        "loadingList": "Loading debts",
+        "groupAria": "{name} debts",
+        "chargesCount": "{count, plural, one {# charge} other {# charges}}",
+        "totalRemaining": "Total outstanding",
+        "note": "Service charges (technical inspection, insurance, etc.) are created automatically on the 1st of each month. Payments appear as expenses in the transactions journal.",
+        "pay": "Pay",
+        "allocations": "Allocation",
+        "confirmCancel": "Cancel the «{description}» debt?",
+        "vendorFallback": "Vendor",
+        "allocation": {
+          "title": "Payment allocation",
+          "chargeInfo": "Charge info",
+          "vendor": "Vendor",
+          "serviceAndPeriod": "Service and period",
+          "chargeAmount": "Charge amount",
+          "outstanding": "Outstanding debt",
+          "payments": "Payments",
+          "loadingPayments": "Loading payment details…",
+          "noPayments": "No payments have been applied to this debt yet.",
+          "paymentDate": "Payment date",
+          "amount": "Amount",
+          "source": "Source",
+          "executedBy": "Executed by",
+          "fromAdvance": "From advance",
+          "direct": "Direct payment"
+        }
+      },
+      "form": {
+        "editTitle": "Edit vendor",
+        "createTitle": "New vendor",
+        "name": "Name",
+        "type": "Type",
+        "voen": "TIN",
+        "director": "Director / representative",
+        "phone": "Phone",
+        "email": "Email",
+        "address": "Address",
+        "note": "Note",
+        "save": "Save",
+        "create": "Create"
+      },
+      "detail": {
+        "title": "Vendor",
+        "lead": "Vendor contact details, debts and payment history.",
+        "notFound": "Vendor not found.",
+        "back": "← Back to vendors",
+        "voen": "TIN: {value}",
+        "executedBy": "Transaction executed by",
+        "pay": "Make payment",
+        "active": "Active",
+        "suspended": "Suspended",
+        "openDebt": "Open debt",
+        "overdue": "Overdue",
+        "lastPayment": "Last payment",
+        "debtsTitle": "Debts",
+        "noDebts": "No debts have been created yet.",
+        "columns": {
+          "description": "Description",
+          "period": "Period",
+          "amount": "Amount (₼)",
+          "paid": "Paid (₼)",
+          "outstanding": "Outstanding (₼)",
+          "status": "Status"
+        },
+        "overdueNote": "Due date {date} — overdue",
+        "payRow": "Pay",
+        "cancel": "Cancel",
+        "confirmCancel": "Cancel the «{description}» debt?"
+      },
+      "payModal": {
+        "title": "Payment to vendor",
+        "remaining": "outstanding debt",
+        "totalOpen": "Total open debt",
+        "autoApply": "— the payment will be applied automatically to open debts, oldest first.",
+        "amountLabel": "Amount (₼)",
+        "positiveAmount": "The payment amount must be positive.",
+        "submit": "Pay",
+        "submitting": "Processing payment…"
+      }
+    }
+  }
+}

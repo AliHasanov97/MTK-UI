@@ -1,0 +1,145 @@
+{
+  "panel": {
+    "customers": {
+      "title": "Customers",
+      "lead": "External parties who pay us. Unlike vendors, customers owe us money.",
+      "badge": "Revenue",
+      "segments": {
+        "label": "Section",
+        "customers": "Customers",
+        "debts": "Debts"
+      },
+      "type": {
+        "LegalEntity": "Legal entity",
+        "Individual": "Individual",
+        "SoleProprietor": "Sole proprietor"
+      },
+      "list": {
+        "searchPlaceholder": "Search (name, Tax ID, director, email…)",
+        "newCustomer": "+ New customer",
+        "registry": "Customer registry",
+        "count": "{count} records",
+        "columns": {
+          "customer": "Customer",
+          "contact": "Contact",
+          "voen": "Tax ID",
+          "status": "Status"
+        },
+        "noResults": "No results found.",
+        "active": "Active",
+        "suspended": "Suspended",
+        "edit": "Edit",
+        "suspend": "Suspend",
+        "activate": "Activate",
+        "delete": "Delete",
+        "confirmDelete": "Delete {name}? This action cannot be undone."
+      },
+      "debts": {
+        "summaryAria": "Customer debt summary",
+        "openLabel": "Expected receipts",
+        "paidLabel": "Received",
+        "searchPlaceholder": "Search by customer, service or period",
+        "scopeAria": "Debt scope",
+        "scopeOpen": "Open debts",
+        "scopeAll": "All",
+        "writeCharge": "+ Write charge",
+        "emptyOpenTitle": "No open debts",
+        "emptyNoneTitle": "No matching debts",
+        "emptyText": "Customer charges are created automatically on the 1st of each month under the contract; you can also add them manually with “Write charge”.",
+        "groupAria": "{name} debts",
+        "chargesCount": "{count, plural, one {# charge} other {# charges}}",
+        "totalRemaining": "Total outstanding",
+        "receivePayment": "Receive payment",
+        "note": "Customer payments appear as revenue in the transactions journal. Any amount paid above the debt remains as an advance and is applied automatically to the next charge.",
+        "confirmCancel": "Cancel the “{description}” charge?",
+        "customerFallback": "Customer"
+      },
+      "form": {
+        "editTitle": "Edit customer",
+        "createTitle": "New customer",
+        "name": "Name",
+        "type": "Type",
+        "voen": "Tax ID",
+        "director": "Director / representative",
+        "phone": "Phone",
+        "email": "Email",
+        "address": "Address",
+        "note": "Note",
+        "save": "Save",
+        "create": "Create"
+      },
+      "chargeModal": {
+        "title": "Write a charge to customer",
+        "customer": "Customer",
+        "selectRequired": "Select a customer.",
+        "positiveAmount": "Amount must be positive.",
+        "loadingCustomers": "Loading customers…",
+        "noActiveCustomers": "No active customers.",
+        "customerPlaceholder": "Select a customer…",
+        "description": "Description",
+        "descriptionPlaceholder": "e.g. Additional service fee",
+        "amountLabel": "Amount (₼)",
+        "dueDate": "Due date",
+        "submit": "Write"
+      },
+      "receiveModal": {
+        "title": "Payment from customer",
+        "remaining": "outstanding balance",
+        "amountLabel": "Amount (₼)",
+        "positiveAmount": "Payment amount must be positive.",
+        "method": "Payment method",
+        "methods": {
+          "Cash": "Cash",
+          "BankTransfer": "Bank transfer",
+          "Card": "Card"
+        },
+        "notes": "Note",
+        "hint": "Payments are applied starting with the oldest debt; any excess remains as an advance.",
+        "submit": "Receive"
+      },
+      "detail": {
+        "title": "Customer",
+        "lead": "The customer's contact details, contracts, debts and payment history.",
+        "notFound": "Customer not found.",
+        "back": "← Back to customers",
+        "voen": "Tax ID: {value}",
+        "executedBy": "Performed by",
+        "writeCharge": "+ Write charge",
+        "receivePayment": "Receive payment",
+        "active": "Active",
+        "suspended": "Suspended",
+        "openDebt": "Open debt",
+        "advance": "Advance",
+        "overdue": "Overdue",
+        "lastPayment": "Last payment",
+        "contractsTitle": "Contracts",
+        "noContracts": "No contracts have been signed with this customer yet.",
+        "contractColumns": {
+          "number": "Number",
+          "term": "Term",
+          "status": "Status"
+        },
+        "debtsTitle": "Debts",
+        "noDebts": "No debts have been created yet.",
+        "debtColumns": {
+          "description": "Description",
+          "period": "Period",
+          "amount": "Amount (₼)",
+          "paid": "Paid (₼)",
+          "outstanding": "Outstanding (₼)",
+          "status": "Status"
+        },
+        "overdueNote": "Due date {date} — overdue",
+        "cancel": "Cancel",
+        "confirmCancel": "Cancel the “{description}” charge?",
+        "paymentsTitle": "Incoming payments",
+        "related": {
+          "debts": "Debts",
+          "payments": "Payments",
+          "advance": "Advance",
+          "contracts": "Contracts"
+        }
+      }
+    }
+  }
+}

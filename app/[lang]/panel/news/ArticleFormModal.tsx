@@ -156,6 +156,7 @@ export function ArticleFormModal({
             <option value="az">{tLang("az")}</option>
             <option value="ru">{tLang("ru")}</option>
             <option value="kk">{tLang("kk")}</option>
+            <option value="en">{tLang("en")}</option>
           </select>
           <span className="ap-sub">{t("languageHint")}</span>
         </div>

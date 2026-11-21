@@ -6,7 +6,7 @@ import { defineRouting } from "next-intl/routing";
  * 3) `i18n/messages.ts` avtomatik yoxlayacaq (tip uyğunsuzluğu = build xətası).
  */
 export const routing = defineRouting({
-  locales: ["az", "ru", "kk"],
+  locales: ["az", "ru", "kk", "en"],
   defaultLocale: "az",
   // Həmişə prefiks: /az/..., /ru/... — panel də daxil.
   localePrefix: "always",

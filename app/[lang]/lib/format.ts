@@ -53,6 +53,7 @@ export function formatMoney(value: number, locale = "az"): string {
   if (locale === "az") return `${azNumber(value, 2, 2)}\u00A0₼`;
   // Qazax dilində `Intl` valyuta simvolunu "AZN" kimi verə bilər — simvol sabitdir.
   if (locale === "kk") return `${formatDecimal(value, "kk", 2, 2)}\u00A0₼`;
+  if (locale === "en") return `${formatDecimal(value, "en", 2, 2)}\u00A0₼`;
 
   const key = `${locale}:money`;
   let formatter = moneyFormatters.get(key);

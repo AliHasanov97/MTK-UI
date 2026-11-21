@@ -48,7 +48,7 @@ export async function pageMetadata({
   const canonical = `/${locale}${suffix}`;
 
   const base = {
-    locale: locale === "ru" ? "ru_RU" : locale === "kk" ? "kk_KZ" : "az_AZ",
+    locale: locale === "ru" ? "ru_RU" : locale === "kk" ? "kk_KZ" : locale === "en" ? "en_US" : "az_AZ",
     siteName: name,
     url: canonical,
     title: fullTitle,
@@ -65,6 +65,7 @@ export async function pageMetadata({
         az: `/az${suffix}`,
         ru: `/ru${suffix}`,
         kk: `/kk${suffix}`,
+        en: `/en${suffix}`,
         "x-default": `/az${suffix}`,
       },
     },

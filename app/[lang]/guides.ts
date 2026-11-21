@@ -1158,12 +1158,392 @@ const kk: Guide[] = [
   },
 ];
 
+const en: Guide[] = [
+  {
+    slug: "buildings",
+    icon: "⌂",
+    title: "Buildings, apartments, and owners",
+    summary: "Register the housing stock: buildings, apartments, garages, and their owners.",
+    panelHref: "/panel/buildings/list",
+    roles: STAFF,
+    sections: [
+      {
+        title: "Adding a new building",
+        steps: [
+          "Open the “Buildings” section in the panel sidebar and stay on the “Buildings” tab.",
+          "Click “+ New building”.",
+          "Fill in the building details and create it.",
+          "Select the new building from the list and manage its apartments from the “Apartments” tab. The building also has a “Scheme” view.",
+        ],
+      },
+      {
+        title: "Adding an owner",
+        steps: [
+          "Go to the “Owners” tab.",
+          "Click “+ New owner” and fill in the details.",
+          "From the owner's page, track their apartments, garages, and debt.",
+        ],
+      },
+      {
+        title: "Adding a garage",
+        steps: ["Go to the “Garages” tab.", "Click “+ New garage”.", "Link the garage to an owner."],
+      },
+    ],
+    tips: [
+      "Add the building first, then the apartment, then the owner — charges are built in that order.",
+      "Ownership history is preserved: when an apartment changes hands, the old record is not deleted.",
+    ],
+    related: ["contracts", "debts"],
+  },
+  {
+    slug: "inventory",
+    icon: "▦",
+    title: "Inventory and warehouse",
+    summary: "Accounting for materials and equipment: warehouse, materials, receipts, and issues.",
+    panelHref: "/panel/inventory/warehouse",
+    roles: STAFF,
+    sections: [
+      {
+        title: "Adding a material",
+        steps: [
+          "Open the “Materials” tab in the “Inventory” section.",
+          "Click “+ New material”.",
+          "Enter the name and unit of measure, then create it.",
+        ],
+      },
+      {
+        title: "Issuing from the warehouse",
+        steps: [
+          "Open the “Issues” tab.",
+          "Click “+ New issue”.",
+          "Select the material and quantity, then confirm.",
+        ],
+      },
+      {
+        title: "Receipts",
+        steps: [
+          "In the “Receipts” tab, track the acceptance of purchased materials.",
+          "Receipts are linked to “Purchases” in the finance section.",
+        ],
+      },
+    ],
+    tips: ["Warehouse stock is calculated automatically from receipts and issues."],
+    related: ["finance"],
+  },
+  {
+    slug: "contracts",
+    icon: "₼",
+    title: "Contracts, customers, and vendors",
+    summary: "Manage service contracts and partners.",
+    panelHref: "/panel/contracts",
+    roles: [ROLES.ADMIN, ROLES.BUILDING_MANAGER, ROLES.ACCOUNTANT],
+    sections: [
+      {
+        title: "Creating a contract",
+        steps: [
+          "Open the “Contracts” tab in the “Operations” section.",
+          "Click “+ New contract”.",
+          "Select the customer and enter the services and period.",
+          "Attach the signed documents on the contract page.",
+        ],
+      },
+      {
+        title: "Customers and vendors",
+        steps: [
+          "In the “Customers” tab, add a customer with “+ New customer”.",
+          "In the “Vendors” tab, add a vendor with “+ New vendor”.",
+          "Each page shows the contract and invoice history.",
+        ],
+      },
+    ],
+    tips: ["Apartment owners can see their own contracts and vendors in the “Contracts” section."],
+    related: ["debts", "finance"],
+  },
+  {
+    slug: "debts",
+    icon: "◎",
+    title: "Invoices and debts",
+    summary: "Generating monthly charges, tracking debt, and allocating payments.",
+    panelHref: "/panel/debts",
+    roles: [ROLES.ADMIN, ROLES.BUILDING_MANAGER, ROLES.ACCOUNTANT],
+    sections: [
+      {
+        title: "Generating monthly charges",
+        steps: [
+          "Open the “Debts” tab.",
+          "Select the billing period.",
+          "Click “Calculate” — charges are generated from the rates.",
+          "Review the result in the list.",
+        ],
+      },
+      {
+        title: "Viewing debt",
+        steps: [
+          "Each charge is shown on its own card: amount, paid portion, and remaining balance.",
+          "Filter or search by owner.",
+        ],
+      },
+    ],
+    tips: ["Partial and advance payments are taken into account; the outstanding amount is shown separately for each charge."],
+    related: ["finance", "transactions"],
+  },
+  {
+    slug: "finance",
+    icon: "₼",
+    title: "Financial operations",
+    summary: "Payments, expenses, extra income, purchases, payroll, and rates.",
+    panelHref: "/panel/finance",
+    roles: [ROLES.ADMIN, ROLES.BUILDING_MANAGER, ROLES.ACCOUNTANT],
+    sections: [
+      {
+        title: "Recording a payment",
+        steps: [
+          "Open the “Payments” section on the “Financial operations” page.",
+          "Select the owner and the charge, then enter the amount.",
+          "Save — the payment goes into the transaction ledger.",
+        ],
+      },
+      {
+        title: "Expenses and extra income",
+        steps: [
+          "Record expenses in the “Expenses” section and attach a receipt if needed.",
+          "Record other income in the “Extra income” section.",
+        ],
+      },
+      {
+        title: "Purchased goods and services (purchases)",
+        steps: [
+          "In the “Purchases” section, click “+ New purchase”.",
+          "Enter the vendor and the invoice lines.",
+        ],
+      },
+      {
+        title: "Rates",
+        steps: [
+          "Create a service rate with “+ New rate”.",
+          "When a rate changes, the next calculation uses the new rate.",
+        ],
+      },
+      {
+        title: "Payroll and vacation",
+        steps: [
+          "Manage employee salary payments in the “Payroll” section.",
+          "Track vacation pay in the “Vacation payments” section.",
+        ],
+      },
+    ],
+    tips: ["Every operation is stored as a traceable record; if something is wrong, create an adjusting entry instead of deleting it."],
+    related: ["transactions", "reports", "hr"],
+  },
+  {
+    slug: "transactions",
+    icon: "⇄",
+    title: "Transactions",
+    summary: "The shared accounting ledger for all income and expenses.",
+    panelHref: "/panel/transactions",
+    roles: [ROLES.ADMIN, ROLES.BUILDING_MANAGER, ROLES.ACCOUNTANT, ROLES.OWNER],
+    sections: [
+      {
+        title: "Viewing transactions",
+        steps: [
+          "Open the “Transactions” section from the sidebar.",
+          "Use the column filters by date, type, or amount.",
+          "Click a row to view the attached documents and receipts.",
+        ],
+      },
+    ],
+    tips: ["Apartment owners see only transactions that belong to them."],
+    related: ["finance", "reports"],
+  },
+  {
+    slug: "reports",
+    icon: "▩",
+    title: "Reports",
+    summary: "Payment schedule and overall financial report.",
+    panelHref: "/panel/reports",
+    roles: [ROLES.ADMIN, ROLES.BUILDING_MANAGER, ROLES.ACCOUNTANT, ROLES.OWNER],
+    sections: [
+      {
+        title: "Payment schedule",
+        steps: [
+          "Open the “Payment schedule” tab in the “Reports” section.",
+          "Select the year; each apartment's monthly payment status is color-coded.",
+          "Click a cell to see detailed information.",
+        ],
+      },
+      {
+        title: "Overview report",
+        steps: [
+          "Open the “Overview report” tab.",
+          "Select a period and review income, expenses, and the balance.",
+          "Export to Excel if needed.",
+        ],
+      },
+    ],
+    tips: ["Apartment owners see their own report."],
+    related: ["transactions", "debts"],
+  },
+  {
+    slug: "appeals",
+    icon: "✳",
+    title: "Appeals",
+    summary: "Registering and tracking resident appeals.",
+    panelHref: "/panel/appeals",
+    roles: [ROLES.ADMIN, ROLES.BUILDING_MANAGER, ROLES.OWNER],
+    sections: [
+      {
+        title: "For residents: sending an appeal",
+        steps: [
+          "Open the “Appeals” section from the sidebar.",
+          "Create a new appeal, enter the subject and description.",
+          "Track its status on the same page.",
+        ],
+      },
+      {
+        title: "For the administration: reviewing an appeal",
+        steps: [
+          "Open the appeals list.",
+          "Select an appeal and update its status.",
+          "Assign a responsible person.",
+        ],
+      },
+    ],
+    tips: ["Describe the problem precisely: building, apartment, and what happened."],
+    related: ["buildings"],
+  },
+  {
+    slug: "hr",
+    icon: "◈",
+    title: "HR: employees, applications, orders, timesheet",
+    summary: "Staff management, HR documents, and working-time tracking.",
+    panelHref: "/panel/hr/employees",
+    roles: STAFF,
+    sections: [
+      {
+        title: "Adding an employee",
+        steps: [
+          "Open the “Employees” tab in the “HR” section.",
+          "Click “+ New employee”.",
+          "Fill in personal, employment, and salary details.",
+          "The employee page has tabs for documents and payments.",
+        ],
+      },
+      {
+        title: "Applications and orders",
+        steps: [
+          "Create an application with “+ New application” in the “Applications” tab.",
+          "Prepare an order with “+ New order” in the “Orders” tab.",
+          "Open the generated document and attach the signed version.",
+        ],
+      },
+      {
+        title: "Timesheet and calendar",
+        steps: [
+          "Record employee attendance in the “Timesheet” tab.",
+          "Check the production calendar in the “Calendar” tab.",
+          "The “Dictionaries” tab stores the lists used in HR documents.",
+        ],
+      },
+    ],
+    tips: ["Payroll and vacation payments are in the “Financial operations” section."],
+    related: ["finance"],
+  },
+  {
+    slug: "users",
+    icon: "◐",
+    title: "Users, roles, and groups",
+    summary: "Control who can see what in the system.",
+    panelHref: "/panel/users",
+    roles: [ROLES.ADMIN],
+    sections: [
+      {
+        title: "Creating a user",
+        steps: [
+          "Open the “Users” tab in the “Identity” section.",
+          "Click “+ New user”.",
+          "Fill in the details and assign the appropriate role.",
+        ],
+      },
+      {
+        title: "Roles and groups",
+        steps: [
+          "Create roles with “+ New role” in the “Roles” tab and groups with “+ New group” in the “Groups” tab.",
+          "Add users to a role or group.",
+        ],
+      },
+    ],
+    tips: ["Give everyone only the role their job requires."],
+    related: ["administration"],
+  },
+  {
+    slug: "administration",
+    icon: "⚙",
+    title: "System administration and audit",
+    summary: "Company profile and audit records of changes.",
+    panelHref: "/panel/administration",
+    roles: [ROLES.ADMIN],
+    sections: [
+      {
+        title: "Company profile",
+        steps: [
+          "Open the “System administration” tab in the “Administration” section.",
+          "Enter the company name, director, and address, then save.",
+          "The company name appears throughout the site.",
+        ],
+      },
+      {
+        title: "Audit records",
+        steps: [
+          "Open the “Audit records” tab.",
+          "Search with filters for who changed what and when.",
+        ],
+      },
+    ],
+    tips: ["Audit records cannot be modified."],
+    related: ["users"],
+  },
+  {
+    slug: "profile",
+    icon: "☺",
+    title: "My profile (for residents)",
+    summary: "A personal section for apartment owners: debt, rates, report, and appeals.",
+    panelHref: "/panel/profile",
+    roles: [ROLES.OWNER],
+    sections: [
+      {
+        title: "First sign-in",
+        steps: [
+          "Click the “Sign in” button on the site and sign in with your account.",
+          "Review your current status on the “Overview” page.",
+          "Check your details and apartment/garage list in the “My profile” section.",
+        ],
+      },
+      {
+        title: "Debt and payments",
+        steps: [
+          "You can see your debt in the overview.",
+          "View your payment history in the “Transactions” section.",
+          "Check service prices in the “Rates” section.",
+          "View your personal report in the “Reports” section.",
+        ],
+      },
+      {
+        title: "Appeals",
+        steps: ["Send a new appeal in the “Appeals” section and track its status."],
+      },
+    ],
+    tips: ["If you do not have a sign-in account, contact the cooperative administration."],
+    related: ["appeals", "debts"],
+  },
+];
+
 /** Sitemap üçün dildən asılı olmayan slug siyahısı. */
 export const guideSlugs = az.map((guide) => guide.slug);
 
 export function getGuides(locale: string): Guide[] {
   if (locale === "ru") return ru;
   if (locale === "kk") return kk;
+  if (locale === "en") return en;
   return az;
 }
 

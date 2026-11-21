@@ -1,0 +1,115 @@
+{
+  "panel": {
+    "debts": {
+      "title": "Debts",
+      "eyebrow": "FINANCE TRACKING",
+      "lead": "Track open charges, payments and outstanding debts for residents.",
+      "generateForPeriod": "Generate debts for period",
+      "addCharge": "+ Add charge",
+      "loadingList": "Loading debts",
+      "empty": {
+        "openTitle": "No open debts",
+        "openText": "All charges are paid.",
+        "noneTitle": "No matching debts",
+        "noneText": "Change your search or select a different filter."
+      },
+      "pagination": "{count, plural, one {# charge} other {# charges}} · Page {page}/{pages}",
+      "previous": "Previous",
+      "next": "Next",
+      "residentFallback": "Resident",
+      "chargesCount": "{count, plural, one {# charge} other {# charges}}",
+      "groupAria": "{name} debts",
+      "addPaymentToAccount": "Add payment to account",
+      "pageRemaining": "Remaining on page",
+      "columns": {
+        "property": "Property",
+        "period": "Period",
+        "amount": "Amount",
+        "paid": "Paid",
+        "outstanding": "Outstanding",
+        "status": "Status"
+      },
+      "paidFromAdvance": "Paid from advance",
+      "allocations": "Allocations",
+      "status": {
+        "Unpaid": "Unpaid",
+        "PartiallyPaid": "Partially paid",
+        "Paid": "Paid",
+        "Cancelled": "Cancelled"
+      },
+      "filter": {
+        "aria": "Debt search and filters",
+        "title": "Debt list",
+        "count": "{count, plural, one {# charge} other {# charges}}",
+        "searchPlaceholder": "Search by resident, apartment/garage number or period",
+        "statusAria": "Debt status",
+        "open": "Open debts",
+        "paid": "Paid",
+        "all": "All"
+      },
+      "addModal": {
+        "title": "Add charge",
+        "ownerRequired": "Owner and property must be selected.",
+        "amountPositive": "Amount must be greater than 0.",
+        "property": "Property",
+        "selectPlaceholder": "Select…",
+        "apartmentOption": "Apartment {number} — {building}",
+        "garageOption": "Garage {number} ({type})",
+        "amountLabel": "Amount (₼)",
+        "descriptionLabel": "Description (e.g. “Damage fee”)"
+      },
+      "garageType": {
+        "OpenParking": "Open parking",
+        "CoveredGarage": "Covered garage",
+        "Storage": "Storage space"
+      },
+      "allocation": {
+        "title": "Payment allocation",
+        "createdBy": "Charge created by",
+        "chargeInfo": "Charge information",
+        "resident": "Resident",
+        "propertyAndPeriod": "Property and period",
+        "chargeAmount": "Charge amount",
+        "outstanding": "Outstanding debt",
+        "payments": "Payments",
+        "loadingPayments": "Loading payment details…",
+        "noPayments": "No payments have been applied to this charge yet.",
+        "paymentDate": "Payment date",
+        "amount": "Amount",
+        "source": "Source",
+        "executedBy": "Executed by",
+        "fromAdvance": "From advance",
+        "direct": "Direct payment"
+      },
+      "generate": {
+        "title": "Generate debts for period",
+        "intro": "Debts are created for the selected month for apartments, garages and contract services that do not yet have a debt. Those who already have a debt are left untouched, so running the operation again is safe. A debt is re-created for the property of a cancelled debt.",
+        "month": "Month",
+        "year": "Year",
+        "months": {
+          "1": "January",
+          "2": "February",
+          "3": "March",
+          "4": "April",
+          "5": "May",
+          "6": "June",
+          "7": "July",
+          "8": "August",
+          "9": "September",
+          "10": "October",
+          "11": "November",
+          "12": "December"
+        },
+        "submit": "Generate for {period}",
+        "creating": "Creating…",
+        "adminOnly": "This action is for administrators only.",
+        "createdNotice": "{count} debts created for <strong>{period}</strong>.",
+        "residentCharges": "Resident charges",
+        "vendorCharges": "Vendor charges",
+        "nothingCreated": "All debts for this period have already been generated; no new debts were needed.",
+        "skippedNoRate": "Not charged because no rate was found: {apartments} apartments. Add a rate and run the operation again.",
+        "skippedNoRateWithGarages": "Not charged because no rate was found: {apartments} apartments, {garages} garages. Add a rate and run the operation again."
+      }
+    }
+  }
+}

@@ -24,9 +24,7 @@
     "az": "AZ",
     "ru": "RU",
     "kk": "KK",
-    "azName": "Azərbaycanca",
-    "ruName": "Русский",
-    "kkName": "Qazaxca"
+    "en": "EN"
   },
   "nav": {
     "mainMenu": "Əsas menyu",
@@ -374,7 +372,8 @@
       "languages": {
         "az": "Azərbaycan dili",
         "ru": "Rus dili",
-        "kk": "Qazax dili"
+        "kk": "Qazax dili",
+        "en": "İngilis dili"
       }
     },
     "profile": {

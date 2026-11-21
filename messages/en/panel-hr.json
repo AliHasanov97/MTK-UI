@@ -1,0 +1,616 @@
+{
+  "panel": {
+    "hr": {
+      "common": {
+        "loading": "Loading…",
+        "confirmDeleteTitle": "Confirm deletion",
+        "selectEmployee": "Select employee…",
+        "selectJob": "Select position…",
+        "selectInstitution": "Select educational institution…"
+      },
+      "enums": {
+        "months": {
+          "1": "January",
+          "2": "February",
+          "3": "March",
+          "4": "April",
+          "5": "May",
+          "6": "June",
+          "7": "July",
+          "8": "August",
+          "9": "September",
+          "10": "October",
+          "11": "November",
+          "12": "December"
+        },
+        "gender": {
+          "1": "Male",
+          "2": "Female"
+        },
+        "text": {
+          "Male": "Male",
+          "Female": "Female",
+          "FullTime": "Full-time",
+          "HalfTime": "Part-time"
+        },
+        "maritalStatuses": {
+          "0": "Single",
+          "1": "Married"
+        },
+        "militaryServices": {
+          "1": "Not served",
+          "2": "Served",
+          "3": "Exempt from military service"
+        },
+        "educationLevels": {
+          "0": "None",
+          "1": "Higher (bachelor's)",
+          "2": "Higher (master's)",
+          "3": "Higher (doctorate)",
+          "4": "General secondary",
+          "5": "Complete secondary",
+          "6": "Primary vocational",
+          "7": "Secondary vocational",
+          "8": "Secondary vocational (based on general secondary)",
+          "9": "Secondary vocational (based on complete secondary)",
+          "10": "Higher (incomplete, before 1993)",
+          "11": "Higher (complete, before 1997)"
+        },
+        "employmentTypes": {
+          "1": "Full-time",
+          "2": "Part-time"
+        },
+        "employeeStatuses": {
+          "1": "Active",
+          "2": "Inactive"
+        },
+        "workingDays": {
+          "1": "5-day work week",
+          "2": "6-day work week"
+        },
+        "disciplinaryTypes": {
+          "1": "Warning",
+          "2": "Reprimand",
+          "3": "Severe reprimand"
+        },
+        "paymentMethods": {
+          "Cash": "Cash",
+          "BankTransfer": "Bank transfer",
+          "Card": "Card"
+        },
+        "payrollStatus": {
+          "1": "Draft",
+          "2": "Calculated",
+          "3": "Approved",
+          "4": "Paid"
+        },
+        "salaryPaymentStatus": {
+          "1": "Draft",
+          "2": "Paid"
+        },
+        "vacationPayStatus": {
+          "1": "Pending",
+          "2": "Paid"
+        },
+        "applicationStatus": {
+          "PendingApproval": "Pending",
+          "ConvertedToOrder": "Converted to order"
+        }
+      },
+      "forms": {
+        "selectPlaceholder": "Select…",
+        "fieldRequired": "The “{field}” field is required.",
+        "applicationKinds": {
+          "JobApplication": "Job application",
+          "ChangeOfPosition": "Change of position",
+          "VacationCompensation": "Vacation compensation",
+          "UnpaidLeave": "Unpaid leave",
+          "Vacation": "Annual leave",
+          "EducationLeave": "Study leave",
+          "EmploymentStatusChange": "Employment type change",
+          "VacationReturn": "Recall from vacation"
+        },
+        "orderKinds": {
+          "Employment": "Employment",
+          "ChangeOfPosition": "Change of position",
+          "UnexcusedAbsence": "Unexcused absence",
+          "Warning": "Warning / reprimand",
+          "VacationCompensation": "Vacation compensation",
+          "UnpaidLeave": "Unpaid leave",
+          "Vacation": "Annual leave",
+          "EducationLeave": "Study leave",
+          "Reprimand": "Reprimand",
+          "SevereReprimand": "Severe reprimand",
+          "Bonus": "Bonus",
+          "WorkOnNonWorkday": "Work on a day off / holiday",
+          "EmploymentStatusChange": "Employment type change",
+          "VacationReturn": "Recall from vacation"
+        },
+        "labels": {
+          "surname": "Last name",
+          "name": "First name",
+          "fathersName": "Father's name",
+          "gender": "Gender",
+          "telephone": "Phone",
+          "homePhone": "Home phone",
+          "address": "Address",
+          "job": "Position",
+          "jobStartDate": "Employment start date",
+          "employee": "Employee",
+          "newJob": "New position",
+          "changeDate": "Change date",
+          "compensationDays": "Number of days to compensate",
+          "notes": "Note",
+          "startDate": "Start date",
+          "endDate": "End date",
+          "daysCount": "Number of days",
+          "reason": "Reason",
+          "newEmploymentType": "New employment type",
+          "orderSupervisor": "Order execution supervisor",
+          "returnDate": "Return-to-work date",
+          "bonusAmount": "Bonus amount (₼)",
+          "salaryMonth": "Salary month",
+          "salaryYear": "Salary year",
+          "absenceDate": "Absence date",
+          "type": "Type",
+          "date": "Date"
+        },
+        "hints": {
+          "vacationEnd": "Fill in only one of the end date or number of days. Holidays are deducted automatically.",
+          "workOnNonWorkdayEnd": "If left blank, only the start day is counted."
+        }
+      },
+      "documents": {
+        "createApplication": {
+          "title": "New application",
+          "kind": "Application type",
+          "pastDateWarning": "⚠️ A past date was selected. Make sure the PayrollRun has not been finalized."
+        },
+        "createOrder": {
+          "title": "New order",
+          "kind": "Order type",
+          "lead": "Only orders issued without an application are created here. Employment, vacation, position and employment type change orders are generated automatically when the corresponding application is approved.",
+          "payrollFinalized": "⚠️ The PayrollRun for {year}/{month} is already finalized (status: {status}). A bonus cannot be added!"
+        },
+        "detail": {
+          "application": "Application",
+          "order": "Order",
+          "title": "{kind} · {type}",
+          "titleWithNumber": "{kind} No. {number} · {type}",
+          "back": "← Back",
+          "noData": "No additional information.",
+          "relatedDocument": "Related document",
+          "related": {
+            "orderNumber": "Order No. {number}",
+            "applicationNumber": "Application No. {number}",
+            "application": "Related application"
+          },
+          "convertedNotice": "The application was converted to an order.",
+          "deleteConfirm": "Delete {what} No. {number}?",
+          "deleteConfirmNoNumber": "Delete {what}?",
+          "deleting": "Deleting…",
+          "delete": "Delete",
+          "preparing": "Preparing…",
+          "converting": "Converting…",
+          "convert": "Convert to order",
+          "downloadPdf": "Download document (PDF)",
+          "candidate": "Candidate",
+          "percentValue": "{value}%",
+          "daysCount": "{count, plural, one {# day} other {# days}}",
+          "laborCase": {
+            "withArticle": "Labor Code, article {article} · clause {clause}",
+            "withoutArticle": "Labor Code · clause {clause}"
+          },
+          "fields": {
+            "employee": "Employee",
+            "currentJob": "Current position",
+            "newJob": "New position",
+            "job": "Position",
+            "jobApplication": "Job application",
+            "laborCodeCase": "Fixed-term contract basis",
+            "orderExecutionSupervisor": "Order execution supervisor",
+            "startDate": "Start date",
+            "endDate": "End date",
+            "setDate": "Date",
+            "returnDate": "Return-to-work date",
+            "returnToWorkDate": "First day back at work",
+            "unusedDaysReturned": "Days returned to balance",
+            "requestedDays": "Number of days",
+            "totalRequestedDays": "Number of days",
+            "vacationDays": "Vacation days",
+            "compensatedDays": "Compensated days",
+            "workYearStart": "Work year start",
+            "workYearEnd": "Work year end",
+            "notes": "Note",
+            "reason": "Reason",
+            "currentEmploymentType": "Current employment type",
+            "newEmploymentType": "New employment type",
+            "bonusQuantity": "Bonus amount",
+            "salaryMonth": "Salary month",
+            "salaryYear": "Salary year",
+            "district": "District / court",
+            "judgementNo": "Decision No.",
+            "judgementDate": "Decision date",
+            "percentageSalary": "Deduction percentage",
+            "stateFee": "State fee",
+            "creditor": "Creditor (recipient)",
+            "debt": "Debt",
+            "totalPaid": "Amount paid",
+            "remainingDebt": "Remaining debt",
+            "disciplinaryType": "Disciplinary type",
+            "name": "First name",
+            "surname": "Last name",
+            "fathersName": "Father's name",
+            "gender": "Gender",
+            "telephone": "Phone",
+            "homeTelephoneNumber": "Home phone",
+            "address": "Address",
+            "createdBy": "Created by",
+            "createdAt": "Created at",
+            "updatedAt": "Last updated"
+          }
+        },
+        "signed": {
+          "title": "Signed document",
+          "note": "Download the document as a PDF, print and sign it, then upload the scanned copy here.",
+          "upload": "+ Upload signed document",
+          "uploading": "Uploading…",
+          "empty": "No signed document has been uploaded yet.",
+          "view": "View",
+          "download": "Download",
+          "delete": "Delete",
+          "deleteConfirm": "Delete “{name}”?",
+          "popupBlocked": "The browser blocked the new tab. Allow pop-ups or use the “Download” button.",
+          "tooLarge": "The file size cannot exceed 20 MB."
+        },
+        "convertJobApplication": {
+          "title": "{name} — employment order",
+          "contractStart": "Contract start",
+          "contractEnd": "Contract end",
+          "basis": "Fixed-term contract basis",
+          "basisHint": "The relevant article and clause of the Labor Code of the Republic of Azerbaijan must be selected.",
+          "caseRequired": "A fixed-term contract basis must be selected.",
+          "submit": "Convert to order"
+        },
+        "laborCase": {
+          "placeholder": "Select an article and clause…",
+          "searchPlaceholder": "Search by clause…",
+          "noResults": "No results found",
+          "article": "Article {code}",
+          "shortArticle": "art. {code}"
+        }
+      },
+      "employees": {
+        "experience": "{years, plural, one {# year} other {# years}}, {months, plural, one {# month} other {# months}}, {days, plural, one {# day} other {# days}}",
+        "list": {
+          "title": "Employees",
+          "lead": "Employee list with position and salary details.",
+          "searchPlaceholder": "Search by first name, last name or father's name…",
+          "clearFilters": "Clear filters",
+          "clearFiltersCount": "Clear filters ({count})",
+          "add": "+ New employee",
+          "filtersAria": "Filters",
+          "sortAria": "Sort",
+          "columns": {
+            "no": "No.",
+            "employee": "Employee",
+            "job": "Position",
+            "fin": "FIN",
+            "phone": "Phone",
+            "employmentType": "Employment type",
+            "startWork": "Employment start",
+            "status": "Status"
+          },
+          "sort": {
+            "registerAsc": "Timesheet No. ↑",
+            "registerDesc": "Timesheet No. ↓",
+            "surnameAsc": "Last name A→Z",
+            "surnameDesc": "Last name Z→A",
+            "newest": "Newest hire",
+            "oldest": "Oldest hire"
+          },
+          "emptyNotFoundTitle": "No results found",
+          "emptyFilterHint": "Change the search or filters.",
+          "emptyTitle": "No employees yet",
+          "emptyHint": "Use the “+ New employee” button to add the first employee.",
+          "open": "Open",
+          "deleteConfirm": "Delete {name}?",
+          "tenureYears": "{count, plural, one {# year} other {# years}}",
+          "tenureMonths": "{count, plural, one {# month} other {# months}}",
+          "tenureLessThanMonth": "Less than a month",
+          "loadFailedTitle": "Could not load data",
+          "createTitle": "New employee",
+          "jobRequired": "A position must be selected."
+        },
+        "detail": {
+          "title": "Employee profile",
+          "lead": "Personal information, work schedule, previous employment and education.",
+          "back": "← Back to employees",
+          "errorTitle": "Could not load employee",
+          "jobNotAssigned": "No position assigned",
+          "registerNumber": "Timesheet No. {number}",
+          "startedAt": "Employment start",
+          "inThisOrganization": "At this organization",
+          "employmentType": "Employment type",
+          "tabs": {
+            "info": "Details",
+            "schedule": "Work schedule",
+            "work": "Employment history",
+            "education": "Education",
+            "vacation": "Vacation balance",
+            "documents": "Applications and orders",
+            "payments": "Salary payments"
+          }
+        },
+        "fields": {
+          "surname": "Last name",
+          "name": "First name",
+          "fathersName": "Father's name",
+          "gender": "Gender",
+          "birthDate": "Date of birth",
+          "nationality": "Nationality",
+          "finCode": "FIN code",
+          "idCardNumber": "ID card number",
+          "socialSecurityNumber": "Social security number (SSN)",
+          "maritalStatus": "Marital status",
+          "numberOfChildren": "Number of children",
+          "childrenUnder14Count": "Number of children under 14",
+          "militaryService": "Military service",
+          "education": "Education",
+          "veteran": "Veteran",
+          "disability": "Disability",
+          "karabakhWorker": "Works in Karabakh and liberated territories",
+          "singleParent": "Single parent",
+          "disabledChild": "Has a child with a disability",
+          "phoneNumber": "Mobile phone",
+          "homePhoneNumber": "Home phone",
+          "email": "Email",
+          "registeredAddress": "Registered address",
+          "currentAddress": "Actual address",
+          "job": "Position",
+          "startWorkDate": "Employment start date",
+          "employmentType": "Employment type",
+          "workingDays": "Work week",
+          "vacationDays": "Annual base leave (days)",
+          "status": "Status",
+          "contractNumber": "Employment contract number",
+          "baseSalary": "Base salary (₼)",
+          "salaryBank": "Salary bank",
+          "bankAccount": "Bank account"
+        },
+        "sections": {
+          "personal": "Personal information",
+          "family": "Family and social status",
+          "contact": "Contact",
+          "work": "Work information",
+          "bank": "Contract and bank",
+          "jobChangeNote": "Position changes are made through the corresponding application and order."
+        },
+        "info": {
+          "gender": "Gender",
+          "birthDate": "Date of birth",
+          "nationality": "Nationality",
+          "finCode": "FIN code",
+          "idCardNumber": "ID card",
+          "ssn": "SSN",
+          "maritalStatus": "Marital status",
+          "numberOfChildren": "Number of children",
+          "childrenUnder14Count": "Children under 14",
+          "militaryService": "Military service",
+          "education": "Education",
+          "veteran": "Veteran",
+          "disability": "Disability",
+          "karabakhWorker": "Karabakh and liberated territories",
+          "singleParent": "Single parent",
+          "disabledChild": "Has a child with a disability",
+          "phoneNumber": "Mobile phone",
+          "homePhoneNumber": "Home phone",
+          "email": "Email",
+          "registeredAddress": "Registered address",
+          "currentAddress": "Actual address",
+          "job": "Position",
+          "employmentType": "Employment type",
+          "workingDays": "Work week",
+          "annualVacation": "Annual base leave",
+          "totalExperience": "Total work experience",
+          "organizationExperience": "Tenure at this organization",
+          "contractNumber": "Employment contract No.",
+          "baseSalary": "Base salary",
+          "salaryBank": "Salary bank",
+          "bankAccount": "Bank account",
+          "createdBy": "Created by",
+          "daysCount": "{count, plural, one {# day} other {# days}}"
+        },
+        "schedule": {
+          "title": "Weekly work schedule",
+          "note": "Set the working hours for each day and turn off rest days. A new schedule takes effect on the day it is saved, and the timesheet is calculated according to the employee's schedule",
+          "currentScheduleFrom": " (current schedule from {date}).",
+          "presetsLabel": "Preset",
+          "presets": {
+            "fiveDays": "5 days · 8 hours",
+            "sixDays": "6 days · 8 hours",
+            "partTime": "Part-time · 4 hours"
+          },
+          "days": {
+            "monday": "Monday",
+            "tuesday": "Tuesday",
+            "wednesday": "Wednesday",
+            "thursday": "Thursday",
+            "friday": "Friday",
+            "saturday": "Saturday",
+            "sunday": "Sunday"
+          },
+          "workDay": "Work day",
+          "restDay": "Rest",
+          "dayHoursAria": "{day} working hours",
+          "hoursUnit": "hours",
+          "workDaysStat": "Work days",
+          "weeklyHoursStat": "Weekly hours",
+          "saved": "Schedule saved ✓",
+          "save": "Save schedule"
+        },
+        "vacation": {
+          "title": "Vacation balance",
+          "recalculate": "Recalculate",
+          "recalculating": "Calculating…",
+          "recalculated": "✓ Balance recalculated",
+          "emptyTitle": "No vacation balance",
+          "emptyText": "No vacation balance has been created for the employee yet.",
+          "summaryTitle": "Total across all years",
+          "workYears": "{count, plural, one {# work year} other {# work years}}",
+          "totals": {
+            "entitled": "Total entitlement",
+            "used": "Used",
+            "compensated": "Compensated",
+            "remaining": "Remaining"
+          },
+          "byYears": "By work year ({count, plural, one {# year} other {# years}})",
+          "columns": {
+            "workYear": "Work year",
+            "base": "Base",
+            "experience": "Tenure",
+            "karabakh": "Karabakh",
+            "child": "Child",
+            "disabled": "Disability",
+            "yearTotal": "Year total",
+            "used": "Used",
+            "comp": "Comp.",
+            "remaining": "Remaining"
+          },
+          "note": "The employee's vacation balance is calculated based on the anniversary of the start date. Unused days carry over to the next year. A green dot indicates the current work year."
+        },
+        "workHistory": {
+          "title": "Previous employment",
+          "add": "+ Add workplace",
+          "note": "The employee's workplaces before this organization. The periods entered here are included in the total work experience calculation.",
+          "emptyTitle": "No previous employment recorded",
+          "emptyText": "Add the employee's previous workplaces so tenure is calculated correctly.",
+          "ongoing": "ongoing",
+          "deleteConfirm": "Delete the {name} record?",
+          "modalTitle": "Previous workplace",
+          "company": "Organization",
+          "position": "Position",
+          "startDate": "Start date",
+          "endDate": "End date",
+          "notes": "Note"
+        },
+        "education": {
+          "title": "Education",
+          "add": "+ Add education",
+          "note": "Educational institutions the employee graduated from or is attending, and diploma details.",
+          "emptyTitle": "No education records",
+          "emptyText": "Add the employee's educational institution and diploma details.",
+          "ongoing": "ongoing",
+          "fallback": "Education",
+          "deleteConfirm": "Delete the {name} record?",
+          "diploma": "Diploma:",
+          "registerNumber": "Registration No.:",
+          "modalTitle": "Education details",
+          "institution": "Educational institution",
+          "level": "Education level",
+          "faculty": "Faculty",
+          "specialty": "Specialty",
+          "startDate": "Start",
+          "endDate": "End",
+          "diplomaNumber": "Diploma series and number",
+          "registerNumberLabel": "Registration number",
+          "institutionRequired": "An educational institution must be selected."
+        },
+        "documents": {
+          "applications": "Applications",
+          "addApplication": "+ New application",
+          "noApplicationsTitle": "No applications",
+          "noApplicationsText": "No applications for this employee have been created yet.",
+          "orders": "Orders",
+          "addOrder": "+ New order",
+          "noOrdersTitle": "No orders",
+          "noOrdersText": "No orders for this employee have been created yet.",
+          "columns": {
+            "no": "No.",
+            "kind": "Type",
+            "date": "Date",
+            "status": "Status"
+          },
+          "pending": "Pending",
+          "converted": "Converted to order",
+          "convertedWithOrder": "Converted to order · No. {number} →",
+          "openOrder": "Open related order"
+        },
+        "payments": {
+          "title": "Salary payments",
+          "note": "All salary payments for {name}: automatic payroll, manual payments and vacation pay.",
+          "payslipTab": "Salary payments (Payslip)",
+          "vacationTab": "Vacation payments",
+          "payslips": {
+            "emptyTitle": "No payslips",
+            "emptyText": "No payroll has been calculated for this employee yet.",
+            "columns": {
+              "period": "Period",
+              "baseSalary": "Base salary",
+              "bonus": "Bonus",
+              "adjustment": "Adjustment",
+              "gross": "Gross",
+              "net": "Net",
+              "employerCost": "Employer cost",
+              "status": "Status",
+              "actions": "Actions"
+            },
+            "paid": "Paid",
+            "pay": "Pay",
+            "payTitle": "Pay salary",
+            "baseSalaryLabel": "Base salary:",
+            "bonusLabel": "Bonus:",
+            "adjustmentLabel": "Adjustment:",
+            "grossLabel": "Gross:",
+            "netLabel": "Net:",
+            "employerCostLabel": "Employer cost:",
+            "paymentMethod": "Payment method",
+            "paying": "Paying…",
+            "paySubmit": "Make payment"
+          },
+          "vacationPays": {
+            "emptyTitle": "No vacation payments",
+            "emptyText": "No vacation order has been issued for the employee, or no vacation payment has been created.",
+            "columns": {
+              "vacationPeriod": "Vacation period",
+              "days": "Days",
+              "avgMonthly": "Monthly average",
+              "avgDaily": "Daily average",
+              "amount": "Amount",
+              "dueDate": "Due date",
+              "status": "Status",
+              "actions": "Actions"
+            },
+            "overdue": "(overdue)",
+            "pay": "Pay",
+            "payTitle": "Pay vacation pay",
+            "vacationLabel": "Vacation:",
+            "daysLabel": "Days:",
+            "avgMonthlyLabel": "Average monthly salary:",
+            "avgDailyLabel": "Daily average:",
+            "dueDateLabel": "Due date:",
+            "amountLabel": "Amount:",
+            "paymentMethod": "Payment method",
+            "paying": "Paying…",
+            "paySubmit": "Make payment"
+          },
+          "salaryPayments": {
+            "emptyTitle": "No manual payments",
+            "emptyText": "No individual salary payment has been made to the employee yet.",
+            "columns": {
+              "date": "Date",
+              "period": "Period (Month/Year)",
+              "baseSalary": "Base salary",
+              "bonuses": "Bonuses",
+              "adjustments": "Adjustments",
+              "total": "Total amount",
+              "paymentMethod": "Payment method",
+              "status": "Status"
+            },
+            "monthYear": "{month}/{year}"
+          }
+        }
+      }
+    }
+  }
+}

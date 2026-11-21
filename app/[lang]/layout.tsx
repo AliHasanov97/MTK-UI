@@ -50,7 +50,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
     applicationName: name,
     openGraph: {
       type: "website",
-      locale: lang === "ru" ? "ru_RU" : lang === "kk" ? "kk_KZ" : "az_AZ",
+      locale: lang === "ru" ? "ru_RU" : lang === "kk" ? "kk_KZ" : lang === "en" ? "en_US" : "az_AZ",
       url: `/${lang}`,
       siteName: name,
       title,

@@ -1,0 +1,121 @@
+{
+  "panel": {
+    "transactions": {
+      "title": "Transactions",
+      "badge": "Automatic journal",
+      "lead": "Resident payments are recorded automatically as income entries, while a cancelled payment creates a reversal entry.",
+      "note": "Entries created from resident/vendor payments are automatic and can't be deleted — when a payment is cancelled, the original entry isn't deleted; an offsetting (reversal) entry is added instead. Direct expenses and income that aren't tied to a vendor/contract are added from the Enter expenses / Additional income sections.",
+      "summary": {
+        "income": "Inflow",
+        "expense": "Expense",
+        "net": "Net",
+        "count": "{count, plural, one {# transaction} other {# transactions}}",
+        "periodAll": "All time",
+        "periodFromBeginning": "from the beginning",
+        "periodUntilToday": "through today",
+        "periodRange": "{from} – {to}"
+      },
+      "quickRange": {
+        "currentMonth": "This month",
+        "previousMonth": "Last month",
+        "currentYear": "This year",
+        "all": "All"
+      },
+      "filters": {
+        "startDate": "Start",
+        "endDate": "End",
+        "search": "Search",
+        "searchPlaceholder": "By category or note…",
+        "kindAria": "Transaction type",
+        "category": "Category",
+        "kind": {
+          "all": "All",
+          "income": "Income",
+          "expense": "Expense"
+        }
+      },
+      "table": {
+        "title": "Transactions",
+        "clearCategory": "Clear category filter ({count})",
+        "count": "{count, plural, one {# entry} other {# entries}}",
+        "emptyTitle": "No transactions in this range",
+        "emptyText": "Widen the date range or clear the search.",
+        "openDocument": "View related document",
+        "columns": {
+          "date": "Date",
+          "kind": "Type",
+          "category": "Category",
+          "note": "Note",
+          "amount": "Amount (₼)",
+          "creator": "Created by"
+        },
+        "monthMeta": "{count, plural, one {# transaction} other {# transactions}} · Inflow {income} · Expense {expense}",
+        "monthNet": "Net {amount}"
+      },
+      "direction": {
+        "Income": "Income",
+        "Expense": "Expense"
+      },
+      "method": {
+        "Cash": "Cash",
+        "BankTransfer": "Bank transfer",
+        "Card": "Card"
+      },
+      "paymentStatus": {
+        "Pending": "Pending",
+        "Completed": "Completed"
+      },
+      "purchaseStatus": {
+        "0": "Preparing",
+        "1": "Accepted",
+        "2": "Cancelled"
+      },
+      "purchaseStatusUnknown": "Unknown",
+      "modal": {
+        "titlePurchase": "Purchase invoice",
+        "titleVendorPayment": "Vendor payment",
+        "titleResidentPayment": "Resident payment",
+        "titleTransaction": "Transaction document",
+        "transactionHeading": "Transaction details",
+        "date": "Date",
+        "kind": "Type",
+        "category": "Category",
+        "amount": "Amount",
+        "description": "Description",
+        "loading": "Loading related document…",
+        "purchaseHeading": "Purchase invoice {number}",
+        "preparingPdf": "Preparing PDF…",
+        "downloadPdf": "Download PDF",
+        "purchaseDetails": "Purchase details",
+        "vendor": "Vendor",
+        "vendorFallback": "Vendor",
+        "status": "Status",
+        "total": "Total",
+        "note": "Note",
+        "purchaseColumns": {
+          "nomenclature": "Item",
+          "quantity": "Quantity",
+          "unitPrice": "Unit price",
+          "amount": "Amount"
+        },
+        "nomenclatureFallback": "Item",
+        "paymentHeading": "Payment details",
+        "openingReceipt": "Opening receipt…",
+        "viewReceipt": "View receipt",
+        "receiptNumber": "Receipt no.",
+        "payer": "Payer",
+        "property": "Related property",
+        "generalPayment": "General payment",
+        "paymentDate": "Date",
+        "paymentMethod": "Payment method",
+        "allocationColumns": {
+          "property": "Property",
+          "period": "Period",
+          "charge": "Charge",
+          "paid": "Paid"
+        },
+        "monthlyFee": "Monthly fee"
+      }
+    }
+  }
+}

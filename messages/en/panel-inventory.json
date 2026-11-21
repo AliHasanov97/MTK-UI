@@ -1,0 +1,207 @@
+{
+  "panel": {
+    "inventory": {
+      "categories": {
+        "Material": "Material",
+        "Equipment": "Equipment",
+        "Service": "Service",
+        "Supply": "Supply",
+        "Other": "Other"
+      },
+      "purchaseStatus": {
+        "0": "Preparing",
+        "1": "Received",
+        "2": "Cancelled",
+        "unknown": "Unknown"
+      },
+      "recordStatus": {
+        "active": "Active",
+        "inactive": "Inactive"
+      },
+      "fields": {
+        "material": "Material",
+        "nomenclature": "Nomenclature",
+        "invoice": "Invoice",
+        "document": "Document",
+        "total": "Total",
+        "currentStock": "Current stock",
+        "unit": "Unit of measure",
+        "category": "Category",
+        "minStock": "Min. stock",
+        "minStockFull": "Minimum stock",
+        "lastTransaction": "Last transaction",
+        "stock": "Stock",
+        "deficit": "Shortfall",
+        "purchasePrice": "Purchase price",
+        "unitPurchasePrice": "Unit purchase price",
+        "lineTotal": "Line total",
+        "vendor": "Vendor",
+        "lineCount": "Line count",
+        "issueNumber": "Document number",
+        "onHand": "On hand",
+        "description": "Description"
+      },
+      "pages": {
+        "warehouse": {
+          "title": "Warehouse",
+          "badge": "Warehouse",
+          "lead": "Real-time stock of materials. Receipts increase stock, issues decrease it."
+        },
+        "materials": {
+          "title": "Materials",
+          "badge": "Nomenclature",
+          "lead": "Nomenclature registry of the goods and services used in the warehouse. Each material has a unique code, category and unit of measure."
+        },
+        "receipts": {
+          "title": "Receipts",
+          "badge": "Receipt",
+          "lead": "Goods entering the warehouse. Items are purchased and received in the purchases under the Payments section — this page only shows the history of those receipts."
+        },
+        "issues": {
+          "title": "Issues",
+          "badge": "Issue",
+          "lead": "Issue documents and the warehouse journal. Stock decreases as soon as the document is created."
+        },
+        "issueDetail": {
+          "title": "Issue document",
+          "back": "← Back to issues",
+          "lead": "Document, lines and the nomenclature items issued."
+        },
+        "nomenclatureDetail": {
+          "title": "Nomenclature details",
+          "back": "← Back to materials",
+          "lead": "Material details and previous purchase prices."
+        }
+      },
+      "actions": {
+        "newIssue": "+ New issue",
+        "newMaterial": "+ New material",
+        "addNomenclature": "+ Add nomenclature",
+        "record": "Record",
+        "recording": "Recording…",
+        "recordIssue": "Record issue",
+        "details": "Details"
+      },
+      "movement": {
+        "typeReceipt": "Receipt",
+        "typeIssue": "Issue",
+        "totalEntries": "total entries",
+        "thisMonth": "This month",
+        "materialKinds": "{count, plural, one {# material type} other {# material types}}",
+        "totalAmount": "Total amount",
+        "materialKindLabel": "Material type",
+        "distinctIssued": "distinct materials issued",
+        "searchReceipt": "Search (code, material, invoice, note…)",
+        "searchIssue": "Search (code, material, category, note…)",
+        "receiptsTitle": "Receipts",
+        "issuesTitle": "Issues",
+        "visibleCount": "{count, plural, one {# record} other {# records}}",
+        "emptyReceipts": "No receipts yet — purchases are received in the Payments section.",
+        "emptyIssues": "No issues yet.",
+        "viewInvoice": "View invoice",
+        "viewDocument": "View document",
+        "noMaterials": "No materials",
+        "newIssue": "New issue",
+        "materialRequired": "A material must be selected.",
+        "quantityPositive": "Quantity must be greater than 0.",
+        "issueRecorded": "Issue recorded."
+      },
+      "warehouse": {
+        "segmentsLabel": "Section",
+        "stockTab": "Stock",
+        "lowTab": "Low stock",
+        "inStock": "In stock",
+        "inStockCaption": "materials in stock",
+        "low": "Low",
+        "lowCaption": "below minimum stock",
+        "out": "Out of stock",
+        "outCaption": "stock is zero",
+        "searchPlaceholder": "Search (code, name…)",
+        "stockTitle": "Warehouse stock",
+        "materialCount": "{count, plural, one {# material} other {# materials}}",
+        "notFoundTitle": "No material found",
+        "notFoundSearch": "No material matches this search.",
+        "notFoundEmpty": "No materials have been added yet.",
+        "lowTitle": "Below minimum stock",
+        "allSufficientTitle": "All stock levels are sufficient",
+        "allSufficientText": "No material is below its minimum stock level.",
+        "stockStatus": {
+          "ok": "Sufficient",
+          "low": "Low",
+          "out": "Out of stock",
+          "none": "Not set"
+        }
+      },
+      "materials": {
+        "searchPlaceholder": "Search (code, name…)",
+        "registerTitle": "Material registry",
+        "count": "{count, plural, one {# record} other {# records}}",
+        "noResults": "No results found.",
+        "purchaseHistory": "Purchase history",
+        "deleteConfirm": "Delete “{name}”?",
+        "historyTitle": "{name} — purchase history",
+        "historyEmpty": "No purchase records for this material.",
+        "viewInvoice": "View invoice",
+        "formNew": "New material",
+        "formEdit": "Edit material",
+        "minStockNegative": "Minimum stock level cannot be negative."
+      },
+      "nomenclature": {
+        "errorDenied": "You do not have permission to view this data.",
+        "errorNotFound": "Nomenclature not found.",
+        "loadFailed": "Failed to load data",
+        "backToList": "Back to materials",
+        "loading": "Loading data…",
+        "generalInfo": "General information",
+        "lastPurchasePrice": "Last purchase price",
+        "vendorUnknown": "Vendor unknown",
+        "noAcceptedPurchase": "No accepted purchase records.",
+        "previousPrices": "Previous purchase prices",
+        "neverPurchased": "This nomenclature item has not been purchased yet.",
+        "viewPurchase": "View purchase",
+        "issuesTitle": "Issues for this nomenclature item",
+        "noIssues": "No issue records for this nomenclature item yet."
+      },
+      "issues": {
+        "tabsLabel": "Issue sections",
+        "tabDocuments": "Documents",
+        "tabJournal": "Journal",
+        "searchPlaceholder": "Search (document number, note…)",
+        "noResults": "No results found.",
+        "empty": "No issue documents yet — create one with “New issue”.",
+        "rowAria": "Open details for document {number}",
+        "pagination": "Total {count} documents — page {page}/{pages}",
+        "newDocument": "New issue document",
+        "issueDate": "Issue date",
+        "dateRequired": "Enter the issue date.",
+        "linesRequired": "Add at least one nomenclature item.",
+        "invalidLines": "Select a nomenclature item and a positive quantity in each line.",
+        "insufficientStock": "Not enough stock for “{name}”. Available: {count}.",
+        "nomenclatureFallback": "Nomenclature",
+        "linesAria": "Issue lines",
+        "linesTitle": "Issue lines",
+        "linesHint": "Select nomenclature items in bulk and enter the quantity and note. Stock is deducted as soon as the document is created.",
+        "loadingNomenclatures": "Loading nomenclature…",
+        "lineActionsAria": "Line actions",
+        "quantityAria": "{name} quantity",
+        "noteAria": "{name} note",
+        "removeAria": "Delete the {name} line",
+        "emptyLines": "No nomenclature items have been added to the issue — select them with the “Add nomenclature” button.",
+        "bulkTitle": "Add issue lines in bulk"
+      },
+      "issueDetail": {
+        "loadFailed": "Failed to load issue document",
+        "errorDenied": "You do not have permission to view this document.",
+        "errorNotFound": "Issue document not found.",
+        "statusPrefix": "Failed to load data",
+        "backToList": "Back to list",
+        "loading": "Loading issue document…",
+        "generalInfo": "General information",
+        "status": "Status",
+        "registered": "Registered",
+        "linesTitle": "Issue lines",
+        "noLines": "No line data for this document."
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "panel": {
+    "sharedDebts": {
+      "columns": {
+        "service": "Service",
+        "period": "Period",
+        "dueDate": "Due date",
+        "amount": "Amount",
+        "paid": "Paid",
+        "outstanding": "Outstanding",
+        "status": "Status"
+      },
+      "serviceCharge": "Service charge",
+      "overdue": "overdue",
+      "overdueBadge": "Overdue",
+      "status": {
+        "Unpaid": "Unpaid",
+        "PartiallyPaid": "Partially paid",
+        "Paid": "Paid",
+        "Cancelled": "Cancelled"
+      },
+      "summary": {
+        "overdueLabel": "Overdue",
+        "openCount": "{count, plural, one {# unpaid charge} other {# unpaid charges}}",
+        "overdueCount": "{count, plural, one {# debt past its due date} other {# debts past their due date}}",
+        "allPeriods": "Across all periods"
+      }
+    }
+  }
+}

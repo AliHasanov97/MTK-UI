@@ -4,7 +4,7 @@ import { getCompanyName } from "./[lang]/lib/api/company";
 import { STATUS_PAGE_CSS } from "./[lang]/components/statusPageStyles";
 import "./[lang]/globals.css";
 
-type Lang = "az" | "ru" | "kk";
+type Lang = "az" | "ru" | "kk" | "en";
 
 /**
  * Qlobal 404. Kök layout `app/[lang]/layout.tsx` kimi dinamik seqmentdə olduğu
@@ -64,12 +64,25 @@ const COPY: Record<
       { href: "/contact", label: "Байланыс" },
     ],
   },
+  en: {
+    title: "Page not found",
+    text: "The page you are looking for does not exist, has been deleted, or its address has changed. Check the address or return to the home page.",
+    home: "Back to home",
+    useful: "Useful links",
+    links: [
+      { href: "/system", label: "System" },
+      { href: "/guides", label: "Guides" },
+      { href: "/news", label: "News" },
+      { href: "/faq", label: "FAQ" },
+      { href: "/contact", label: "Contact" },
+    ],
+  },
 };
 
 async function currentLang(): Promise<Lang> {
   const pathname = (await headers()).get("x-pathname") ?? "";
   const segment = pathname.split("/")[1];
-  return segment === "ru" ? "ru" : segment === "kk" ? "kk" : "az";
+  return segment === "ru" ? "ru" : segment === "kk" ? "kk" : segment === "en" ? "en" : "az";
 }
 
 export async function generateMetadata(): Promise<Metadata> {

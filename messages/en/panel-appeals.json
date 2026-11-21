@@ -1,0 +1,99 @@
+{
+  "panel": {
+    "appeals": {
+      "title": "Appeals",
+      "titleMine": "My appeals",
+      "leadStaff": "Receive and resolve resident appeals.",
+      "leadOwner": "Send your problems, suggestions and questions here and follow their progress.",
+      "newAppeal": "+ New appeal",
+      "statusAria": "Status",
+      "all": "All",
+      "allCategories": "All categories",
+      "allPriorities": "All priorities",
+      "clearFilters": "Clear filters",
+      "errorTitle": "Error",
+      "loading": "Loading…",
+      "emptyFilteredTitle": "No appeals match these filters",
+      "emptyTitle": "No appeals yet",
+      "emptyFilteredText": "Change or clear the filters.",
+      "emptyStaffText": "Resident appeals will appear here.",
+      "emptyOwnerText": "Send your first appeal when you need help.",
+      "sendFirst": "Send the first appeal",
+      "columns": {
+        "appeal": "Appeal",
+        "category": "Category",
+        "status": "Status",
+        "priority": "Priority",
+        "submitter": "Submitter",
+        "comments": "Comments",
+        "date": "Date"
+      },
+      "pagination": "Total {count, plural, one {# appeal} other {# appeals}} — page {page}/{pages}",
+      "status": {
+        "1": "Submitted",
+        "2": "In progress",
+        "3": "Resolved",
+        "4": "Closed",
+        "5": "Rejected"
+      },
+      "category": {
+        "1": "Repair and maintenance",
+        "2": "Technical",
+        "3": "Finance",
+        "4": "Cleaning",
+        "5": "Security",
+        "6": "Parking",
+        "7": "Noise",
+        "8": "General"
+      },
+      "priority": {
+        "1": "Normal",
+        "2": "High",
+        "3": "Urgent"
+      },
+      "denied": {
+        "list": "You don't have access to this section.",
+        "detail": "You don't have access to this appeal.",
+        "create": "You don't have permission to send an appeal."
+      },
+      "create": {
+        "title": "New appeal",
+        "category": "Category",
+        "titleLabel": "Title",
+        "titlePlaceholder": "e.g. Elevator not working",
+        "description": "Description",
+        "descriptionPlaceholder": "Describe the problem in detail: where, since when, what is happening…",
+        "submitting": "Sending…",
+        "submit": "Send"
+      },
+      "detail": {
+        "back": "← Back to appeals",
+        "notOpened": "The appeal could not be opened",
+        "loading": "Loading…",
+        "sentBy": "Sent by {name} on {date}",
+        "unknownSubmitter": "Unknown",
+        "description": "Description",
+        "conversation": "Conversation ({count})",
+        "noComments": "No comments yet.",
+        "closed": "This appeal is closed; new comments can't be added.",
+        "commentAria": "Comment",
+        "commentPlaceholder": "Write a comment…",
+        "sending": "Sending…",
+        "send": "Send",
+        "fromSubmitter": "Submitter",
+        "fromAdministration": "Administration",
+        "info": "Info",
+        "assignee": "Assignee",
+        "object": "Property",
+        "apartment": "Apartment {label}",
+        "garage": "Garage {label}",
+        "updatedAt": "Last updated",
+        "resolvedAt": "Resolved",
+        "closedAt": "Closed",
+        "manage": "Management",
+        "changeStatus": "Change status",
+        "statusChanged": "Status changed"
+      }
+    }
+  }
+}
