@@ -1,80 +1,40 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { getUpstreamApkUrl } from "@/lib/apkRelease";
+import { getApkFile } from "@/lib/apkRelease";
 
 export const dynamic = "force-dynamic";
 
 /**
- * Sadə IP əsaslı limit: hər IP dəqiqədə 20 APK endirməsi. Bu, GitHub-a gedən
- * stream-lərin sui-istifadəsini məhdudlaşdırır (bax: TEHLUKESIZLIK.md, P2.6).
- * Yaddaş prosesdədir — çox instanslı deploy-da hər instans öz sayğacını saxlayır,
- * real limit üçün reverse proxy/WAF daha düzgündür.
+ * APK endirmə nöqtəsi.
+ *
+ * Fayl layihənin özündədir (`public/apk/mtk-app.apk`) — heç bir xarici mənbəyə
+ * (GitHub və s.) müraciət edilmir. Fayl varsa istifadəçi birbaşa statik fayla
+ * yönləndirilir: brauzer Range/davam etdirmə və keşdən düzgün istifadə edir.
+ *
+ * Fayl yoxdursa **HTML** xəta səhifəsi qaytarırıq (əvvəlki `text/plain` xətası
+ * `download` linki ilə `apk.txt` kimi saxlanılırdı — artıq belə olmur).
  */
-const RATE_LIMIT = 20;
-const WINDOW_MS = 60_000;
-const hits = new Map<string, { count: number; resetAt: number }>();
+function unavailable(message: string, status = 503) {
+  const html = `<!doctype html><html lang="az"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>APK əlçatan deyil</title>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#fafaf8;color:#1d2b24;font:16px/1.5 system-ui,Segoe UI,Roboto,sans-serif;padding:24px}
+.card{max-width:460px;background:#fff;border:1px solid #e3e7e2;border-radius:16px;padding:28px;text-align:center;box-shadow:0 10px 30px rgba(20,50,35,.06)}
+h1{margin:0 0 10px;font-size:20px}p{margin:0 0 18px;color:#5c6963}
+a{display:inline-block;padding:10px 18px;border-radius:10px;background:#2f6b4f;color:#fff;text-decoration:none;font-weight:600}</style>
+</head><body><div class="card"><h1>APK hazırda əlçatan deyil</h1><p>${message}</p><a href="/">Ana səhifəyə qayıt</a></div></body></html>`;
 
-function clientIp(request: NextRequest) {
-  const forwarded = request.headers.get("x-forwarded-for");
-  return forwarded?.split(",")[0]?.trim() || request.headers.get("x-real-ip") || "unknown";
+  return new Response(html, {
+    status,
+    headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" },
+  });
 }
 
-function isRateLimited(key: string) {
-  const now = Date.now();
-  const entry = hits.get(key);
-
-  if (!entry || entry.resetAt <= now) {
-    // Yaddaşın böyüməsinin qarşısı: köhnə pəncərələri təmizləyirik.
-    if (hits.size > 5_000) {
-      for (const [k, v] of hits) if (v.resetAt <= now) hits.delete(k);
-    }
-    hits.set(key, { count: 1, resetAt: now + WINDOW_MS });
-    return false;
-  }
-
-  entry.count += 1;
-  return entry.count > RATE_LIMIT;
-}
-
-/**
- * APK yükləmə nöqtəsi: fayl serverdən keçərək verilir, ona görə brauzerdə
- * və endirmə tarixçəsində yalnız saytın öz ünvanı görünür.
- */
 export async function GET(request: NextRequest) {
-  if (isRateLimited(clientIp(request))) {
-    return new NextResponse("Çox sayda sorğu. Bir az sonra yenidən cəhd edin.", {
-      status: 429,
-      headers: { "Content-Type": "text/plain; charset=utf-8", "Retry-After": "60" },
-    });
+  const apk = getApkFile();
+
+  if (!apk) {
+    return unavailable("Tətbiq faylı hələ yerləşdirilməyib. Bir az sonra yenidən cəhd edin.");
   }
 
-  try {
-    const upstream = await fetch(getUpstreamApkUrl(), {
-      cache: "no-store",
-      redirect: "follow",
-      signal: AbortSignal.timeout(15000),
-    });
-
-    if (!upstream.ok || !upstream.body) {
-      return new Response("APK hazırda əlçatan deyil. Bir az sonra yenidən cəhd edin.", {
-        status: 502,
-        headers: { "Content-Type": "text/plain; charset=utf-8" },
-      });
-    }
-
-    const headers = new Headers({
-      "Content-Type": "application/vnd.android.package-archive",
-      "Content-Disposition": 'attachment; filename="mtk-app.apk"',
-      "Cache-Control": "no-store",
-    });
-
-    const length = upstream.headers.get("content-length");
-    if (length) headers.set("Content-Length", length);
-
-    return new Response(upstream.body, { headers });
-  } catch {
-    return new Response("APK hazırda əlçatan deyil. Bir az sonra yenidən cəhd edin.", {
-      status: 502,
-      headers: { "Content-Type": "text/plain; charset=utf-8" },
-    });
-  }
+  return NextResponse.redirect(new URL(apk.url, request.url), 307);
 }

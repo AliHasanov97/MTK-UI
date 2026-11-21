@@ -37,6 +37,12 @@ NEXT_PUBLIC_API_URL=http://localhost:5000/
 
 # CSP rejimi: default report-only. `1` → enforcer (yalnız brauzer yoxlamasından sonra).
 # CSP_ENFORCE=1
+
+# Android APK (landing-dəki "Yüklə" düyməsi → /api/apk).
+# Fayl birbaşa layihədədir: public/apk/mtk-app.apk — xarici mənbəyə müraciət yoxdur.
+# Yeni versiya: faylı dəyişin (+ istəsəniz version.txt-i) və deploy edin.
+# Versiyanı env ilə də vermək olar (version.txt-dən üstündür):
+# APK_VERSION=
 ```
 
 > İstehsalda `APP_URL` saytın **public** ünvanı olmalıdır (`https://mtk.vahid.az/`).

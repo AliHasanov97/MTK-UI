@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { APK_LATEST_PATH, APK_MIN_ANDROID } from "@/lib/apkRelease";
+import { APK_LATEST_PATH, APK_MIN_ANDROID } from "@/lib/apkPaths";
 
 type LatestApkResponse = {
   available?: boolean;
@@ -31,9 +31,11 @@ export function ApkVersion() {
     fetch(APK_LATEST_PATH, { signal: controller.signal })
       .then((res) => (res.ok ? (res.json() as Promise<LatestApkResponse>) : null))
       .then((data) => {
-        if (!alive || !data?.available || !data.version) return;
+        if (!alive || !data?.available) return;
+        const version = data.version ? `v${data.version}` : null;
         const size = data.sizeBytes ? formatSize(data.sizeBytes) : null;
-        setMeta([`v${data.version}`, size].filter(Boolean).join(" · "));
+        const parts = [version, size].filter(Boolean);
+        if (parts.length > 0) setMeta(parts.join(" · "));
       })
       .catch(() => {
         /* sus — fallback mətn göstərilir */

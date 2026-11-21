@@ -3,7 +3,8 @@ import { getLatestApk } from "@/lib/apkRelease";
 
 export const dynamic = "force-dynamic";
 
-/** Ən son APK versiyasının məlumatı (UI üçün). Xarici ünvan qaytarılmır. */
+// Mənbə: `public/apk/mtk-app.apk` (layihənin özü) — xarici API-yə müraciət yoxdur.
+/** Ən son APK versiyasının məlumatı (UI üçün). */
 export async function GET() {
   const apk = await getLatestApk();
 

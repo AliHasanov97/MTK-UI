@@ -1,19 +1,24 @@
+import { readFileSync, statSync } from "node:fs";
+import { join } from "node:path";
+import { APK_FILE_NAME } from "./apkPaths";
+
 /**
- * Android tətbiqinin (APK) server tərəfli mənbəyi.
+ * Android tətbiqinin (APK) yeganə mənbəyi — **layihənin özündəki fayl**.
  *
- * Xarici ünvanlar (GitHub) yalnız serverdə qalır — brauzerə heç vaxt
- * göstərilmir. İstifadəçi yalnız `/api/apk` daxili yollarını görür.
+ * Fayl: `public/apk/mtk-app.apk`
+ * Versiya (istəyə bağlı): `public/apk/version.txt` (bir sətir) və ya `APK_VERSION` env.
+ *
+ * GitHub/API-yə heç bir müraciət yoxdur: yeni versiya buraxmaq üçün sadəcə
+ * `public/apk/mtk-app.apk` faylını dəyişmək kifayətdir (istəsəniz
+ * `version.txt`-i də yeniləyin) — deploydan sonra sayt avtomatik yeni faylı verir.
  */
-const REPO = "AliHasanov97/MTK-MOBILE";
-const UPSTREAM_APK_URL = `https://github.com/${REPO}/releases/latest/download/app-release.apk`;
-const UPSTREAM_RELEASE_API = `https://api.github.com/repos/${REPO}/releases/latest`;
 
-/** Brauzerin istifadə etdiyi daxili yollar. */
-export const APK_DOWNLOAD_PATH = "/api/apk";
-export const APK_LATEST_PATH = "/api/apk/latest";
+const APK_DIR = join(process.cwd(), "public", "apk");
+const APK_FILE = join(APK_DIR, APK_FILE_NAME);
+const VERSION_FILE = join(APK_DIR, "version.txt");
 
-/** Tətbiqin minimal Android versiyası (app/build.gradle.kts → minSdk = 26). */
-export const APK_MIN_ANDROID = "Android 8.0";
+/** Faylın brauzerdən açılan ünvanı (Next `public/`-i statik verir). */
+const APK_STATIC_URL = `/apk/${APK_FILE_NAME}`;
 
 export type LatestApk = {
   version: string;
@@ -21,45 +26,56 @@ export type LatestApk = {
   publishedAt: string | null;
 };
 
-type ReleaseAsset = { name?: string; size?: number };
-type ReleaseResponse = { tag_name?: string; published_at?: string | null; assets?: ReleaseAsset[] };
+export type ApkFile = {
+  /** Statik faylın ünvanı. */
+  url: string;
+  /** Faylın ölçüsü (bayt). */
+  sizeBytes: number;
+  /** Faylın son dəyişdirilmə vaxtı (ISO). */
+  modifiedAt: string | null;
+  /** `version.txt` və ya `APK_VERSION` varsa. */
+  version: string;
+};
 
-const TTL_MS = 10 * 60 * 1000;
-let cache: { at: number; value: LatestApk | null } | null = null;
+/** Fayl haqqında məlumat. Fayl yoxdursa `null`. */
+export function getApkFile(): ApkFile | null {
+  let stat;
+  try {
+    stat = statSync(APK_FILE);
+  } catch {
+    return null;
+  }
 
-export function getUpstreamApkUrl(): string {
-  return UPSTREAM_APK_URL;
+  if (!stat.isFile() || stat.size <= 0) return null;
+
+  let version = process.env.APK_VERSION?.trim() ?? "";
+  if (!version) {
+    try {
+      version = readFileSync(VERSION_FILE, "utf8").split(/\r?\n/)[0]?.trim() ?? "";
+    } catch {
+      /* version.txt yoxdur — versiya göstərilməyəcək */
+    }
+  }
+
+  return {
+    url: APK_STATIC_URL,
+    sizeBytes: stat.size,
+    modifiedAt: Number.isNaN(stat.mtimeMs) ? null : new Date(stat.mtimeMs).toISOString(),
+    version,
+  };
 }
 
 /**
- * Ən son buraxılışın məlumatı (versiya, ölçü, tarix). 10 dəqiqə keşlənir;
- * xarici API əlçatmaz olsa `null` qaytarır (UI sadəcə versiyanı göstərmir).
+ * UI üçün metadata. Fayl yoxdursa `null` — düymə səhifəsi xəta göstərir,
+ * versiya sətri isə minimal Android versiyasına düşür.
  */
 export async function getLatestApk(): Promise<LatestApk | null> {
-  if (cache && Date.now() - cache.at < TTL_MS) return cache.value;
+  const file = getApkFile();
+  if (!file) return null;
 
-  let value: LatestApk | null = null;
-  try {
-    const res = await fetch(UPSTREAM_RELEASE_API, {
-      cache: "no-store",
-      headers: { Accept: "application/vnd.github+json" },
-      signal: AbortSignal.timeout(4000),
-    });
-    if (res.ok) {
-      const release = (await res.json()) as ReleaseResponse;
-      const asset = release.assets?.find((a) => a.name?.endsWith(".apk"));
-      if (asset) {
-        value = {
-          version: (release.tag_name ?? "").replace(/^v/i, ""),
-          sizeBytes: asset.size ?? 0,
-          publishedAt: release.published_at ?? null,
-        };
-      }
-    }
-  } catch {
-    value = null;
-  }
-
-  cache = { at: Date.now(), value };
-  return value;
+  return {
+    version: file.version,
+    sizeBytes: file.sizeBytes,
+    publishedAt: file.modifiedAt,
+  };
 }

@@ -1,5 +1,5 @@
 import { getLocale } from "next-intl/server";
-import { APK_DOWNLOAD_PATH } from "@/lib/apkRelease";
+import { APK_DOWNLOAD_PATH } from "@/lib/apkPaths";
 import { DownloadIcon } from "./icons";
 import { ApkVersion } from "./ApkVersion";
 import { getContent } from "../content";
@@ -27,7 +27,7 @@ export async function AndroidApp() {
               </h2>
               <p>{c.text}</p>
               <div className="c-android-actions">
-                <a className="c-btn c-btn-orange" href={APK_DOWNLOAD_PATH} download>
+                <a className="c-btn c-btn-orange" href={APK_DOWNLOAD_PATH}>
                   <DownloadIcon size={17} />
                   {c.download}
                 </a>
