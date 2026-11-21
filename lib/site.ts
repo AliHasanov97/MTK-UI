@@ -27,6 +27,11 @@ export function siteTitle(name: string, locale: string = "az") {
       ? `${name} — Система управления`
       : `${name} — Система управления жилищно-строительным кооперативом`;
   }
+  if (locale === "kk") {
+    return /кооператив/i.test(name)
+      ? `${name} — Басқару жүйесі`
+      : `${name} — Тұрғын үй-құрылыс кооперативін басқару жүйесі`;
+  }
   return /kooperativ/i.test(name)
     ? `${name} — İdarəetmə Sistemi`
     : `${name} — Mənzil-Tikinti Kooperativi İdarəetmə Sistemi`;

@@ -1,5 +1,6 @@
 import az from "../messages/az.json";
 import ru from "../messages/ru.json";
+import kk from "../messages/kk.json";
 import type { Locale } from "./routing";
 
 /**
@@ -8,4 +9,4 @@ import type { Locale } from "./routing";
  */
 export type AppMessages = typeof az;
 
-export const dictionaries: Record<Locale, AppMessages> = { az, ru };
+export const dictionaries: Record<Locale, AppMessages> = { az, ru, kk };

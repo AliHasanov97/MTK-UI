@@ -1,0 +1,121 @@
+{
+  "panel": {
+    "transactions": {
+      "title": "Транзакциялар",
+      "badge": "Автоматты журнал",
+      "lead": "Тұрғындардың төлемдері автоматты түрде кіріс жазбасы ретінде түседі, болдырылмаған төлем болса қайтару жазбасын жасайды.",
+      "note": "Тұрғын/жеткізуші төлемінен пайда болған жазбалар автоматты және жойылмайды — төлем болдырылмаған кезде алдыңғы жазба жойылмайды, оған қарсы (қайтару) жазбасы қосылады. Жеткізушіге/шартқа байланысты емес тікелей шығыстар мен кірістер «Шығыстарды енгізу» / «Қосымша кірістер» бөлімдерінен қосылады.",
+      "summary": {
+        "income": "Кіріс",
+        "expense": "Шығыс",
+        "net": "Таза",
+        "count": "{count, plural, one {# операция} other {# операция}}",
+        "periodAll": "Барлық мерзім",
+        "periodFromBeginning": "басынан",
+        "periodUntilToday": "бүгінге дейін",
+        "periodRange": "{from} – {to}"
+      },
+      "quickRange": {
+        "currentMonth": "Осы ай",
+        "previousMonth": "Өткен ай",
+        "currentYear": "Осы жыл",
+        "all": "Барлығы"
+      },
+      "filters": {
+        "startDate": "Басы",
+        "endDate": "Соңы",
+        "search": "Іздеу",
+        "searchPlaceholder": "Санат немесе ескертпе бойынша…",
+        "kindAria": "Транзакция түрі",
+        "category": "Санат",
+        "kind": {
+          "all": "Барлығы",
+          "income": "Кіріс",
+          "expense": "Шығыс"
+        }
+      },
+      "table": {
+        "title": "Операциялар",
+        "clearCategory": "Санат сүзгісін тазалау ({count})",
+        "count": "{count, plural, one {# жазба} other {# жазба}}",
+        "emptyTitle": "Бұл аралықта транзакция жоқ",
+        "emptyText": "Күн аралығын кеңейтіңіз немесе іздеуді тазалаңыз.",
+        "openDocument": "Байланысты құжатты көру",
+        "columns": {
+          "date": "Күні",
+          "kind": "Түрі",
+          "category": "Санат",
+          "note": "Ескертпе",
+          "amount": "Сома (₼)",
+          "creator": "Құрушы"
+        },
+        "monthMeta": "{count, plural, one {# операция} other {# операция}} · Кіріс {income} · Шығыс {expense}",
+        "monthNet": "Таза {amount}"
+      },
+      "direction": {
+        "Income": "Кіріс",
+        "Expense": "Шығыс"
+      },
+      "method": {
+        "Cash": "Қолма-қол",
+        "BankTransfer": "Банк аударымы",
+        "Card": "Карта"
+      },
+      "paymentStatus": {
+        "Pending": "Күтілуде",
+        "Completed": "Аяқталды"
+      },
+      "purchaseStatus": {
+        "0": "Дайындалуда",
+        "1": "Қабылданды",
+        "2": "Болдырылмады"
+      },
+      "purchaseStatusUnknown": "Белгісіз",
+      "modal": {
+        "titlePurchase": "Сатып алу құжаты",
+        "titleVendorPayment": "Жеткізуші төлемі",
+        "titleResidentPayment": "Тұрғын төлемі",
+        "titleTransaction": "Транзакция құжаты",
+        "transactionHeading": "Транзакция ақпараты",
+        "date": "Күні",
+        "kind": "Түрі",
+        "category": "Санат",
+        "amount": "Сома",
+        "description": "Түсініктеме",
+        "loading": "Байланысты құжат жүктелуде…",
+        "purchaseHeading": "Сатып алу құжаты {number}",
+        "preparingPdf": "PDF дайындалуда…",
+        "downloadPdf": "PDF жүктеу",
+        "purchaseDetails": "Сатып алу мәліметтері",
+        "vendor": "Жеткізуші",
+        "vendorFallback": "Жеткізуші",
+        "status": "Мәртебе",
+        "total": "Жиынтық",
+        "note": "Ескертпе",
+        "purchaseColumns": {
+          "nomenclature": "Номенклатура",
+          "quantity": "Саны",
+          "unitPrice": "Бірлік бағасы",
+          "amount": "Сома"
+        },
+        "nomenclatureFallback": "Номенклатура",
+        "paymentHeading": "Төлем ақпараты",
+        "openingReceipt": "Түбіртек ашылуда…",
+        "viewReceipt": "Түбіртекті көру",
+        "receiptNumber": "Түбіртек №",
+        "payer": "Төлеуші",
+        "property": "Байланысты мүлік",
+        "generalPayment": "Жалпы төлем",
+        "paymentDate": "Күні",
+        "paymentMethod": "Төлем әдісі",
+        "allocationColumns": {
+          "property": "Мүлік",
+          "period": "Кезең",
+          "charge": "Есептеу",
+          "paid": "Төленген"
+        },
+        "monthlyFee": "Айлық төлем"
+      }
+    }
+  }
+}

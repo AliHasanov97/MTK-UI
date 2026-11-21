@@ -1,0 +1,98 @@
+{
+  "panel": {
+    "reports": {
+      "title": "Есептер",
+      "lead": "Барлық пәтерлер мен гараждардың жылдық төлем кестесі — әр ай үшін төленді/төленбеді.",
+      "overviewLead": "Таңдалған айдың кіріс/шығыс есебі — басып шығаруға болатын форматта.",
+      "months": {
+        "short": {
+          "1": "Қаң",
+          "2": "Ақп",
+          "3": "Нау",
+          "4": "Сәу",
+          "5": "Мам",
+          "6": "Мау",
+          "7": "Шіл",
+          "8": "Там",
+          "9": "Қыр",
+          "10": "Қаз",
+          "11": "Қар",
+          "12": "Жел"
+        },
+        "long": {
+          "1": "Қаңтар",
+          "2": "Ақпан",
+          "3": "Наурыз",
+          "4": "Сәуір",
+          "5": "Мамыр",
+          "6": "Маусым",
+          "7": "Шілде",
+          "8": "Тамыз",
+          "9": "Қыркүйек",
+          "10": "Қазан",
+          "11": "Қараша",
+          "12": "Желтоқсан"
+        }
+      },
+      "chart": {
+        "tableTitle": "Жылдық төлем кестесі",
+        "propertyCount": "{count, plural, one {# мүлік} other {# мүлік}}",
+        "exportExcel": "Excel-ге шығару",
+        "exporting": "Жүктелуде…",
+        "propertyTypeAria": "Мүлік түрі",
+        "apartmentsTab": "Пәтерлер",
+        "garagesTab": "Гараждар",
+        "searchPlaceholder": "Іздеу (пәтер, ғимарат, гараж…)",
+        "clearFilters": "Сүзгілерді тазалау ({count})",
+        "filterBuilding": "Ғимарат",
+        "filterProperty": "Мүлік",
+        "filterDebt": "Қарыз",
+        "debtWith": "Қарызы бар",
+        "debtClear": "Қарызы жоқ",
+        "emptyTitle": "Мүлік табылмады",
+        "emptyText": "Бұл іздеуге/сүзгіге сәйкес пәтер немесе гараж жоқ.",
+        "apartmentRow": "Пәтер {number}",
+        "garageRow": "Гараж {number}",
+        "tooltipNoCharge": "Бұл ай үшін есептеу жасалмаған",
+        "tooltipStatus": "Жағдайы: {status}",
+        "tooltipMonthlyFee": "Айлық төлем: {amount}",
+        "tooltipPaid": "Төленді: {amount}",
+        "tooltipRemaining": "Қалдық қарыз: {amount}",
+        "chargeStatus": {
+          "0": "Төленбеген",
+          "1": "Ішінара төленген",
+          "2": "Төленген"
+        }
+      },
+      "summary": {
+        "prevMonth": "Алдыңғы ай",
+        "nextMonth": "Келесі ай",
+        "officialBalance": "Ресми баланс:",
+        "print": "Басып шығару",
+        "pdfPreparing": "PDF дайындалуда…",
+        "downloadPdf": "PDF жүктеу",
+        "reportTitle": "{month} айының есебі ({year})",
+        "incomeBand": "Айлық кірістер туралы есеп (манатпен)",
+        "expenseBand": "Айлық шығыстар туралы есеп (манатпен)",
+        "summaryBand": "Жиынтық есеп (манатпен)",
+        "columns": {
+          "collected": "Ағымдағы айдың нақты жиналымы",
+          "otherIncome": "Басқа кірістер",
+          "previousBalance": "Алдыңғы баланс",
+          "monthlyIncome": "Ағымдағы айдың жалпы кірісі",
+          "category": "Санат",
+          "description": "Сипаттама",
+          "amount": "Сома",
+          "currentMonthlyIncome": "Ағымдағы айлық кіріс",
+          "monthlyBalance": "Айлық жалпы баланс",
+          "totalMonthlyExpense": "Жалпы айлық шығыс",
+          "finalBalance": "Қорытынды баланс"
+        },
+        "emptyExpenses": "Бұл ай бойынша шығыс тіркелмеген.",
+        "totalExpense": "Жалпы шығыс",
+        "preparedOn": "Дайындалған күні: {date}",
+        "officialBalanceAll": "Ресми баланс (барлық мерзім бойынша):"
+      }
+    }
+  }
+}

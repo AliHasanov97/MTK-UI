@@ -1,0 +1,252 @@
+{
+  "panel": {
+    "buildings": {
+      "pages": {
+        "apartments": {
+          "title": "Пәтерлер",
+          "lead": "Барлық пәтерлер мен меншік деректері — ғимарат бойынша сүзуге болады."
+        },
+        "buildingList": {
+          "title": "Ғимараттар",
+          "lead": "Барлық ғимараттар және жаңа ғимарат/пәтер құру."
+        },
+        "buildingDetail": {
+          "title": "Ғимарат",
+          "lead": "Ғимараттың толық мәліметтері, пәтерлері және қаржылық жағдайы."
+        },
+        "apartmentDetail": {
+          "title": "Пәтер",
+          "lead": "Пәтердің толық мәліметтері және меншік деректері."
+        },
+        "garages": {
+          "title": "Гараждар",
+          "lead": "Барлық гараждар мен меншік деректері."
+        },
+        "garageDetail": {
+          "title": "Гараж",
+          "lead": "Гаражтың толық мәліметтері және меншік деректері."
+        },
+        "owners": {
+          "title": "Иелері",
+          "lead": "Барлық пәтер иелері мен байланыс деректері."
+        },
+        "ownerDetail": {
+          "title": "Иесі",
+          "lead": "Пәтер иесінің байланыс деректері және меншік қорытындысы."
+        }
+      },
+      "building": "Ғимарат",
+      "buildings": "Ғимараттар",
+      "apartment": "Пәтер",
+      "apartments": "Пәтерлер",
+      "garage": "Гараж",
+      "garages": "Гараждар",
+      "owner": "Иесі",
+      "owners": "Иелері",
+      "number": "Нөмірі",
+      "floor": "Қабат",
+      "room": "Бөлме",
+      "roomCount": "Бөлме саны",
+      "area": "Ауданы",
+      "areaSqm": "Ауданы (м²)",
+      "ownerColumn": "Иесі",
+      "noOwner": "Иесіз",
+      "floorLabel": "{floor}-қабат",
+      "roomsLabel": "{count} бөлмелі",
+      "areaValue": "{area} м²",
+      "createdBy": "Әрекетті орындады: {name}",
+      "createdByHeader": "Әрекетті орындады",
+      "creator": "Құрушы",
+      "balance": "Баланс",
+      "totalBalance": "Жалпы баланс",
+      "lastPayment": "Соңғы төлем",
+      "openDebt": "Ашық қарыз",
+      "debt": "Қарыз",
+      "debtTag": "Қарыз",
+      "action": "Әрекет",
+      "percentOnly": "{percent}%",
+      "clearFilters": "Сүзгілерді тазалау",
+      "clearFiltersCount": "Сүзгілерді тазалау ({count})",
+      "backToApartments": "Пәтерлерге оралу",
+      "backToProfile": "Профиліме оралу",
+      "backToBuildings": "Ғимараттарға оралу",
+      "goToApartment": "Пәтерге өту →",
+      "denied": "Рұқсатыңыз жоқ",
+      "apartmentNotYours": "Бұл пәтер сіздің атыңызға тіркелмеген.",
+      "garageNotYours": "Бұл гараж сіздің атыңызға тіркелмеген.",
+      "apartmentNotFound": "Пәтер табылмады.",
+      "garageNotFound": "Гараж табылмады.",
+      "ownerNotFound": "Иесі табылмады.",
+      "status": {
+        "Active": "Белсенді",
+        "Vacant": "Бос",
+        "InTransfer": "Ауыстыруда",
+        "Inactive": "Өшірілген",
+        "UnderConstruction": "Құрылыста",
+        "UnderMaintenance": "Жөндеуде"
+      },
+      "garageType": {
+        "OpenParking": "Ашық тұрақ",
+        "CoveredGarage": "Жабық гараж",
+        "Storage": "Қойма орны"
+      },
+      "buildingsList": {
+        "newBuilding": "+ Жаңа ғимарат",
+        "empty": "Әзірге ешбір ғимарат тіркелмеген.",
+        "rowTitle": "Ғимарат бетіне өту",
+        "occupancyShort": "{owned} иелікте, {vacant} бос",
+        "noDebt": "Қарыз жоқ",
+        "debtorsCount": "{count, plural, one {# борышты пәтер} other {# борышты пәтер}}"
+      },
+      "createBuilding": {
+        "title": "Жаңа ғимарат",
+        "street": "Көше",
+        "city": "Қала",
+        "district": "Аудан"
+      },
+      "buildingHero": {
+        "scheme": "Схема",
+        "apartmentTypes": "Пәтер түрлері",
+        "addApartment": "+ Пәтер",
+        "apartmentsStat": "Пәтер",
+        "ownedVacant": "Иелікте / бос",
+        "totalArea": "Жалпы ауданы",
+        "openDebt": "Ашық қарыз",
+        "debtorApartments": "Борышты пәтер"
+      },
+      "apartmentsList": {
+        "searchPlaceholder": "Іздеу (нөмір, ғимарат, иесі, мәртебе…)",
+        "totalPage": "Барлығы {count, plural, one {# пәтер} other {# пәтер}} — {page}/{pages} бет"
+      },
+      "apartmentsSection": {
+        "searchPlaceholder": "Іздеу (пәтер нөмірі, иесі…)",
+        "count": "{count, plural, one {# пәтер} other {# пәтер}}",
+        "debtor": "Борышты",
+        "clear": "Қарызсыз",
+        "emptyBuilding": "Бұл ғимаратта әзірге пәтер жоқ."
+      },
+      "scheme": {
+        "title": "{building} — ғимарат схемасы",
+        "loading": "Схема жүктелуде…",
+        "loadFailed": "Пәтерлер жүктелмеді.",
+        "empty": "Бұл ғимаратта әзірге пәтер жоқ — схема пәтер қосылғаннан кейін пайда болады.",
+        "modeAria": "Схема режимі",
+        "modeOwnership": "Меншік",
+        "modeDebt": "Қарыз",
+        "modeRooms": "Бөлме саны",
+        "categoryOwned": "Иелікте",
+        "categoryVacant": "Бос",
+        "categoryNoDebt": "Қарызсыз",
+        "categoryLowDebt": "Аз қарыз",
+        "categoryHighDebt": "Көп қарыз",
+        "debtBelow": "Қарыз < {amount}",
+        "debtAtLeast": "Қарыз ≥ {amount}",
+        "highlightOnly": "Тек осы топты ерекшелеу",
+        "occupancy": "Толықтық",
+        "occupancyAria": "{owned} / {total} пәтер иелікте",
+        "occupancySummary": "{owned} иелікте · {vacant} бос · {floors} қабат",
+        "debtorsCount": "{count, plural, one {# пәтердің қарызы бар} other {# пәтердің қарызы бар}}",
+        "windowTitle": "Пәтер {number} · {rooms} бөлме · {area} м²",
+        "windowVacant": "бос",
+        "windowDebt": "қарыз {amount}",
+        "windowAria": "Пәтер {number}",
+        "selectedTitle": "Пәтер {number}",
+        "roomArea": "Бөлме / аудан",
+        "noDebt": "Жоқ",
+        "hint": "Толығырақ көру үшін терезеге (пәтерге) басыңыз."
+      },
+      "apartmentDetail": {
+        "title": "Пәтер {number}",
+        "ownerSection": "Иесі",
+        "transferOwnership": "Меншікті ауыстыру",
+        "noOwner": "Бұл пәтердің қазір иесі жоқ (бос).",
+        "assignOwner": "Иесін тағайындау",
+        "ownershipHistory": "Меншік тарихы",
+        "noOwnershipHistory": "Әзірге меншік ауыстыру тіркелмеген.",
+        "previousOwner": "Бұрынғы иесі",
+        "newOwner": "Жаңа иесі",
+        "chargesAndPayments": "Қарыздар мен төлемдер",
+        "assign": "Тағайындау",
+        "checkingDebt": "Қарыз тексерілуде…",
+        "debtCheckFailed": "Қарызды тексеру мүмкін болмады: {error}",
+        "retry": "Қайталау",
+        "debtBlockTransfer": "Бұл пәтер бойынша <strong>{amount}</strong> қалдық қарыз бар. Алдымен қарыз өтелуі керек — қарызы бар пәтерді ауыстыруға болмайды.",
+        "debtCheckAborted": "Қарызды тексеру мүмкін болмады, әрекет тоқтатылды.",
+        "transferBlocked": "Бұл пәтер бойынша {amount} қалдық қарыз бар — ауыстыру мүмкін емес.",
+        "transfer": "Ауыстыру"
+      },
+      "apartmentForm": {
+        "title": "{building} — жаңа пәтер",
+        "created": "Пәтер сәтті құрылды.",
+        "numberLabel": "Пәтер нөмірі",
+        "typeLabel": "Пәтер түрі",
+        "noTypesInBuilding": "Бұл ғимаратта түр жоқ",
+        "selectPlaceholder": "Таңдаңыз…",
+        "addTypeFirst": "Алдымен «Пәтер түрлері» бөлімінен түр қосыңыз.",
+        "typeOption": "{rooms} бөлме — {area} м²"
+      },
+      "apartmentTypes": {
+        "title": "{building} — пәтер түрлері",
+        "empty": "Әзірге ешбір түр қосылмаған.",
+        "add": "Түр қосу"
+      },
+      "garageDetail": {
+        "title": "Гараж {number}",
+        "noOwner": "Бұл гаражтың қазір иесі жоқ (бос).",
+        "removeOwner": "Иесін шығару",
+        "debtBlockRemove": "Бұл гараж бойынша {amount} қалдық қарыз бар. Алдымен қарыз өтелуі керек — қарызы бар гаражтың иесін шығаруға болмайды.",
+        "debtBlockRemoveRich": "Бұл гараж бойынша <strong>{amount}</strong> қалдық қарыз бар. Алдымен қарыз өтелуі керек — қарызы бар гаражтың иесін шығаруға болмайды.",
+        "confirmRemoveOwner": "<strong>{name}</strong> бұл гараж иелігінен шығарылсын ба?",
+        "removing": "Орындалуда…",
+        "remove": "Шығару",
+        "deleteTitle": "Гаражты жою",
+        "confirmDelete": "<strong>Гараж {number}</strong> жойылсын ба? Бұл әрекетті кері қайтару мүмкін емес.",
+        "deleting": "Жойылуда…",
+        "editTitle": "{garage} — өңдеу"
+      },
+      "garagesList": {
+        "searchPlaceholder": "Іздеу (нөмір, түр, иесі…)",
+        "newGarage": "+ Жаңа гараж",
+        "createTitle": "Жаңа гараж",
+        "ownerOptional": "Иесі (міндетті емес)",
+        "totalPage": "Барлығы {count, plural, one {# гараж} other {# гараж}} — {page}/{pages} бет"
+      },
+      "ownersList": {
+        "searchPlaceholder": "Іздеу (аты, e-mail, телефон…)",
+        "newOwner": "+ Жаңа иесі",
+        "fullName": "Аты-жөні",
+        "accountType": "Аккаунт түрі",
+        "registeredUser": "Тіркелген пайдаланушы",
+        "passiveOwner": "Пассив иесі",
+        "active": "Белсенді",
+        "inactive": "Өшірілген",
+        "totalPage": "Барлығы {count, plural, one {# иесі} other {# иесі}} — {page}/{pages} бет",
+        "createTitle": "Жаңа иесі",
+        "createdTitle": "Аккаунты бар иесі құрылды",
+        "createdText": "Пайдаланушы аккаунты сәтті құрылды. Иесі жазбасы артқы режимде автоматты түрде пайда болады — тізімде бірнеше секунд ішінде көрінеді (көрінбесе, бетті жаңартыңыз).",
+        "lastName": "Тегі",
+        "password": "Құпия сөз",
+        "passiveDescription": "Аккаунты жоқ иесі — тек деректерді сақтауға (аккаунт/қарызды қадағалау) арналған, жүйеге кіре алмайды.",
+        "userDescription": "Жүйеге кіре алатын толық пайдаланушы аккаунты құрылады және автоматты түрде иесі ретінде тіркеледі."
+      },
+      "ownerDetail": {
+        "tabApartments": "Пәтерлер",
+        "tabGarages": "Гараждар",
+        "tabCharges": "Есептеулер",
+        "tabPayments": "Төлемдер",
+        "passiveOwnerNoAccount": "Пассив иесі (аккаунты жоқ)",
+        "linkToAccount": "Аккаунтқа байлау",
+        "noApartments": "Бұл иесінің атына ешбір пәтер тіркелмеген.",
+        "noGarages": "Бұл иесінің атына ешбір гараж тіркелмеген.",
+        "linkText": "Бұл пассив иесін бар пайдаланушы аккаунтына байлаңыз, сонда ол өзі жүйеге кіре алады. Байлағаннан кейін сол пайдаланушыға «owner» (Пәтер иесі) рөлін жеке Сәйкестендіру → Рөлдер бөлімінен беруді ұмытпаңыз.",
+        "link": "Байлау"
+      },
+      "pickers": {
+        "change": "Өзгерту",
+        "apartmentOption": "Пәтер {number} — {building}",
+        "apartmentSearchPlaceholder": "Пәтер нөмірі немесе ғимарат атауы бойынша іздеу…",
+        "ownerSearchPlaceholder": "Аты, email немесе телефон бойынша іздеу…"
+      }
+    }
+  }
+}

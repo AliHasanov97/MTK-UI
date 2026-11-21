@@ -1,0 +1,207 @@
+{
+  "panel": {
+    "inventory": {
+      "categories": {
+        "Material": "Материал",
+        "Equipment": "Жабдық",
+        "Service": "Қызмет",
+        "Supply": "Жабдықтау",
+        "Other": "Басқа"
+      },
+      "purchaseStatus": {
+        "0": "Дайындалуда",
+        "1": "Қабылданды",
+        "2": "Болдырылмады",
+        "unknown": "Белгісіз"
+      },
+      "recordStatus": {
+        "active": "Белсенді",
+        "inactive": "Өшірілген"
+      },
+      "fields": {
+        "material": "Материал",
+        "nomenclature": "Номенклатура",
+        "invoice": "Шот-фактура",
+        "document": "Құжат",
+        "total": "Жалпы",
+        "currentStock": "Ағымдағы қалдық",
+        "unit": "Өлшем бірлігі",
+        "category": "Санат",
+        "minStock": "Ең аз қор",
+        "minStockFull": "Ең аз қор",
+        "lastTransaction": "Соңғы операция",
+        "stock": "Қалдық",
+        "deficit": "Жетіспейді",
+        "purchasePrice": "Сатып алу бағасы",
+        "unitPurchasePrice": "Бірлік сатып алу бағасы",
+        "lineTotal": "Жол сомасы",
+        "vendor": "Жеткізуші",
+        "lineCount": "Жол саны",
+        "issueNumber": "Құжат нөмірі",
+        "onHand": "Қоймадағы",
+        "description": "Сипаттама"
+      },
+      "pages": {
+        "warehouse": {
+          "title": "Қойма",
+          "badge": "Қойма",
+          "lead": "Материалдардың нақты уақыттағы қалдықтары. Кіріс қалдықты көбейтеді, шығыс азайтады."
+        },
+        "materials": {
+          "title": "Материалдар",
+          "badge": "Номенклатура",
+          "lead": "Қоймада қолданылатын тауарлар мен қызметтердің номенклатура тізілімі. Әр материалдың бірегей коды, санаты және өлшем бірлігі бар."
+        },
+        "receipts": {
+          "title": "Кірістер",
+          "badge": "Кіріс",
+          "lead": "Қоймаға келген тауарлар. Тауарлар «Төлемдер» бөліміндегі сатып алуларда алынады және сол жерде қабылданады — бұл бет тек сол қабылдаулардың тарихын көрсетеді."
+        },
+        "issues": {
+          "title": "Шығыстар",
+          "badge": "Шығыс",
+          "lead": "Шығыс құжаттары және қойма журналы. Құжат жасалған бойда қор азаяды."
+        },
+        "issueDetail": {
+          "title": "Шығыс құжаты",
+          "back": "← Шығыстарға оралу",
+          "lead": "Құжат, жолдар және шығарылған номенклатуралар."
+        },
+        "nomenclatureDetail": {
+          "title": "Номенклатура ақпараты",
+          "back": "← Материалдарға оралу",
+          "lead": "Материал деректері және бұрынғы сатып алу бағалары."
+        }
+      },
+      "actions": {
+        "newIssue": "+ Жаңа шығыс",
+        "newMaterial": "+ Жаңа материал",
+        "addNomenclature": "+ Номенклатура қосу",
+        "record": "Тіркеу",
+        "recording": "Тіркелуде…",
+        "recordIssue": "Шығысты тіркеу",
+        "details": "Толығырақ"
+      },
+      "movement": {
+        "typeReceipt": "Кіріс",
+        "typeIssue": "Шығыс",
+        "totalEntries": "жалпы жазба",
+        "thisMonth": "Осы ай",
+        "materialKinds": "{count, plural, one {# материал түрі} other {# материал түрі}}",
+        "totalAmount": "Жалпы сома",
+        "materialKindLabel": "Материал түрі",
+        "distinctIssued": "түрлі материал шығарылды",
+        "searchReceipt": "Іздеу (код, материал, шот-фактура, ескертпе…)",
+        "searchIssue": "Іздеу (код, материал, санат, ескертпе…)",
+        "receiptsTitle": "Кірістер",
+        "issuesTitle": "Шығыстар",
+        "visibleCount": "{count, plural, one {# жазба} other {# жазба}}",
+        "emptyReceipts": "Әзірге кіріс жоқ — сатып алулар «Төлемдер» бөлімінде қабылданады.",
+        "emptyIssues": "Әзірге шығыс жоқ.",
+        "viewInvoice": "Шот-фактураны көру",
+        "viewDocument": "Құжатты көру",
+        "noMaterials": "Материал жоқ",
+        "newIssue": "Жаңа шығыс",
+        "materialRequired": "Материал таңдалуы керек.",
+        "quantityPositive": "Саны 0-ден үлкен болуы керек.",
+        "issueRecorded": "Шығыс тіркелді."
+      },
+      "warehouse": {
+        "segmentsLabel": "Бөлім",
+        "stockTab": "Қалдықтар",
+        "lowTab": "Аз қалған",
+        "inStock": "Қоймада бар",
+        "inStockCaption": "материал қалдықта",
+        "low": "Аз қалған",
+        "lowCaption": "ең аз қордан төмен",
+        "out": "Таусылды",
+        "outCaption": "қалдығы нөлге тең",
+        "searchPlaceholder": "Іздеу (код, атауы…)",
+        "stockTitle": "Қойма қалдықтары",
+        "materialCount": "{count, plural, one {# материал} other {# материал}}",
+        "notFoundTitle": "Материал табылмады",
+        "notFoundSearch": "Бұл іздеуге сәйкес материал табылмады.",
+        "notFoundEmpty": "Әзірге ешбір материал қосылмаған.",
+        "lowTitle": "Ең аз қордан төмен",
+        "allSufficientTitle": "Барлық қор жеткілікті",
+        "allSufficientText": "Ешбір материал ең аз қор деңгейінен төмен емес.",
+        "stockStatus": {
+          "ok": "Жеткілікті",
+          "low": "Аз қалды",
+          "out": "Таусылды",
+          "none": "Енгізілмеген"
+        }
+      },
+      "materials": {
+        "searchPlaceholder": "Іздеу (код, атауы…)",
+        "registerTitle": "Материалдар тізілімі",
+        "count": "{count, plural, one {# жазба} other {# жазба}}",
+        "noResults": "Нәтиже табылмады.",
+        "purchaseHistory": "Сатып алу тарихы",
+        "deleteConfirm": "«{name}» жойылсын ба?",
+        "historyTitle": "{name} — сатып алу тарихы",
+        "historyEmpty": "Бұл материал бойынша сатып алу жазбасы жоқ.",
+        "viewInvoice": "Шот-фактураны көру",
+        "formNew": "Жаңа материал",
+        "formEdit": "Материалды өңдеу",
+        "minStockNegative": "Ең аз қор деңгейі теріс болмауы керек."
+      },
+      "nomenclature": {
+        "errorDenied": "Бұл деректерді көруге рұқсатыңыз жоқ.",
+        "errorNotFound": "Номенклатура табылмады.",
+        "loadFailed": "Деректер жүктелмеді",
+        "backToList": "Материалдарға оралу",
+        "loading": "Деректер жүктелуде…",
+        "generalInfo": "Жалпы ақпарат",
+        "lastPurchasePrice": "Соңғы сатып алу бағасы",
+        "vendorUnknown": "Жеткізуші белгісіз",
+        "noAcceptedPurchase": "Қабылданған сатып алу жазбасы жоқ.",
+        "previousPrices": "Бұрынғы сатып алу бағалары",
+        "neverPurchased": "Бұл номенклатура әзірге сатып алынбаған.",
+        "viewPurchase": "Сатып алуды көру",
+        "issuesTitle": "Бұл номенклатура бойынша шығыстар",
+        "noIssues": "Бұл номенклатура бойынша әзірге шығыс жазбасы жоқ."
+      },
+      "issues": {
+        "tabsLabel": "Шығыс бөлімдері",
+        "tabDocuments": "Құжаттар",
+        "tabJournal": "Журнал",
+        "searchPlaceholder": "Іздеу (құжат нөмірі, ескертпе…)",
+        "noResults": "Нәтиже табылмады.",
+        "empty": "Әзірге шығыс құжаты жоқ — «Жаңа шығыс» арқылы жасаңыз.",
+        "rowAria": "{number} құжатының толық мәліметін ашу",
+        "pagination": "Барлығы {count} құжат — {page}/{pages} бет",
+        "newDocument": "Жаңа шығыс құжаты",
+        "issueDate": "Шығыс күні",
+        "dateRequired": "Шығыс күнін енгізіңіз.",
+        "linesRequired": "Кемінде бір номенклатура қосыңыз.",
+        "invalidLines": "Әр жолда номенклатура мен оң санды таңдаңыз.",
+        "insufficientStock": "«{name}» бойынша қалдық жеткіліксіз. Қолжетімді: {count}.",
+        "nomenclatureFallback": "Номенклатура",
+        "linesAria": "Шығыс жолдары",
+        "linesTitle": "Шығыс жолдары",
+        "linesHint": "Номенклатураларды жаппай таңдап, санын және ескертпені енгізіңіз. Құжат жасалған бойда қордан шегеріледі.",
+        "loadingNomenclatures": "Номенклатуралар жүктелуде…",
+        "lineActionsAria": "Жол әрекеті",
+        "quantityAria": "{name} саны",
+        "noteAria": "{name} ескертпесі",
+        "removeAria": "{name} жолын жою",
+        "emptyLines": "Шығысқа қосылған номенклатура жоқ — «Номенклатура қосу» түймесімен таңдаңыз.",
+        "bulkTitle": "Жаппай шығыс қосу"
+      },
+      "issueDetail": {
+        "loadFailed": "Шығыс құжаты алынбады",
+        "errorDenied": "Бұл құжатты көруге рұқсатыңыз жоқ.",
+        "errorNotFound": "Шығыс құжаты табылмады.",
+        "statusPrefix": "Деректер жүктелмеді",
+        "backToList": "Тізімге оралу",
+        "loading": "Шығыс құжаты жүктелуде…",
+        "generalInfo": "Жалпы ақпарат",
+        "status": "Мәртебе",
+        "registered": "Тіркелді",
+        "linesTitle": "Шығыс жолдары",
+        "noLines": "Бұл құжат үшін жол деректері жоқ."
+      }
+    }
+  }
+}

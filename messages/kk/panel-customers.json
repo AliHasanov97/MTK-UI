@@ -1,0 +1,145 @@
+{
+  "panel": {
+    "customers": {
+      "title": "Клиенттер",
+      "lead": "Бізге төлем жасайтын сыртқы тараптар. Жеткізушілерден айырмашылығы, клиенттер бізге қарыздар.",
+      "badge": "Кіріс",
+      "segments": {
+        "label": "Бөлім",
+        "customers": "Клиенттер",
+        "debts": "Қарыздар"
+      },
+      "type": {
+        "LegalEntity": "Заңды тұлға",
+        "Individual": "Жеке тұлға",
+        "SoleProprietor": "Жеке кәсіпкер"
+      },
+      "list": {
+        "searchPlaceholder": "Іздеу (аты, БСН, басшы, e-mail…)",
+        "newCustomer": "+ Жаңа клиент",
+        "registry": "Клиенттер тізілімі",
+        "count": "{count} жазба",
+        "columns": {
+          "customer": "Клиент",
+          "contact": "Байланыс",
+          "voen": "БСН",
+          "status": "Мәртебе"
+        },
+        "noResults": "Нәтиже табылмады.",
+        "active": "Белсенді",
+        "suspended": "Тоқтатылған",
+        "edit": "Өңдеу",
+        "suspend": "Тоқтату",
+        "activate": "Іске қосу",
+        "delete": "Жою",
+        "confirmDelete": "{name} жойылсын ба? Бұл әрекетті кері қайтару мүмкін емес."
+      },
+      "debts": {
+        "summaryAria": "Клиент қарыздарының қорытындысы",
+        "openLabel": "Күтілетін түсім",
+        "paidLabel": "Түсті",
+        "searchPlaceholder": "Клиент, қызмет немесе кезең бойынша іздеу",
+        "scopeAria": "Қарыз ауқымы",
+        "scopeOpen": "Ашық қарыздар",
+        "scopeAll": "Барлығы",
+        "writeCharge": "+ Қарыз жазу",
+        "emptyOpenTitle": "Ашық қарыз жоқ",
+        "emptyNoneTitle": "Сәйкес қарыз табылмады",
+        "emptyText": "Клиент қарыздары шарт бойынша әр айдың 1-інде автоматты түрде жасалады, қаласаңыз «Қарыз жазу» арқылы қолмен де қоса аласыз.",
+        "groupAria": "{name} қарыздары",
+        "chargesCount": "{count, plural, one {# есептеу} other {# есептеу}}",
+        "totalRemaining": "Жалпы қалдық",
+        "receivePayment": "Төлем қабылдау",
+        "note": "Клиент төлемдері транзакциялар журналында кіріс ретінде көрсетіледі. Қарыздан артық төлем аванс ретінде қалады және келесі қарызға автоматты түрде қолданылады.",
+        "confirmCancel": "«{description}» қарызы болдырылмасын ба?",
+        "customerFallback": "Клиент"
+      },
+      "form": {
+        "editTitle": "Клиентті өңдеу",
+        "createTitle": "Жаңа клиент",
+        "name": "Атауы",
+        "type": "Түрі",
+        "voen": "БСН",
+        "director": "Басшы / өкіл",
+        "phone": "Телефон",
+        "email": "E-mail",
+        "address": "Мекенжай",
+        "note": "Ескертпе",
+        "save": "Сақтау",
+        "create": "Құру"
+      },
+      "chargeModal": {
+        "title": "Клиентке қарыз жазу",
+        "customer": "Клиент",
+        "selectRequired": "Клиентті таңдаңыз.",
+        "positiveAmount": "Сома оң болуы керек.",
+        "loadingCustomers": "Клиенттер жүктелуде…",
+        "noActiveCustomers": "Белсенді клиент жоқ.",
+        "customerPlaceholder": "Клиентті таңдаңыз…",
+        "description": "Сипаттама",
+        "descriptionPlaceholder": "мысалы, Қосымша қызмет төлемі",
+        "amountLabel": "Сома (₼)",
+        "dueDate": "Төлемнің соңғы күні",
+        "submit": "Жазу"
+      },
+      "receiveModal": {
+        "title": "Клиенттен төлем",
+        "remaining": "қалдық қарыз",
+        "amountLabel": "Сома (₼)",
+        "positiveAmount": "Төлем сомасы оң болуы керек.",
+        "method": "Төлем әдісі",
+        "methods": {
+          "Cash": "Қолма-қол",
+          "BankTransfer": "Банк аударымы",
+          "Card": "Карта"
+        },
+        "notes": "Ескертпе",
+        "hint": "Төлем ең ескі қарыздан бастап жабылады, артық бөлігі аванс ретінде қалады.",
+        "submit": "Қабылдау"
+      },
+      "detail": {
+        "title": "Клиент",
+        "lead": "Клиенттің байланыс деректері, шарттары, қарыздары және төлем тарихы.",
+        "notFound": "Клиент табылмады.",
+        "back": "← Клиенттерге оралу",
+        "voen": "БСН: {value}",
+        "executedBy": "Әрекетті орындады",
+        "writeCharge": "+ Қарыз жазу",
+        "receivePayment": "Төлем қабылдау",
+        "active": "Белсенді",
+        "suspended": "Тоқтатылған",
+        "openDebt": "Ашық қарыз",
+        "advance": "Аванс",
+        "overdue": "Мерзімі өткен",
+        "lastPayment": "Соңғы төлем",
+        "contractsTitle": "Шарттар",
+        "noContracts": "Бұл клиентпен әзірге шарт жасалмаған.",
+        "contractColumns": {
+          "number": "Нөмірі",
+          "term": "Мерзімі",
+          "status": "Мәртебе"
+        },
+        "debtsTitle": "Қарыздар",
+        "noDebts": "Әзірге ешбір қарыз қалыптаспаған.",
+        "debtColumns": {
+          "description": "Сипаттама",
+          "period": "Кезең",
+          "amount": "Сома (₼)",
+          "paid": "Төленді (₼)",
+          "outstanding": "Қалдық (₼)",
+          "status": "Мәртебе"
+        },
+        "overdueNote": "Соңғы мерзім {date} — мерзімі өтті",
+        "cancel": "Болдырмау",
+        "confirmCancel": "«{description}» қарызы болдырылмасын ба?",
+        "paymentsTitle": "Кірген төлемдер",
+        "related": {
+          "debts": "Қарыздар",
+          "payments": "Төлемдер",
+          "advance": "Аванс",
+          "contracts": "Шарттар"
+        }
+      }
+    }
+  }
+}
