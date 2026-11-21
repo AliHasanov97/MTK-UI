@@ -155,6 +155,7 @@ export function ArticleFormModal({
           <select id="art-language" value={language} onChange={(e) => setLanguage(e.target.value)}>
             <option value="az">{tLang("az")}</option>
             <option value="ru">{tLang("ru")}</option>
+            <option value="kk">{tLang("kk")}</option>
           </select>
           <span className="ap-sub">{t("languageHint")}</span>
         </div>

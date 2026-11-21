@@ -237,8 +237,8 @@ export async function LatestNews() {
             })}
           </div>
         )}
-        {/* Xəbər məzmunu hələ yalnız AZ-dır — RU səhifədə qeyd göstərilir. */}
-        {locale === "ru" && articles.length > 0 && (
+        {/* Xəbər məzmunu hələ yalnız AZ-dır — AZ olmayan səhifələrdə qeyd göstərilir. */}
+        {locale !== "az" && articles.length > 0 && (
           <p className="c-news-empty">{t("contentAzOnly")}</p>
         )}
       </div>

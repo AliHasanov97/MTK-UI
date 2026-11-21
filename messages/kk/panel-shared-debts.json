@@ -1,0 +1,30 @@
+{
+  "panel": {
+    "sharedDebts": {
+      "columns": {
+        "service": "Қызмет",
+        "period": "Кезең",
+        "dueDate": "Соңғы мерзім",
+        "amount": "Сома",
+        "paid": "Төленді",
+        "outstanding": "Қалдық",
+        "status": "Мәртебе"
+      },
+      "serviceCharge": "Қызмет қарызы",
+      "overdue": "мерзімі өтті",
+      "overdueBadge": "Мерзімі өтті",
+      "status": {
+        "Unpaid": "Төленбеген",
+        "PartiallyPaid": "Ішінара төленген",
+        "Paid": "Төленген",
+        "Cancelled": "Болдырылмаған"
+      },
+      "summary": {
+        "overdueLabel": "Мерзімі өткен",
+        "openCount": "{count, plural, one {# төленбеген есептеу} other {# төленбеген есептеу}}",
+        "overdueCount": "{count, plural, one {# қарыздың мерзімі өтті} other {# қарыздың мерзімі өтті}}",
+        "allPeriods": "Барлық кезеңдер бойынша"
+      }
+    }
+  }
+}

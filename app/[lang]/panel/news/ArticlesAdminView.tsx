@@ -172,6 +172,7 @@ export function ArticlesAdminView() {
           <option value="">{tc("all")}</option>
           <option value="az">{t("languages.az")}</option>
           <option value="ru">{t("languages.ru")}</option>
+          <option value="kk">{t("languages.kk")}</option>
         </select>
       </div>
 

@@ -51,6 +51,8 @@ export function formatDecimal(value: number, locale = "az", minFraction = 0, max
 /** "1.234,56 ₼" (az) / "1 234,56 ₼" (ru) — valyuta simvolu hər iki dildə eynidir. */
 export function formatMoney(value: number, locale = "az"): string {
   if (locale === "az") return `${azNumber(value, 2, 2)}\u00A0₼`;
+  // Qazax dilində `Intl` valyuta simvolunu "AZN" kimi verə bilər — simvol sabitdir.
+  if (locale === "kk") return `${formatDecimal(value, "kk", 2, 2)}\u00A0₼`;
 
   const key = `${locale}:money`;
   let formatter = moneyFormatters.get(key);
@@ -85,9 +87,9 @@ export function dateOnly(iso: string | null | undefined, locale = "az"): string 
   const date = new Date(iso);
   if (Number.isNaN(date.getTime())) return "—";
 
-  // AZ üçün Intl-dən asılı olmayan sabit format: gg.aa.iiii (Asia/Baku).
+  // AZ və KK üçün Intl-dən asılı olmayan sabit format: gg.aa.iiii (Asia/Baku).
   // `en-GB` həmişə mövcuddur və gün/ay/il sırasını dəyişmir.
-  if (locale === "az") {
+  if (locale === "az" || locale === "kk") {
     const parts = new Intl.DateTimeFormat("en-GB", {
       day: "2-digit",
       month: "2-digit",

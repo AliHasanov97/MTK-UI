@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-type Lang = "az" | "ru";
+type Lang = "az" | "ru" | "kk";
 
 const COPY: Record<Lang, { title: string; text: string; retry: string; home: string; digest: string }> = {
   az: {
@@ -18,6 +18,13 @@ const COPY: Record<Lang, { title: string; text: string; retry: string; home: str
     retry: "Повторить",
     home: "Главная",
     digest: "Код ошибки",
+  },
+  kk: {
+    title: "Жүйеде маңызды қате орын алды",
+    text: "Бет жүктелмеді. Қайталап көріңіз; қате қайталанса, кейінірек оралыңыз немесе әкімшілікке хабарласыңыз.",
+    retry: "Қайталау",
+    home: "Басты бет",
+    digest: "Қате коды",
   },
 };
 
@@ -36,6 +43,7 @@ export default function GlobalError({ error, retry }: { error: Error & { digest?
     // `useLocale()` yoxdur, URL isə SSR-də əlçatan deyil.
     // eslint-disable-next-line react-hooks/set-state-in-effect
     if (window.location.pathname.split("/")[1] === "ru") setLang("ru");
+    else if (window.location.pathname.split("/")[1] === "kk") setLang("kk");
   }, [error]);
 
   const t = COPY[lang];

@@ -321,6 +321,26 @@ html[data-theme="dark"] .lp-root {
   background: rgba(255, 255, 255, 0.12);
 }
 
+/* Dil düyməsi tünd yuxarı paneldə “tema” düyməsi ilə eyni fonda görünür
+   (ağ qutu kimi seçilməsin). Spesifiklik dark tema qaydalarını da üstələyir. */
+.lp-root .lang-select .lang-select-trigger {
+  width: 38px;
+  padding: 0;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.lp-root .lang-select .lang-select-trigger:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.lp-root .lang-select .lang-select-globe {
+  color: rgba(255, 255, 255, 0.82);
+}
+
 html[data-theme="dark"] .lp-root .theme-toggle {
   background: rgba(255, 255, 255, 0.06);
   border-color: rgba(255, 255, 255, 0.18);

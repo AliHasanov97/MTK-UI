@@ -1,0 +1,3406 @@
+{
+  "meta": {
+    "description": "Ауылдағы ғимараттар, пәтерлер, коммуналдық шоттар, қаржы, инвентарь және қызметкерлер үшін бірыңғай басқару жүйесі.",
+    "brandSubtitle": "Басқару жүйесі"
+  },
+  "common": {
+    "loading": "Жүктелуде…",
+    "back": "← Артқа оралу",
+    "home": "Басты бет",
+    "homeAria": "{name} басты беті",
+    "retry": "Қайталап көру",
+    "panel": "Панельге өту",
+    "done": "Әрекет орындалды.",
+    "errorCode": "Қате коды: {code}",
+    "errorCodeLabel": "Қате коды",
+    "themeToggleAria": "Ашық / қараңғы режимді ауыстыру",
+    "themeTitle": "Ашық / қараңғы режим",
+    "backToTop": "Жоғарыға оралу",
+    "contentAzOnly": "Жаңалық мазмұны қазіргі уақытта тек әзірбайжан тілінде.",
+    "fallbackColumn": "Ақпарат"
+  },
+  "lang": {
+    "label": "Тіл",
+    "az": "AZ",
+    "ru": "RU",
+    "kk": "KK",
+    "azName": "Әзірбайжан тілі",
+    "ruName": "Орыс тілі",
+    "kkName": "Қазақ тілі"
+  },
+  "nav": {
+    "mainMenu": "Негізгі мәзір",
+    "mobileMenu": "Мобильді мәзір",
+    "home": "Басты",
+    "breadcrumb": "Бет жолы",
+    "sistem": "Жүйе",
+    "telimat": "Нұсқаулық",
+    "xeberler": "Жаңалықтар",
+    "haqqimizda": "Біз туралы",
+    "faq": "FAQ",
+    "elaqe": "Байланыс"
+  },
+  "video": {
+    "play": "Ойнату",
+    "pause": "Кідірту",
+    "replay": "Бейнені қайта ойнату",
+    "playVideo": "Бейнені ойнату",
+    "position": "Бейне орны",
+    "unmute": "Дыбысты қосу",
+    "mute": "Дыбысты өшіру",
+    "fullscreen": "Толық экран",
+    "exitFullscreen": "Толық экраннан шығу",
+    "loadError": "Бейне жүктелмеді. YouTube сілтемесін және embed рұқсатын тексеріңіз."
+  },
+  "confirm": {
+    "deleteTitle": "Жоюды растаңыз",
+    "cancelTitle": "Болдырмауды растаңыз",
+    "defaultTitle": "Растау қажет",
+    "deleteConfirm": "Иә, жою",
+    "cancelConfirm": "Иә, болдырмау",
+    "defaultConfirm": "Иә, растау",
+    "no": "Жоқ"
+  },
+  "assistant": {
+    "title": "AI көмекші",
+    "subtitle": "Пәтер, қарыз және төлемдер туралы сұраңыз",
+    "newConversation": "Жаңа әңгіме",
+    "clearTitle": "Әңгімені тазалау",
+    "close": "Жабу",
+    "openAria": "AI көмекшіні ашу",
+    "closeAria": "AI көмекшіні жабу",
+    "fabLabel": "AI көмекші",
+    "fabClose": "Жабу",
+    "closeChatAria": "Әңгімені жабу",
+    "conversationAria": "Әңгіме",
+    "emptyTitle": "Қалай көмектесе аламын?",
+    "emptyText": "Пәтер нөмірін, иесінің атын немесе соманы жазу жеткілікті.",
+    "suggestions": [
+      "290-пәтердің қарызы қанша?",
+      "Бұл ай қанша төлем жиналды?",
+      "Қазіргі тарифтер қандай?",
+      "Кассада қанша ақша бар?"
+    ],
+    "thinkingAria": "Жауап дайындалуда",
+    "downloading": "Жүктелуде…",
+    "downloadPdf": "PDF жүктеу",
+    "closeDownloadAria": "Жүктеу картасын жабу",
+    "inputPlaceholder": "Мысалы: 290-пәтер 100 манат төледі",
+    "inputAria": "Хабарламаңыз",
+    "micStopAria": "Дыбысты тоқтату",
+    "micStartAria": "Дауыспен жазу",
+    "micStopTitle": "Тоқтату",
+    "micStartTitle": "Дауыспен жазу",
+    "sendAria": "Жіберу",
+    "sendTitle": "Жіберу (Enter)",
+    "listening": "Тыңдап тұрмын… сөйлеңіз",
+    "hintEnter": "Enter — жіберу",
+    "hintMic": "Микрофон — дауыспен жазу",
+    "hintConfirm": "Төлем тек растаумен тіркеледі",
+    "cancel": "Болдырмау",
+    "confirm": "Растау",
+    "executing": "Орындалуда…",
+    "paymentIncomplete": "Төлем деректері толық емес. Сұрақты қайта қойыңыз.",
+    "actionIncomplete": "Әрекет деректері толық емес. Сұрақты қайта қойыңыз.",
+    "paymentRecorded": "Төлем тіркелді: {amount} ₼. Түбіртекті төменнен жүктей аласыз.",
+    "receiptTitle": "Төлем түбіртегі",
+    "receiptDownload": "Түбіртекті жүктеу (PDF)",
+    "done": "Әрекет орындалды.",
+    "sessionExpired": "Сеанс мерзімі бітті. Қайта кіріңіз.",
+    "httpError": "Қате орын алды (HTTP {status}).",
+    "unexpectedError": "Күтпеген қате орын алды.",
+    "speechUnsupported": "Бұл браузер дауыспен жазуды қолдамайды.",
+    "micError": "Микрофонды іске қосу мүмкін болмады.",
+    "micNotAllowed": "Микрофонға рұқсат берілмеді. Браузер параметрлерінен рұқсатты қосыңыз.",
+    "micBlocked": "Микрофон бұл браузерде бұғатталған.",
+    "micNotFound": "Микрофон табылмады.",
+    "micNoSpeech": "Дыбыс естілмеді — қайталап көріңіз.",
+    "micNetwork": "Сөйлеуді тану қызметіне қосылу мүмкін болмады.",
+    "micLanguageUnsupported": "Бұл тіл браузерде дауыспен танылмайды.",
+    "micGenericError": "Дыбыс танылмады. Қайталап көріңіз."
+  },
+  "dateInput": {
+    "selectMonth": "Айды таңдаңыз",
+    "datePlaceholder": "кк.аа.жжжж",
+    "openCalendar": "Күнтізбені ашу",
+    "selectDate": "Күнді таңдау",
+    "prevMonth": "Алдыңғы ай",
+    "prevYear": "Алдыңғы жыл",
+    "nextMonth": "Келесі ай",
+    "nextYear": "Келесі жыл",
+    "today": "Бүгін",
+    "thisMonth": "Осы ай",
+    "clear": "Тазалау"
+  },
+  "editor": {
+    "write": "Жазу",
+    "preview": "Алдын ала қарау",
+    "placeholder": "Мәтінді жазыңыз. Құралдар тақтасынан форматтау қосыңыз.\nАбзацтарды бос жолмен бөліңіз.",
+    "emptyPreview": "Алдын ала қарау үшін мәтін жазыңыз.",
+    "tools": {
+      "bold": "Қалың (Ctrl+B)",
+      "italic": "Курсив (Ctrl+I)",
+      "underline": "Астын сызу (Ctrl+U)",
+      "strike": "Үстін сызу",
+      "h2": "Үлкен тақырып",
+      "h3": "Кіші тақырып",
+      "bulletList": "Таңбаланған тізім",
+      "numberedList": "Нөмірленген тізім",
+      "quote": "Дәйексөз",
+      "link": "Сілтеме",
+      "image": "Сурет (мекенжаймен)",
+      "hr": "Бөлгіш сызық"
+    },
+    "labels": {
+      "bulletList": "• Тізім",
+      "numberedList": "1. Тізім",
+      "quote": "❝ Дәйексөз",
+      "link": "Сілтеме",
+      "image": "Сурет"
+    },
+    "insert": {
+      "bold": "қалың мәтін",
+      "italic": "курсив мәтін",
+      "underline": "мәтін",
+      "strike": "мәтін",
+      "h2": "Тақырып",
+      "h3": "Қосымша тақырып",
+      "bulletList": "тармақ",
+      "numberedList": "тармақ",
+      "quote": "дәйексөз",
+      "link": "сілтеме мәтіні",
+      "image": "https://…"
+    }
+  },
+  "auth": {
+    "login": "Кіру",
+    "logout": "Шығу",
+    "manageAccount": "Аккаунтты басқару",
+    "panel": "Панельге өту",
+    "roleNone": "Рөл тағайындалмаған",
+    "loginFailed": "Кіру сәтсіз аяқталды",
+    "signingIn": "Кіру орындалуда…",
+    "pleaseWait": "Күте тұрыңыз.",
+    "backHome": "Басты бетке оралу",
+    "callbackNoCode": "Кіру коды табылмады.",
+    "callbackNoSession": "Кіру сеансы аяқталды. Қайталап көріңіз.",
+    "callbackExchangeFailed": "Токен алмасуы сәтсіз аяқталды."
+  },
+  "notFound": {
+    "metaTitle": "Бет табылмады",
+    "title": "Бет табылмады",
+    "text": "Іздеген бетіңіз жоқ, жойылған немесе мекенжайы өзгерген. Мекенжайды тексеріңіз немесе басты бетке оралыңыз.",
+    "usefulLinks": "Пайдалы сілтемелер",
+    "backHome": "Басты бетке оралу"
+  },
+  "error": {
+    "title": "Күтпеген қате орын алды",
+    "text": "Бетті жүктеу кезінде мәселе туындады. Бұл уақытша болуы мүмкін, қайталап көріңіз. Жалғасса, әкімшілікке хабарласыңыз.",
+    "criticalTitle": "Жүйеде маңызды қате орын алды",
+    "criticalText": "Бет жүктелмеді. Қайталап көріңіз; жалғасса, кейінірек оралыңыз немесе әкімшілікке хабарласыңыз.",
+    "metaTitle": "Күтпеген қате"
+  },
+  "panel": {
+    "users": {
+      "pages": {
+        "list": {
+          "title": "Пайдаланушылар",
+          "lead": "Жүйедегі пайдаланушыларды басқарыңыз, рөл тағайындаңыз."
+        }
+      },
+      "searchPlaceholder": "Іздеу (аты, e-mail, телефон)…",
+      "newUser": "+ Жаңа пайдаланушы",
+      "empty": "Нәтиже табылмады.",
+      "table": {
+        "fullName": "Аты-жөні",
+        "email": "E-mail",
+        "phone": "Телефон",
+        "status": "Мәртебе"
+      },
+      "actions": {
+        "roles": "Рөлдер"
+      },
+      "pagination": "{count, plural, one {Барлығы # пайдаланушы} other {Барлығы # пайдаланушы}} — {page}/{pages} бет",
+      "status": {
+        "Active": "Белсенді",
+        "Inactive": "Өшірілген",
+        "Blocked": "Бұғатталған",
+        "Pending": "Күтуде"
+      },
+      "delete": {
+        "title": "Пайдаланушыны жою",
+        "confirm": "«{name}» пайдаланушысын жойғыңыз келетініне сенімдісіз бе?"
+      },
+      "form": {
+        "createTitle": "Жаңа пайдаланушы",
+        "editTitle": "Пайдаланушыны өңдеу",
+        "email": "E-mail",
+        "firstName": "Аты",
+        "lastName": "Тегі",
+        "phone": "Телефон",
+        "password": "Құпия сөз"
+      },
+      "roles": {
+        "title": "{name} — рөлдер"
+      }
+    },
+    "roles": {
+      "pages": {
+        "list": {
+          "title": "Рөлдер",
+          "lead": "Жүйе рөлдерін басқарыңыз."
+        }
+      },
+      "searchPlaceholder": "Рөл іздеу…",
+      "newRole": "+ Жаңа рөл",
+      "empty": "Рөл табылмады.",
+      "table": {
+        "name": "Атауы",
+        "description": "Сипаттама",
+        "type": "Түрі",
+        "active": "Белсенді"
+      },
+      "active": "Белсенді",
+      "inactive": "Өшірілген",
+      "roleTypes": {
+        "System": "Жүйелік",
+        "Custom": "Жеке"
+      },
+      "form": {
+        "title": "Жаңа рөл",
+        "name": "Атауы",
+        "description": "Сипаттама"
+      },
+      "delete": {
+        "title": "Рөлді жою",
+        "confirm": "«{name}» рөлін жойғыңыз келетініне сенімдісіз бе?"
+      }
+    },
+    "groups": {
+      "pages": {
+        "list": {
+          "title": "Топтар",
+          "lead": "Пайдаланушы топтарын және олардың рөлдерін басқарыңыз."
+        }
+      },
+      "newGroup": "+ Жаңа топ",
+      "empty": "Топ табылмады.",
+      "table": {
+        "name": "Атауы",
+        "description": "Сипаттама"
+      },
+      "actions": {
+        "details": "Толығырақ"
+      },
+      "delete": {
+        "title": "Топты жою",
+        "confirm": "«{name}» тобын жойғыңыз келетініне сенімдісіз бе?"
+      },
+      "form": {
+        "title": "Жаңа топ",
+        "name": "Атауы",
+        "description": "Сипаттама"
+      },
+      "detail": {
+        "roles": "Рөлдер",
+        "noRoles": "Рөл тағайындалмаған.",
+        "selectRole": "Рөлді таңдаңыз…",
+        "members": "Мүшелер",
+        "noMembers": "Мүше жоқ.",
+        "removeMember": "Шығару",
+        "selectUser": "Пайдаланушыны таңдаңыз…"
+      }
+    },
+    "news": {
+      "title": "Жаңалықтар",
+      "lead": "Жаңалықтар мен хабарландыруларды құрыңыз, өңдеңіз, жариялаңыз және жойыңыз. Жарияланғандар қоғамдық сайттың «Жаңалықтар» бетінде және басты бетте көрінеді.",
+      "newArticle": "+ Жаңа жаңалық",
+      "status": {
+        "Draft": "Жоба",
+        "Published": "Жарияланған",
+        "Archived": "Мұрағатта"
+      },
+      "searchPlaceholder": "Тақырып немесе мазмұн бойынша іздеу…",
+      "denied": "Бұл бөлімге рұқсатыңыз жоқ.",
+      "loadFailed": "Жаңалық жүктелмеді. Қайталап көріңіз.",
+      "empty": {
+        "title": "Жаңалық жоқ",
+        "filtered": "Бұл сүзгілерге сәйкес жаңалық табылмады.",
+        "none": "Алғашқы жаңалықты жасау үшін «+ Жаңа жаңалық» түймесін басыңыз."
+      },
+      "filesCount": "{count, plural, one {# файл} other {# файл}}",
+      "table": {
+        "article": "Жаңалық",
+        "status": "Мәртебе",
+        "author": "Автор",
+        "publishedAt": "Жариялау күні",
+        "views": "Қаралым",
+        "actions": "Әрекет",
+        "language": "Тіл"
+      },
+      "actions": {
+        "view": "Көру",
+        "publish": "Жариялау"
+      },
+      "pagination": "{count, plural, one {Барлығы # жаңалық} other {Барлығы # жаңалық}} — {page}/{pages} бет",
+      "delete": {
+        "title": "Жаңалықты жою",
+        "confirm": "«{title}» жаңалығы жойылсын ба? Бұл әрекетті кері қайтару мүмкін емес."
+      },
+      "form": {
+        "createTitle": "Жаңа жаңалық",
+        "editTitle": "Жаңалықты өңдеу",
+        "title": "Тақырып",
+        "summary": "Қысқаша мазмұн",
+        "summaryPlaceholder": "Тізімде және басты бетте көрсетілетін 1–2 сөйлем",
+        "content": "Мәтін",
+        "imageHint": "Суретті мәтіннің ішіне қою үшін құралдар тақтасындағы «Сурет» түймесін қолданыңыз (суреттің мекенжайымен).",
+        "attachments": "Қосымша файлдар",
+        "deleteFileConfirm": "Жойылсын ба?",
+        "download": "Жүктеу",
+        "remove": "Алып тастау",
+        "noFiles": "Бұл жаңалыққа файл қосылмаған.",
+        "addFile": "+ Файл қосу",
+        "filesNoteNew": "Файлдар жаңалық сақталғанда жүктеледі.",
+        "filesNoteEdit": "Файлдар «Сақтау» басылғанда жүктеледі.",
+        "filesPublic": "Жаңалыққа қосылған барлық файлдар қоғамдық: сайтта кез келген адам жүктей алады.",
+        "tooBig": "«{name}» тым үлкен (ең көбі 20 MB).",
+        "uploadFailed": "Жаңалық сақталды, бірақ «{name}» жүктелмеді: {error}",
+        "saveDraft": "Жоба ретінде сақтау",
+        "saveAndPublish": "Сақтау және жариялау",
+        "language": "Жаңалықтың тілі",
+        "languageHint": "Қоғамдық сайтта жаңалық тек сол тіл таңдалғанда көрінеді."
+      },
+      "languages": {
+        "az": "Әзірбайжан тілі",
+        "ru": "Орыс тілі",
+        "kk": "Қазақ тілі"
+      }
+    },
+    "profile": {
+      "pages": {
+        "profile": {
+          "title": "Менің профилім",
+          "lead": "Өз пәтер/гараж және қаржы деректеріңіз."
+        }
+      },
+      "ownerNotFound": "Сіздің атыңызға байланысты иесі жазбасы табылмады. Әкімшіге хабарласыңыз.",
+      "active": "Белсенді",
+      "inactive": "Өшірілген",
+      "totalBalance": "Жалпы баланс",
+      "lastPayment": "Соңғы төлем",
+      "createdBy": "Әрекетті орындады: {name}",
+      "tabs": {
+        "apartments": "Менің пәтерлерім",
+        "garages": "Менің гараждарым",
+        "charges": "Есептеулер",
+        "payments": "Төлемдер"
+      },
+      "apartments": {
+        "title": "Менің пәтерлерім",
+        "empty": "Атыңызға ешбір пәтер тіркелмеген."
+      },
+      "garages": {
+        "title": "Менің гараждарым",
+        "empty": "Атыңызға ешбір гараж тіркелмеген."
+      },
+      "table": {
+        "building": "Ғимарат",
+        "number": "Нөмірі",
+        "floor": "Қабат",
+        "room": "Бөлме",
+        "area": "Ауданы (м²)",
+        "status": "Мәртебе",
+        "balance": "Баланс",
+        "type": "Түрі",
+        "note": "Ескертпе"
+      },
+      "status": {
+        "Active": "Белсенді",
+        "Vacant": "Бос",
+        "InTransfer": "Ауыстыруда",
+        "Inactive": "Өшірілген",
+        "UnderConstruction": "Құрылыста",
+        "UnderMaintenance": "Жөндеуде"
+      },
+      "garageTypes": {
+        "OpenParking": "Ашық тұрақ",
+        "CoveredGarage": "Жабық гараж",
+        "Storage": "Қойма орны"
+      }
+    },
+    "administration": {
+      "pages": {
+        "index": {
+          "title": "Жүйені басқару",
+          "lead": "Жақында мұнда қосымша жүйелік параметрлер болады."
+        }
+      },
+      "errors": {
+        "adminOnly": "Бұл әрекет тек әкімшіге арналған."
+      },
+      "profile": {
+        "title": "Компания профилі",
+        "lead": "Бұл деректемелер жалақы түбіртегінде, төлем түбіртегінде және бұйрық PDF-терінде, сондай-ақ сайттың тақырыбы мен төменгі бөлігінде көрсетіледі."
+      },
+      "notFound": {
+        "title": "Компания профилі әзірге құрылмаған",
+        "manage": "Төмендегі деректерді толтырып, профиль құрыңыз.",
+        "contact": "Профильді құру үшін әкімшіге хабарласыңыз."
+      },
+      "fields": {
+        "companyName": "Компания атауы",
+        "director": "Директор",
+        "address": "Мекенжай",
+        "email": "E-mail",
+        "phone": "Телефон",
+        "workHours": "Жұмыс уақыты"
+      },
+      "placeholders": {
+        "name": "Мысалы: Vahid MTK",
+        "director": "Аты-жөні Әкесінің аты",
+        "address": "Көше, ғимарат",
+        "toBeAdded": "Қосылады"
+      },
+      "saved": "✓ Өзгерістер сақталды",
+      "createProfile": "Профильді құру",
+      "preview": {
+        "title": "ҚҰЖАТТА ОСЫЛАЙ КӨРІНЕДІ",
+        "ariaLabel": "Құжаттағы көрініс"
+      }
+    },
+    "audit": {
+      "pages": {
+        "log": {
+          "title": "Өзгерістер тарихы",
+          "lead": "Жүйеде құрылған, өзгертілген және жойылған деректердің тарихы."
+        }
+      },
+      "filters": {
+        "module": "Модуль",
+        "entity": "Не өзгерді",
+        "action": "Әрекет",
+        "dateFrom": "Басталу күні",
+        "dateTo": "Соңғы күн"
+      },
+      "allEntities": "Не өзгерді? (барлығы)",
+      "allActions": "Барлық әрекеттер",
+      "empty": "Нәтиже табылмады.",
+      "entityTypeLine": "Нысан түрі: {type}",
+      "pagination": "{count, plural, one {Барлығы # жазба} other {Барлығы # жазба}} — {page}/{pages} бет",
+      "table": {
+        "date": "Күні",
+        "entity": "Нысан",
+        "action": "Әрекет",
+        "user": "Пайдаланушы",
+        "field": "Өріс",
+        "previous": "Бұрынғы мән",
+        "new": "Жаңа мән",
+        "value": "Мән"
+      },
+      "actions": {
+        "Created": "Құрылды",
+        "Updated": "Өзгертілді",
+        "Deleted": "Жойылды"
+      },
+      "modules": {
+        "identity": "Сәйкестендіру",
+        "buildings": "Ғимараттар",
+        "payments": "Қаржы және төлемдер",
+        "hr": "HR",
+        "warehouse": "Инвентарь (қойма)"
+      },
+      "entities": {
+        "Charge": "Төлем талабы",
+        "Payment": "Төлем",
+        "Contract": "Шарт",
+        "Rate": "Тариф",
+        "OwnerBalance": "Иесінің балансы",
+        "Owner": "Иесі",
+        "Apartment": "Пәтер",
+        "Garage": "Гараж",
+        "Building": "Ғимарат",
+        "Section": "Бөлім",
+        "Floor": "Қабат",
+        "Employee": "Қызметкер",
+        "User": "Пайдаланушы",
+        "Role": "Рөл",
+        "Invoice": "Шот",
+        "Nomenclature": "Инвентарь",
+        "Purchase": "Сатып алу",
+        "PaymentSource": "Төлем көзі",
+        "Parent": "Ата-ана"
+      },
+      "fields": {
+        "Amount": "Сома",
+        "PaidAmount": "Төленген сома",
+        "RateAmount": "Тариф сомасы",
+        "RateType": "Тариф түрі",
+        "Period": "Кезең",
+        "Status": "Мәртебе",
+        "Description": "Түсініктеме",
+        "IssuedOn": "Берілген күні",
+        "CreatedAt": "Құрылған күні",
+        "Name": "Атауы",
+        "Title": "Тақырып",
+        "Email": "E-mail",
+        "Phone": "Телефон",
+        "Number": "Нөмірі",
+        "Note": "Ескертпе",
+        "Date": "Күні",
+        "StartDate": "Басталу күні",
+        "EndDate": "Аяқталу күні",
+        "Balance": "Баланс"
+      },
+      "fieldWithId": "{name} (ID)",
+      "diff": {
+        "showTechnical": "Техникалық деректерді көрсету",
+        "hideTechnical": "Техникалық деректерді жасыру",
+        "noData": "Қосымша деректер жоқ.",
+        "created": "Бұл жазба алғаш рет құрылды. Бұрынғы мән жоқ.",
+        "deleted": "Бұл жазба жойылды. Жойылғанға дейінгі мәндер:",
+        "noChanges": "Өзгерген өріс жоқ.",
+        "changedFields": "Өзгерген өрістер ({count}):"
+      }
+    },
+    "appeals": {
+      "title": "Өтініштер",
+      "titleMine": "Менің өтініштерім",
+      "leadStaff": "Тұрғындардың өтініштерін қабылдап, шешіңіз.",
+      "leadOwner": "Мәселе, ұсыныс және сұрақтарыңызды осы жерден жіберіп, барысын қадағалаңыз.",
+      "newAppeal": "+ Жаңа өтініш",
+      "statusAria": "Мәртебе",
+      "all": "Барлығы",
+      "allCategories": "Барлық санаттар",
+      "allPriorities": "Барлық басымдықтар",
+      "clearFilters": "Сүзгілерді тазалау",
+      "errorTitle": "Қате",
+      "loading": "Жүктелуде…",
+      "emptyFilteredTitle": "Бұл сүзгілерге сәйкес өтініш жоқ",
+      "emptyTitle": "Әзірге өтініш жоқ",
+      "emptyFilteredText": "Сүзгілерді өзгертіңіз немесе тазалаңыз.",
+      "emptyStaffText": "Тұрғындар өтініш жібергенде осында көрінеді.",
+      "emptyOwnerText": "Қажет болғанда алғашқы өтінішіңізді жіберіңіз.",
+      "sendFirst": "Алғашқы өтінішті жіберу",
+      "columns": {
+        "appeal": "Өтініш",
+        "category": "Санат",
+        "status": "Мәртебе",
+        "priority": "Басымдық",
+        "submitter": "Өтініш беруші",
+        "comments": "Пікір",
+        "date": "Күні"
+      },
+      "pagination": "Барлығы {count, plural, one {# өтініш} other {# өтініш}} — {page}/{pages} бет",
+      "status": {
+        "1": "Жіберілді",
+        "2": "Қарастырылуда",
+        "3": "Шешілді",
+        "4": "Жабылды",
+        "5": "Қабылданбады"
+      },
+      "category": {
+        "1": "Жөндеу-қалпына келтіру",
+        "2": "Техникалық",
+        "3": "Қаржы",
+        "4": "Тазалық",
+        "5": "Қауіпсіздік",
+        "6": "Тұрақ",
+        "7": "Шу",
+        "8": "Жалпы"
+      },
+      "priority": {
+        "1": "Қалыпты",
+        "2": "Жоғары",
+        "3": "Шұғыл"
+      },
+      "denied": {
+        "list": "Бұл бөлімге рұқсатыңыз жоқ.",
+        "detail": "Бұл өтінішке рұқсатыңыз жоқ.",
+        "create": "Өтініш жіберуге рұқсатыңыз жоқ."
+      },
+      "create": {
+        "title": "Жаңа өтініш",
+        "category": "Санат",
+        "titleLabel": "Тақырып",
+        "titlePlaceholder": "Мысалы: Лифт жұмыс істемейді",
+        "description": "Сипаттама",
+        "descriptionPlaceholder": "Мәселені толық түсіндіріңіз: қайда, қашаннан бастап, не болып жатыр…",
+        "submitting": "Жіберілуде…",
+        "submit": "Жіберу"
+      },
+      "detail": {
+        "back": "← Өтініштерге оралу",
+        "notOpened": "Өтініш ашылмады",
+        "loading": "Жүктелуде…",
+        "sentBy": "{name} {date} жіберген",
+        "unknownSubmitter": "Белгісіз",
+        "description": "Сипаттама",
+        "conversation": "Хат алмасу ({count})",
+        "noComments": "Әзірге пікір жоқ.",
+        "closed": "Бұл өтініш жабылған, жаңа пікір қосу мүмкін емес.",
+        "commentAria": "Пікір",
+        "commentPlaceholder": "Пікір жазыңыз…",
+        "sending": "Жіберілуде…",
+        "send": "Жіберу",
+        "fromSubmitter": "Өтініш беруші",
+        "fromAdministration": "Әкімшілік",
+        "info": "Ақпарат",
+        "assignee": "Жауапты тұлға",
+        "object": "Нысан",
+        "apartment": "Пәтер {label}",
+        "garage": "Гараж {label}",
+        "updatedAt": "Соңғы жаңарту",
+        "resolvedAt": "Шешілді",
+        "closedAt": "Жабылды",
+        "manage": "Басқару",
+        "changeStatus": "Мәртебені өзгерту",
+        "statusChanged": "Мәртебе өзгертілді"
+      }
+    },
+    "buildings": {
+      "pages": {
+        "apartments": {
+          "title": "Пәтерлер",
+          "lead": "Барлық пәтерлер мен меншік деректері — ғимарат бойынша сүзуге болады."
+        },
+        "buildingList": {
+          "title": "Ғимараттар",
+          "lead": "Барлық ғимараттар және жаңа ғимарат/пәтер құру."
+        },
+        "buildingDetail": {
+          "title": "Ғимарат",
+          "lead": "Ғимараттың толық мәліметтері, пәтерлері және қаржылық жағдайы."
+        },
+        "apartmentDetail": {
+          "title": "Пәтер",
+          "lead": "Пәтердің толық мәліметтері және меншік деректері."
+        },
+        "garages": {
+          "title": "Гараждар",
+          "lead": "Барлық гараждар мен меншік деректері."
+        },
+        "garageDetail": {
+          "title": "Гараж",
+          "lead": "Гаражтың толық мәліметтері және меншік деректері."
+        },
+        "owners": {
+          "title": "Иелері",
+          "lead": "Барлық пәтер иелері мен байланыс деректері."
+        },
+        "ownerDetail": {
+          "title": "Иесі",
+          "lead": "Пәтер иесінің байланыс деректері және меншік қорытындысы."
+        }
+      },
+      "building": "Ғимарат",
+      "buildings": "Ғимараттар",
+      "apartment": "Пәтер",
+      "apartments": "Пәтерлер",
+      "garage": "Гараж",
+      "garages": "Гараждар",
+      "owner": "Иесі",
+      "owners": "Иелері",
+      "number": "Нөмірі",
+      "floor": "Қабат",
+      "room": "Бөлме",
+      "roomCount": "Бөлме саны",
+      "area": "Ауданы",
+      "areaSqm": "Ауданы (м²)",
+      "ownerColumn": "Иесі",
+      "noOwner": "Иесіз",
+      "floorLabel": "{floor}-қабат",
+      "roomsLabel": "{count} бөлмелі",
+      "areaValue": "{area} м²",
+      "createdBy": "Әрекетті орындады: {name}",
+      "createdByHeader": "Әрекетті орындады",
+      "creator": "Құрушы",
+      "balance": "Баланс",
+      "totalBalance": "Жалпы баланс",
+      "lastPayment": "Соңғы төлем",
+      "openDebt": "Ашық қарыз",
+      "debt": "Қарыз",
+      "debtTag": "Қарыз",
+      "action": "Әрекет",
+      "percentOnly": "{percent}%",
+      "clearFilters": "Сүзгілерді тазалау",
+      "clearFiltersCount": "Сүзгілерді тазалау ({count})",
+      "backToApartments": "Пәтерлерге оралу",
+      "backToProfile": "Профиліме оралу",
+      "backToBuildings": "Ғимараттарға оралу",
+      "goToApartment": "Пәтерге өту →",
+      "denied": "Рұқсатыңыз жоқ",
+      "apartmentNotYours": "Бұл пәтер сіздің атыңызға тіркелмеген.",
+      "garageNotYours": "Бұл гараж сіздің атыңызға тіркелмеген.",
+      "apartmentNotFound": "Пәтер табылмады.",
+      "garageNotFound": "Гараж табылмады.",
+      "ownerNotFound": "Иесі табылмады.",
+      "status": {
+        "Active": "Белсенді",
+        "Vacant": "Бос",
+        "InTransfer": "Ауыстыруда",
+        "Inactive": "Өшірілген",
+        "UnderConstruction": "Құрылыста",
+        "UnderMaintenance": "Жөндеуде"
+      },
+      "garageType": {
+        "OpenParking": "Ашық тұрақ",
+        "CoveredGarage": "Жабық гараж",
+        "Storage": "Қойма орны"
+      },
+      "buildingsList": {
+        "newBuilding": "+ Жаңа ғимарат",
+        "empty": "Әзірге ешбір ғимарат тіркелмеген.",
+        "rowTitle": "Ғимарат бетіне өту",
+        "occupancyShort": "{owned} иелікте, {vacant} бос",
+        "noDebt": "Қарыз жоқ",
+        "debtorsCount": "{count, plural, one {# борышты пәтер} other {# борышты пәтер}}"
+      },
+      "createBuilding": {
+        "title": "Жаңа ғимарат",
+        "street": "Көше",
+        "city": "Қала",
+        "district": "Аудан"
+      },
+      "buildingHero": {
+        "scheme": "Схема",
+        "apartmentTypes": "Пәтер түрлері",
+        "addApartment": "+ Пәтер",
+        "apartmentsStat": "Пәтер",
+        "ownedVacant": "Иелікте / бос",
+        "totalArea": "Жалпы ауданы",
+        "openDebt": "Ашық қарыз",
+        "debtorApartments": "Борышты пәтер"
+      },
+      "apartmentsList": {
+        "searchPlaceholder": "Іздеу (нөмір, ғимарат, иесі, мәртебе…)",
+        "totalPage": "Барлығы {count, plural, one {# пәтер} other {# пәтер}} — {page}/{pages} бет"
+      },
+      "apartmentsSection": {
+        "searchPlaceholder": "Іздеу (пәтер нөмірі, иесі…)",
+        "count": "{count, plural, one {# пәтер} other {# пәтер}}",
+        "debtor": "Борышты",
+        "clear": "Қарызсыз",
+        "emptyBuilding": "Бұл ғимаратта әзірге пәтер жоқ."
+      },
+      "scheme": {
+        "title": "{building} — ғимарат схемасы",
+        "loading": "Схема жүктелуде…",
+        "loadFailed": "Пәтерлер жүктелмеді.",
+        "empty": "Бұл ғимаратта әзірге пәтер жоқ — схема пәтер қосылғаннан кейін пайда болады.",
+        "modeAria": "Схема режимі",
+        "modeOwnership": "Меншік",
+        "modeDebt": "Қарыз",
+        "modeRooms": "Бөлме саны",
+        "categoryOwned": "Иелікте",
+        "categoryVacant": "Бос",
+        "categoryNoDebt": "Қарызсыз",
+        "categoryLowDebt": "Аз қарыз",
+        "categoryHighDebt": "Көп қарыз",
+        "debtBelow": "Қарыз < {amount}",
+        "debtAtLeast": "Қарыз ≥ {amount}",
+        "highlightOnly": "Тек осы топты ерекшелеу",
+        "occupancy": "Толықтық",
+        "occupancyAria": "{owned} / {total} пәтер иелікте",
+        "occupancySummary": "{owned} иелікте · {vacant} бос · {floors} қабат",
+        "debtorsCount": "{count, plural, one {# пәтердің қарызы бар} other {# пәтердің қарызы бар}}",
+        "windowTitle": "Пәтер {number} · {rooms} бөлме · {area} м²",
+        "windowVacant": "бос",
+        "windowDebt": "қарыз {amount}",
+        "windowAria": "Пәтер {number}",
+        "selectedTitle": "Пәтер {number}",
+        "roomArea": "Бөлме / аудан",
+        "noDebt": "Жоқ",
+        "hint": "Толығырақ көру үшін терезеге (пәтерге) басыңыз."
+      },
+      "apartmentDetail": {
+        "title": "Пәтер {number}",
+        "ownerSection": "Иесі",
+        "transferOwnership": "Меншікті ауыстыру",
+        "noOwner": "Бұл пәтердің қазір иесі жоқ (бос).",
+        "assignOwner": "Иесін тағайындау",
+        "ownershipHistory": "Меншік тарихы",
+        "noOwnershipHistory": "Әзірге меншік ауыстыру тіркелмеген.",
+        "previousOwner": "Бұрынғы иесі",
+        "newOwner": "Жаңа иесі",
+        "chargesAndPayments": "Қарыздар мен төлемдер",
+        "assign": "Тағайындау",
+        "checkingDebt": "Қарыз тексерілуде…",
+        "debtCheckFailed": "Қарызды тексеру мүмкін болмады: {error}",
+        "retry": "Қайталау",
+        "debtBlockTransfer": "Бұл пәтер бойынша <strong>{amount}</strong> қалдық қарыз бар. Алдымен қарыз өтелуі керек — қарызы бар пәтерді ауыстыруға болмайды.",
+        "debtCheckAborted": "Қарызды тексеру мүмкін болмады, әрекет тоқтатылды.",
+        "transferBlocked": "Бұл пәтер бойынша {amount} қалдық қарыз бар — ауыстыру мүмкін емес.",
+        "transfer": "Ауыстыру"
+      },
+      "apartmentForm": {
+        "title": "{building} — жаңа пәтер",
+        "created": "Пәтер сәтті құрылды.",
+        "numberLabel": "Пәтер нөмірі",
+        "typeLabel": "Пәтер түрі",
+        "noTypesInBuilding": "Бұл ғимаратта түр жоқ",
+        "selectPlaceholder": "Таңдаңыз…",
+        "addTypeFirst": "Алдымен «Пәтер түрлері» бөлімінен түр қосыңыз.",
+        "typeOption": "{rooms} бөлме — {area} м²"
+      },
+      "apartmentTypes": {
+        "title": "{building} — пәтер түрлері",
+        "empty": "Әзірге ешбір түр қосылмаған.",
+        "add": "Түр қосу"
+      },
+      "garageDetail": {
+        "title": "Гараж {number}",
+        "noOwner": "Бұл гаражтың қазір иесі жоқ (бос).",
+        "removeOwner": "Иесін шығару",
+        "debtBlockRemove": "Бұл гараж бойынша {amount} қалдық қарыз бар. Алдымен қарыз өтелуі керек — қарызы бар гаражтың иесін шығаруға болмайды.",
+        "debtBlockRemoveRich": "Бұл гараж бойынша <strong>{amount}</strong> қалдық қарыз бар. Алдымен қарыз өтелуі керек — қарызы бар гаражтың иесін шығаруға болмайды.",
+        "confirmRemoveOwner": "<strong>{name}</strong> бұл гараж иелігінен шығарылсын ба?",
+        "removing": "Орындалуда…",
+        "remove": "Шығару",
+        "deleteTitle": "Гаражты жою",
+        "confirmDelete": "<strong>Гараж {number}</strong> жойылсын ба? Бұл әрекетті кері қайтару мүмкін емес.",
+        "deleting": "Жойылуда…",
+        "editTitle": "{garage} — өңдеу"
+      },
+      "garagesList": {
+        "searchPlaceholder": "Іздеу (нөмір, түр, иесі…)",
+        "newGarage": "+ Жаңа гараж",
+        "createTitle": "Жаңа гараж",
+        "ownerOptional": "Иесі (міндетті емес)",
+        "totalPage": "Барлығы {count, plural, one {# гараж} other {# гараж}} — {page}/{pages} бет"
+      },
+      "ownersList": {
+        "searchPlaceholder": "Іздеу (аты, e-mail, телефон…)",
+        "newOwner": "+ Жаңа иесі",
+        "fullName": "Аты-жөні",
+        "accountType": "Аккаунт түрі",
+        "registeredUser": "Тіркелген пайдаланушы",
+        "passiveOwner": "Пассив иесі",
+        "active": "Белсенді",
+        "inactive": "Өшірілген",
+        "totalPage": "Барлығы {count, plural, one {# иесі} other {# иесі}} — {page}/{pages} бет",
+        "createTitle": "Жаңа иесі",
+        "createdTitle": "Аккаунты бар иесі құрылды",
+        "createdText": "Пайдаланушы аккаунты сәтті құрылды. Иесі жазбасы артқы режимде автоматты түрде пайда болады — тізімде бірнеше секунд ішінде көрінеді (көрінбесе, бетті жаңартыңыз).",
+        "lastName": "Тегі",
+        "password": "Құпия сөз",
+        "passiveDescription": "Аккаунты жоқ иесі — тек деректерді сақтауға (аккаунт/қарызды қадағалау) арналған, жүйеге кіре алмайды.",
+        "userDescription": "Жүйеге кіре алатын толық пайдаланушы аккаунты құрылады және автоматты түрде иесі ретінде тіркеледі."
+      },
+      "ownerDetail": {
+        "tabApartments": "Пәтерлер",
+        "tabGarages": "Гараждар",
+        "tabCharges": "Есептеулер",
+        "tabPayments": "Төлемдер",
+        "passiveOwnerNoAccount": "Пассив иесі (аккаунты жоқ)",
+        "linkToAccount": "Аккаунтқа байлау",
+        "noApartments": "Бұл иесінің атына ешбір пәтер тіркелмеген.",
+        "noGarages": "Бұл иесінің атына ешбір гараж тіркелмеген.",
+        "linkText": "Бұл пассив иесін бар пайдаланушы аккаунтына байлаңыз, сонда ол өзі жүйеге кіре алады. Байлағаннан кейін сол пайдаланушыға «owner» (Пәтер иесі) рөлін жеке Сәйкестендіру → Рөлдер бөлімінен беруді ұмытпаңыз.",
+        "link": "Байлау"
+      },
+      "pickers": {
+        "change": "Өзгерту",
+        "apartmentOption": "Пәтер {number} — {building}",
+        "apartmentSearchPlaceholder": "Пәтер нөмірі немесе ғимарат атауы бойынша іздеу…",
+        "ownerSearchPlaceholder": "Аты, email немесе телефон бойынша іздеу…"
+      }
+    },
+    "shell": {
+      "title": "Басқару панелі",
+      "openMenu": "Мәзірді ашу",
+      "closeMenu": "Мәзірді жабу",
+      "nav": "Панель навигациясы",
+      "viewSite": "Сайтты көру",
+      "tabsAria": "{name} бөлімдері"
+    },
+    "modules": {
+      "overview": "Шолу",
+      "buildings": "Ғимараттар",
+      "apartments": "Пәтерлер",
+      "garages": "Гараждар",
+      "owners": "Иелері",
+      "inventory": "Инвентарь",
+      "warehouse": "Қойма",
+      "materials": "Материалдар",
+      "receipts": "Кірістер",
+      "issues": "Шығыстар",
+      "operations": "Операциялар",
+      "finance": "Қаржы операциялары",
+      "debts": "Қарыздар",
+      "contracts": "Шарттар",
+      "vendors": "Жеткізушілер",
+      "customers": "Клиенттер",
+      "tariffs": "Тарифтер",
+      "transactions": "Транзакциялар",
+      "reports": "Есептер",
+      "paymentSchedule": "Төлем кестесі",
+      "overviewReport": "Жалпы есеп",
+      "appeals": "Өтініштер",
+      "hr": "HR",
+      "employees": "Қызметкерлер",
+      "requests": "Өтінімдер",
+      "orders": "Бұйрықтар",
+      "timesheet": "Табель",
+      "calendar": "Күнтізбе",
+      "dictionaries": "Анықтамалықтар",
+      "identification": "Сәйкестендіру",
+      "users": "Пайдаланушылар",
+      "roles": "Рөлдер",
+      "groups": "Топтар",
+      "news": "Жаңалықтар",
+      "profile": "Менің профилім",
+      "administration": "Басқару",
+      "systemAdmin": "Жүйені басқару",
+      "auditLog": "Өзгерістер тарихы"
+    },
+    "overview": {
+      "greeting": "Қош келдіңіз, {name}",
+      "lead": "Бұл — басқару панеліңіздің жалпы шолуы. Төмендегі модульдер рөліңізге сәйкес көрсетіледі.",
+      "sectionsLabel": "Бөлімдер",
+      "defaultHint": "Модуль бетіне өтіңіз",
+      "goToModule": "Модульге өту",
+      "hints": {
+        "tariffs": "Тариф параметрлері мен бағалар",
+        "transactions": "Төлем және құжат операциялары",
+        "appeals": "Тұрғындар өтініштерін қадағалау",
+        "news": "Сайт жаңалықтарын басқару",
+        "profile": "Жеке аккаунт деректері"
+      }
+    },
+    "common": {
+      "save": "Сақтау",
+      "saving": "Сақталуда…",
+      "cancel": "Болдырмау",
+      "close": "Жабу",
+      "delete": "Жою",
+      "edit": "Өңдеу",
+      "add": "Қосу",
+      "create": "Құру",
+      "search": "Іздеу",
+      "searchPlaceholder": "Іздеу…",
+      "clear": "Тазалау",
+      "loading": "Жүктелуде…",
+      "noResults": "Нәтиже табылмады",
+      "notFound": "Деректер табылмады",
+      "all": "Барлығы",
+      "total": "Барлығы",
+      "actions": "Әрекеттер",
+      "details": "Толығырақ",
+      "view": "Көру",
+      "download": "Жүктеу",
+      "upload": "Жүктеу",
+      "back": "Артқа",
+      "yes": "Иә",
+      "no": "Жоқ",
+      "emptyValue": "—",
+      "required": "Бұл өріс міндетті.",
+      "optional": "міндетті емес",
+      "name": "Атауы",
+      "code": "Код",
+      "date": "Күні",
+      "period": "Кезең",
+      "amount": "Сома",
+      "quantity": "Саны",
+      "price": "Бағасы",
+      "unitPrice": "Бірлік бағасы",
+      "notes": "Ескертпе",
+      "status": "Мәртебе",
+      "type": "Түрі",
+      "description": "Сипаттама",
+      "address": "Мекенжай",
+      "phone": "Телефон",
+      "email": "E-mail",
+      "role": "Рөл",
+      "user": "Пайдаланушы",
+      "from": "Басы",
+      "to": "Соңы",
+      "page": "Бет",
+      "rows": "{count} жол",
+      "totalRows": "Барлығы {count} жазба",
+      "saveFailed": "Сақтау мүмкін болмады.",
+      "loadFailed": "Деректер алынбады"
+    },
+    "errors": {
+      "denied": "Бұл әрекетке рұқсатыңыз жоқ.",
+      "deniedTitle": "Рұқсатыңыз жоқ",
+      "deniedRoles": "Бұл бөлімге тек {roles} рөліне ие пайдаланушылар кіре алады.",
+      "connection": "Серверге қосылу мүмкін болмады.",
+      "backend": "Сервер қатесі",
+      "notFound": "Деректер табылмады",
+      "generic": "Күтпеген қате орын алды.",
+      "loadTitle": "Деректер алынбады",
+      "pageTitle": "Бұл бетте қате орын алды",
+      "pageText": "Деректерді жүктеу кезінде күтпеген мәселе туындады. Қайталап көріңіз; жалғасса, әкімшілікке хабарласыңыз.",
+      "errorCode": "Қате коды: {code}"
+    },
+    "ui": {
+      "modalEyebrow": "Панель әрекеті",
+      "close": "Жабу",
+      "filter": "Сүзгі",
+      "searchInList": "Іздеу…",
+      "noMatches": "Нәтиже жоқ",
+      "clear": "Тазалау",
+      "filtersAria": "Сүзгілер",
+      "clearCount": "Тазалау ({count})",
+      "prev": "Алдыңғы",
+      "next": "Келесі",
+      "pageOf": "{page}/{pages} бет",
+      "pageOfTotal": "{page}/{pages} бет — {count} жазба"
+    },
+    "documents": {
+      "title": "Құжаттар",
+      "view": "Көру",
+      "download": "Жүктеу",
+      "delete": "Жою",
+      "deleteConfirm": "Бұл құжатты жойғыңыз келетініне сенімдісіз бе?",
+      "upload": "Құжат жүктеу",
+      "uploading": "Жүктелуде…",
+      "openPdf": "PDF ашу",
+      "close": "Жабу"
+    },
+    "bulk": {
+      "title": "Номенклатураны жаппай қосу",
+      "available": "Қолжетімді номенклатуралар",
+      "selectedTitle": "Таңдалған номенклатуралар ({count})",
+      "searchPlaceholder": "Номенклатура іздеу…",
+      "searchAria": "Номенклатура іздеу",
+      "nomenclature": "Номенклатура",
+      "unit": "Өлшем бірлігі",
+      "onHand": "Қалдық",
+      "add": "Қосу",
+      "alreadySelected": "Әлдеқашан таңдалған",
+      "outOfStock": "Қорда жоқ",
+      "outOfStockAria": "{name} бойынша қор жоқ",
+      "alreadySelectedAria": "{name} әлдеқашан таңдалған",
+      "addAria": "{name} қосу",
+      "quantityAria": "{name} саны",
+      "unitPriceAria": "{name} бірлік бағасы",
+      "noteAria": "{name} ескертпесі",
+      "removeAria": "{name} жою",
+      "empty": "Номенклатура табылмады.",
+      "noneSelected": "Номенклатура таңдалмаған",
+      "selectedCount": "Таңдалды: {count}",
+      "total": "Барлығы {amount}",
+      "minOne": "Кемінде бір номенклатура таңдаңыз.",
+      "positiveQuantity": "«{name}» үшін оң сан енгізіңіз.",
+      "insufficientStock": "«{name}» бойынша қалдық жеткіліксіз. Қолжетімді: {count}.",
+      "invalidUnitPrice": "«{name}» үшін дұрыс бірлік бағасын енгізіңіз.",
+      "noteTooLong": "«{name}» үшін ескертпе ең көбі 500 таңба болуы мүмкін."
+    },
+    "units": {
+      "piece": "Дана",
+      "meter": "Метр",
+      "kilogram": "Килограмм",
+      "liter": "Литр",
+      "set": "Жинақ",
+      "squareMeter": "шаршы метр",
+      "cubicMeter": "текше метр",
+      "box": "Қорап",
+      "package": "Қаптама",
+      "sack": "Қап"
+    },
+    "contracts": {
+      "title": "Шарттар",
+      "lead": "Жеткізушілермен жасалатын қызмет шарттары. Шарт бойынша қызметтер (мысалы, лифтіге айлық техникалық қызмет) іске қосылғаннан кейін ай сайын қарыз қалыптастырады.",
+      "detailTitle": "Шарт",
+      "detailLead": "Шарттың талаптары, қызметтері және мәртебесі.",
+      "searchPlaceholder": "Іздеу (шарт нөмірі, ескертпе…)",
+      "partyFilter": "Шарт тарапы",
+      "party": {
+        "all": "Барлығы",
+        "vendor": "Жеткізуші",
+        "customer": "Клиент"
+      },
+      "newContract": "+ Жаңа шарт",
+      "columns": {
+        "number": "Нөмірі",
+        "party": "Тарап",
+        "term": "Мерзімі",
+        "status": "Мәртебе"
+      },
+      "noResults": "Нәтиже табылмады.",
+      "expired": "Мерзімі бітті",
+      "expiredInline": "мерзімі бітті",
+      "open": "Ашу",
+      "pagination": "Барлығы {count} шарт — {page}/{pages} бет",
+      "status": {
+        "Draft": "Дайындалуда",
+        "Active": "Күшінде",
+        "Suspended": "Тоқтатылған",
+        "Terminated": "Бұзылған"
+      },
+      "billingPeriod": {
+        "Monthly": "Айлық",
+        "Quarterly": "Тоқсандық",
+        "Yearly": "Жылдық",
+        "OneTime": "Бір реттік"
+      },
+      "create": {
+        "title": "Жаңа шарт",
+        "number": "Шарт нөмірі",
+        "partyLabel": "Шарт тарапы",
+        "customer": "Клиент",
+        "vendor": "Жеткізуші",
+        "selectCustomer": "Клиентті таңдаңыз.",
+        "selectVendor": "Жеткізушіні таңдаңыз.",
+        "loadingCustomers": "Клиенттер жүктелуде…",
+        "loadingVendors": "Жеткізушілер жүктелуде…",
+        "noActiveCustomers": "Белсенді клиент жоқ — алдымен «Клиенттер» бөлімінен біреуін қосыңыз.",
+        "noActiveVendors": "Белсенді жеткізуші жоқ — алдымен «Жеткізушілер» бөлімінен біреуін қосыңыз.",
+        "customerPlaceholder": "Клиентті таңдаңыз…",
+        "vendorPlaceholder": "Жеткізушіні таңдаңыз…",
+        "startDate": "Басталу күні",
+        "endDate": "Аяқталу күні",
+        "note": "Ескертпе"
+      },
+      "overview": {
+        "editDates": "Мерзімді/ескертпені өзгерту",
+        "activate": "Іске қосу",
+        "suspend": "Тоқтату",
+        "terminate": "Бұзу",
+        "delete": "Жою",
+        "generalInfo": "Жалпы ақпарат",
+        "number": "Нөмірі",
+        "partyNotFound": "Тарап табылмады",
+        "term": "Мерзімі",
+        "note": "Ескертпе",
+        "executedBy": "Әрекетті орындады",
+        "monthlyLoad": "Айлық жүктеме",
+        "periodTotal": "Кезең бойынша жиынтық",
+        "serviceCount": "Қызмет саны"
+      },
+      "services": {
+        "title": "Шарт бойынша қызметтер",
+        "add": "+ Қызмет қосу",
+        "empty": "Әзірге қызмет жоқ. Шарт іске қосылғанға дейін кемінде бір қызмет қосылуы керек.",
+        "columns": {
+          "service": "Қызмет",
+          "type": "Түрі",
+          "price": "Бағасы",
+          "status": "Мәртебе",
+          "creator": "Құрушы"
+        },
+        "paymentTerm": "төлем {days} күн",
+        "notSet": "Тағайындалмаған",
+        "active": "Белсенді",
+        "suspended": "Тоқтатылған",
+        "edit": "Өңдеу",
+        "delete": "Жою",
+        "suspend": "Тоқтату",
+        "resume": "Қалпына келтіру",
+        "priceLockNote": "Қызметтердің бағасы тек «Дайындалуда» кезеңінде өзгертіледі — белсенді шартта бекітілген бағаның кейін өзгеруі аудитке қайшы келеді. Жеке қызметті тоқтатуға болады."
+      },
+      "charges": {
+        "title": "Жеткізуші қарыздары",
+        "empty": "Бұл шарт бойынша әзірге қарыз қалыптаспаған. Кесте бойынша қызмет қарыздары автоматты түрде жасалады.",
+        "columns": {
+          "description": "Сипаттама",
+          "amount": "Сома",
+          "paid": "Төленді",
+          "outstanding": "Қалдық",
+          "dueDate": "Соңғы мерзім",
+          "status": "Мәртебе"
+        },
+        "overdue": "мерзімі өтті",
+        "pay": "Төлеу",
+        "cancel": "Болдырмау"
+      },
+      "dates": {
+        "title": "Шарттың мерзімі мен ескертпесі",
+        "startDate": "Басталу күні",
+        "endDate": "Аяқталу күні",
+        "note": "Ескертпе",
+        "save": "Сақтау"
+      },
+      "pay": {
+        "customerTitle": "Клиенттен төлем",
+        "vendorTitle": "Жеткізушіге төлем",
+        "remaining": "қалдық қарыз",
+        "amountLabel": "Сома (₼)",
+        "positiveAmount": "Төлем сомасы оң болуы керек.",
+        "incomeNote": "Төлем тіркелген бойынша транзакциялар журналына кіріс ретінде түседі.",
+        "expenseNote": "Төлем тіркелген бойынша транзакциялар журналына шығыс ретінде түседі.",
+        "submit": "Төлеу",
+        "submitting": "Төленуде…"
+      },
+      "serviceForm": {
+        "editTitle": "Қызметті өңдеу",
+        "createTitle": "Жаңа қызмет",
+        "name": "Қызмет атауы",
+        "namePlaceholder": "Лифтіге айлық техникалық қызмет",
+        "kind": "Қызмет түрі",
+        "recurringOption": "Тұрақты (кезеңдік) — айлық/тоқсандық/жылдық төлем",
+        "oneTimeOption": "Бір реттік — мысалы, жөндеу, бағасы алдын ала белгісіз болуы мүмкін",
+        "priceOptional": "Бағасы (міндетті емес)",
+        "priceOptionalPlaceholder": "Белгісіз болса, бос қалдырыңыз — шығыс енгізілгенде көрсетіледі",
+        "price": "Бағасы (₼)",
+        "billingPeriod": "Есеп айырысу кезеңі",
+        "paymentTerm": "Төлем мерзімі, күн (міндетті емес)",
+        "startOptional": "Қызметтің басталуы (міндетті емес)",
+        "endOptional": "Қызметтің аяқталуы (міндетті емес)",
+        "datesHint": "Күндер бос қалдырылса, шарттың мерзімі қолданылады.",
+        "description": "Сипаттама",
+        "negativePrice": "Баға теріс болмауы керек.",
+        "priceRequired": "Тұрақты қызмет үшін баға міндетті.",
+        "save": "Сақтау",
+        "add": "Қосу"
+      },
+      "terminate": {
+        "title": "Шартты бұзу",
+        "lead": "Бұзылған шарт бойынша қарыз жасалмайды және аяқталу күні төмендегі күнмен ауыстырылады.",
+        "date": "Бұзу күні",
+        "reason": "Себебі / ескертпе",
+        "submitting": "Жіберілуде…",
+        "submit": "Бұзу"
+      },
+      "detail": {
+        "back": "Шарттарға оралу",
+        "notFound": "Шарт табылмады.",
+        "confirmDelete": "{number} шарты жойылсын ба?",
+        "confirmRemoveService": "«{name}» қызметі жойылсын ба?",
+        "confirmCancelCharge": "«{description}» қарызы болдырылмасын ба?",
+        "exportPdf": "Құжатты жүктеу (PDF)"
+      }
+    },
+    "customers": {
+      "title": "Клиенттер",
+      "lead": "Бізге төлем жасайтын сыртқы тараптар. Жеткізушілерден айырмашылығы, клиенттер бізге қарыздар.",
+      "badge": "Кіріс",
+      "segments": {
+        "label": "Бөлім",
+        "customers": "Клиенттер",
+        "debts": "Қарыздар"
+      },
+      "type": {
+        "LegalEntity": "Заңды тұлға",
+        "Individual": "Жеке тұлға",
+        "SoleProprietor": "Жеке кәсіпкер"
+      },
+      "list": {
+        "searchPlaceholder": "Іздеу (аты, БСН, басшы, e-mail…)",
+        "newCustomer": "+ Жаңа клиент",
+        "registry": "Клиенттер тізілімі",
+        "count": "{count} жазба",
+        "columns": {
+          "customer": "Клиент",
+          "contact": "Байланыс",
+          "voen": "БСН",
+          "status": "Мәртебе"
+        },
+        "noResults": "Нәтиже табылмады.",
+        "active": "Белсенді",
+        "suspended": "Тоқтатылған",
+        "edit": "Өңдеу",
+        "suspend": "Тоқтату",
+        "activate": "Іске қосу",
+        "delete": "Жою",
+        "confirmDelete": "{name} жойылсын ба? Бұл әрекетті кері қайтару мүмкін емес."
+      },
+      "debts": {
+        "summaryAria": "Клиент қарыздарының қорытындысы",
+        "openLabel": "Күтілетін түсім",
+        "paidLabel": "Түсті",
+        "searchPlaceholder": "Клиент, қызмет немесе кезең бойынша іздеу",
+        "scopeAria": "Қарыз ауқымы",
+        "scopeOpen": "Ашық қарыздар",
+        "scopeAll": "Барлығы",
+        "writeCharge": "+ Қарыз жазу",
+        "emptyOpenTitle": "Ашық қарыз жоқ",
+        "emptyNoneTitle": "Сәйкес қарыз табылмады",
+        "emptyText": "Клиент қарыздары шарт бойынша әр айдың 1-інде автоматты түрде жасалады, қаласаңыз «Қарыз жазу» арқылы қолмен де қоса аласыз.",
+        "groupAria": "{name} қарыздары",
+        "chargesCount": "{count, plural, one {# есептеу} other {# есептеу}}",
+        "totalRemaining": "Жалпы қалдық",
+        "receivePayment": "Төлем қабылдау",
+        "note": "Клиент төлемдері транзакциялар журналында кіріс ретінде көрсетіледі. Қарыздан артық төлем аванс ретінде қалады және келесі қарызға автоматты түрде қолданылады.",
+        "confirmCancel": "«{description}» қарызы болдырылмасын ба?",
+        "customerFallback": "Клиент"
+      },
+      "form": {
+        "editTitle": "Клиентті өңдеу",
+        "createTitle": "Жаңа клиент",
+        "name": "Атауы",
+        "type": "Түрі",
+        "voen": "БСН",
+        "director": "Басшы / өкіл",
+        "phone": "Телефон",
+        "email": "E-mail",
+        "address": "Мекенжай",
+        "note": "Ескертпе",
+        "save": "Сақтау",
+        "create": "Құру"
+      },
+      "chargeModal": {
+        "title": "Клиентке қарыз жазу",
+        "customer": "Клиент",
+        "selectRequired": "Клиентті таңдаңыз.",
+        "positiveAmount": "Сома оң болуы керек.",
+        "loadingCustomers": "Клиенттер жүктелуде…",
+        "noActiveCustomers": "Белсенді клиент жоқ.",
+        "customerPlaceholder": "Клиентті таңдаңыз…",
+        "description": "Сипаттама",
+        "descriptionPlaceholder": "мысалы, Қосымша қызмет төлемі",
+        "amountLabel": "Сома (₼)",
+        "dueDate": "Төлемнің соңғы күні",
+        "submit": "Жазу"
+      },
+      "receiveModal": {
+        "title": "Клиенттен төлем",
+        "remaining": "қалдық қарыз",
+        "amountLabel": "Сома (₼)",
+        "positiveAmount": "Төлем сомасы оң болуы керек.",
+        "method": "Төлем әдісі",
+        "methods": {
+          "Cash": "Қолма-қол",
+          "BankTransfer": "Банк аударымы",
+          "Card": "Карта"
+        },
+        "notes": "Ескертпе",
+        "hint": "Төлем ең ескі қарыздан бастап жабылады, артық бөлігі аванс ретінде қалады.",
+        "submit": "Қабылдау"
+      },
+      "detail": {
+        "title": "Клиент",
+        "lead": "Клиенттің байланыс деректері, шарттары, қарыздары және төлем тарихы.",
+        "notFound": "Клиент табылмады.",
+        "back": "← Клиенттерге оралу",
+        "voen": "БСН: {value}",
+        "executedBy": "Әрекетті орындады",
+        "writeCharge": "+ Қарыз жазу",
+        "receivePayment": "Төлем қабылдау",
+        "active": "Белсенді",
+        "suspended": "Тоқтатылған",
+        "openDebt": "Ашық қарыз",
+        "advance": "Аванс",
+        "overdue": "Мерзімі өткен",
+        "lastPayment": "Соңғы төлем",
+        "contractsTitle": "Шарттар",
+        "noContracts": "Бұл клиентпен әзірге шарт жасалмаған.",
+        "contractColumns": {
+          "number": "Нөмірі",
+          "term": "Мерзімі",
+          "status": "Мәртебе"
+        },
+        "debtsTitle": "Қарыздар",
+        "noDebts": "Әзірге ешбір қарыз қалыптаспаған.",
+        "debtColumns": {
+          "description": "Сипаттама",
+          "period": "Кезең",
+          "amount": "Сома (₼)",
+          "paid": "Төленді (₼)",
+          "outstanding": "Қалдық (₼)",
+          "status": "Мәртебе"
+        },
+        "overdueNote": "Соңғы мерзім {date} — мерзімі өтті",
+        "cancel": "Болдырмау",
+        "confirmCancel": "«{description}» қарызы болдырылмасын ба?",
+        "paymentsTitle": "Кірген төлемдер",
+        "related": {
+          "debts": "Қарыздар",
+          "payments": "Төлемдер",
+          "advance": "Аванс",
+          "contracts": "Шарттар"
+        }
+      }
+    },
+    "debts": {
+      "title": "Қарыздар",
+      "eyebrow": "ҚАРЖЫ ҚАДАҒАЛАУЫ",
+      "lead": "Тұрғындар бойынша ашық есептеулерді, төлемдерді және қалдық қарыздарды қадағалаңыз.",
+      "generateForPeriod": "Кезең бойынша қарыздарды жасау",
+      "addCharge": "+ Жаңа есептеу қосу",
+      "loadingList": "Қарыздар жүктелуде",
+      "empty": {
+        "openTitle": "Ашық қарыз жоқ",
+        "openText": "Барлық есептеулер төленген.",
+        "noneTitle": "Сәйкес қарыз табылмады",
+        "noneText": "Іздеуді өзгертіңіз немесе басқа сүзгіні таңдаңыз."
+      },
+      "pagination": "{count, plural, one {# есептеу} other {# есептеу}} · {page}/{pages} бет",
+      "previous": "Алдыңғы",
+      "next": "Келесі",
+      "residentFallback": "Тұрғын",
+      "chargesCount": "{count, plural, one {# есептеу} other {# есептеу}}",
+      "groupAria": "{name} қарыздары",
+      "addPaymentToAccount": "Аккаунтқа төлем қосу",
+      "pageRemaining": "Беттегі қалдық",
+      "columns": {
+        "property": "Мүлік",
+        "period": "Кезең",
+        "amount": "Сома",
+        "paid": "Төленді",
+        "outstanding": "Қалдық",
+        "status": "Мәртебе"
+      },
+      "paidFromAdvance": "Аванстан төленді",
+      "allocations": "Бөлу",
+      "status": {
+        "Unpaid": "Төленбеген",
+        "PartiallyPaid": "Ішінара төленген",
+        "Paid": "Төленген",
+        "Cancelled": "Болдырылмаған"
+      },
+      "filter": {
+        "aria": "Қарыз іздеуі мен сүзгілері",
+        "title": "Қарыз тізімі",
+        "count": "{count, plural, one {# есептеу} other {# есептеу}}",
+        "searchPlaceholder": "Тұрғын, пәтер/гараж нөмірі немесе кезең бойынша іздеу",
+        "statusAria": "Қарыз жағдайы",
+        "open": "Ашық қарыздар",
+        "paid": "Төленген",
+        "all": "Барлығы"
+      },
+      "addModal": {
+        "title": "Жаңа есептеу қосу",
+        "ownerRequired": "Иесі мен мүлік таңдалуы керек.",
+        "amountPositive": "Сома 0-ден үлкен болуы керек.",
+        "property": "Мүлік",
+        "selectPlaceholder": "Таңдаңыз…",
+        "apartmentOption": "Пәтер {number} — {building}",
+        "garageOption": "Гараж {number} ({type})",
+        "amountLabel": "Сома (₼)",
+        "descriptionLabel": "Сипаттама (мысалы, «Залал төлемі»)"
+      },
+      "garageType": {
+        "OpenParking": "Ашық тұрақ",
+        "CoveredGarage": "Жабық гараж",
+        "Storage": "Қойма орны"
+      },
+      "allocation": {
+        "title": "Төлемді бөлу",
+        "createdBy": "Есептеуді жасаған",
+        "chargeInfo": "Есептеу ақпараты",
+        "resident": "Тұрғын",
+        "propertyAndPeriod": "Мүлік және кезең",
+        "chargeAmount": "Есептеу сомасы",
+        "outstanding": "Қалдық қарыз",
+        "payments": "Төлемдер",
+        "loadingPayments": "Төлем деректері жүктелуде…",
+        "noPayments": "Бұл есептеуге әзірге төлем қолданылмаған.",
+        "paymentDate": "Төлем күні",
+        "amount": "Сома",
+        "source": "Көзі",
+        "executedBy": "Орындаған",
+        "fromAdvance": "Аванстан",
+        "direct": "Тікелей төлем"
+      },
+      "generate": {
+        "title": "Кезең бойынша қарыздарды жасау",
+        "intro": "Таңдалған ай үшін әзірге қарызы жоқ пәтерлерге, гараждарға және шарт қызметтеріне қарыз жасалады. Қарызы барларға тиіспейді, сондықтан әрекетті қайталау қауіпсіз. Болдырылмаған қарыздың мүлігі үшін қарыз қайта жасалады.",
+        "month": "Ай",
+        "year": "Жыл",
+        "months": {
+          "1": "Қаңтар",
+          "2": "Ақпан",
+          "3": "Наурыз",
+          "4": "Сәуір",
+          "5": "Мамыр",
+          "6": "Маусым",
+          "7": "Шілде",
+          "8": "Тамыз",
+          "9": "Қыркүйек",
+          "10": "Қазан",
+          "11": "Қараша",
+          "12": "Желтоқсан"
+        },
+        "submit": "{period} үшін жасау",
+        "creating": "Жасалуда…",
+        "adminOnly": "Бұл әрекет тек әкімшіге арналған.",
+        "createdNotice": "<strong>{period}</strong> кезеңі үшін {count} қарыз жасалды.",
+        "residentCharges": "Тұрғындар қарыздары",
+        "vendorCharges": "Жеткізуші қарыздары",
+        "nothingCreated": "Бұл кезең үшін барлық қарыздар әлдеқашан жасалған, жаңа қарыз қажет болмады.",
+        "skippedNoRate": "Тариф табылмағандықтан қарыз жазылмағандар: {apartments} пәтер. Тарифті қосып, әрекетті қайталаңыз.",
+        "skippedNoRateWithGarages": "Тариф табылмағандықтан қарыз жазылмағандар: {apartments} пәтер, {garages} гараж. Тарифті қосып, әрекетті қайталаңыз."
+      }
+    },
+    "finance": {
+      "home": {
+        "title": "Қаржы операциялары",
+        "lead": "Төмендегі операция топтарының бірін таңдаңыз.",
+        "incomeExpense": "Кіріс және шығыс операциялары",
+        "payments": "Төлемдерді енгізу",
+        "expenses": "Шығыстарды енгізу",
+        "extraIncome": "Қосымша кірістерді енгізу",
+        "supplyTariffs": "Жабдықтау және тарифтер",
+        "tariffs": "Тарифтер",
+        "purchases": "Сатып алулар",
+        "payroll": "Жалақыны басқару",
+        "payrollPage": "Жалақы",
+        "vacationPays": "Демалыс төлемдері"
+      },
+      "payments": {
+        "title": "Төлемдерді енгізу",
+        "lead": "Иесін немесе тікелей пәтерді іздеп таңдаңыз, қаласаңыз нақты пәтер/гаражға бағыттаңыз, содан кейін төлемді тіркеңіз. Мүлікке бағытталған төлем тек сол мүліктің қалдық қарызын өтей алады — аванс үшін «Жалпы» таңдаңыз.",
+        "searchTitle": "Іздеу",
+        "searchModeLabel": "Іздеу әдісі",
+        "searchByOwner": "Иесі бойынша",
+        "searchByApartment": "Пәтер бойынша",
+        "paymentTitle": "Төлем",
+        "target": "Мақсат",
+        "targetGeneral": "Жалпы (нақты пәтер/гаражға байланысты емес)",
+        "apartmentOption": "Пәтер {number} — {building}",
+        "garageOption": "Гараж {number} ({type})",
+        "noOwner": "Бұл пәтердің қазір иесі жоқ.",
+        "recentPayments": "Соңғы төлемдер — {name}",
+        "historyHint": "Барлық тарих үшін <link>иесінің профилін</link> қараңыз.",
+        "garageType": {
+          "OpenParking": "Ашық тұрақ",
+          "CoveredGarage": "Жабық гараж",
+          "Storage": "Қойма орны"
+        }
+      },
+      "purchases": {
+        "title": "Сатып алулар",
+        "badge": "Жабдықтау",
+        "lead": "Сатып алынған тауарлар мен қызметтерді жеткізуші және шот-фактура деректерімен бірге тіркеңіз.",
+        "searchPlaceholder": "Іздеу (шот-фактура нөмірі, сатып алу сипаттамасы…)",
+        "newPurchase": "+ Жаңа сатып алу",
+        "colInvoice": "Шот-фактура",
+        "colVendor": "Жеткізуші",
+        "colDate": "Күні",
+        "colReceived": "Қабылдау күні",
+        "colStatus": "Мәртебе",
+        "colTotal": "Жиынтық",
+        "empty": "Ешбір сатып алу жоқ.",
+        "openDetailsAria": "{invoice} толық мәліметін ашу",
+        "purchaseFallback": "Сатып алу",
+        "details": "Толығырақ",
+        "cancelling": "Болдырылуда…",
+        "cancelConfirm": "Дайындалып жатқан сатып алу болдырылсын ба?",
+        "totalCount": "Барлығы {count} сатып алу — {page}/{pages} бет",
+        "purchaseStatus": {
+          "0": "Дайындалуда",
+          "1": "Қабылданды",
+          "2": "Болдырылмады"
+        },
+        "purchaseStatusUnknown": "Белгісіз",
+        "modal": {
+          "titleEdit": "Сатып алуды өңдеу",
+          "titleNew": "Жаңа сатып алу",
+          "vendor": "Жеткізуші",
+          "vendorsLoading": "Жеткізушілер жүктелуде…",
+          "noActiveVendors": "Белсенді жеткізуші жоқ — алдымен «Жеткізушілер» бөлімінен қосыңыз.",
+          "vendorPlaceholder": "Жеткізушіні таңдаңыз…",
+          "purchaseDate": "Сатып алу күні",
+          "note": "Ескертпе",
+          "linesAria": "Сатып алу жолдары",
+          "linesTitle": "Сатып алу жолдары",
+          "linesHint": "Номенклатураларды жаппай таңдап, санын және бірлік бағасын енгізіңіз.",
+          "addNomenclature": "+ Номенклатура қосу",
+          "nomenclaturesLoading": "Номенклатуралар жүктелуде…",
+          "colNomenclature": "Номенклатура",
+          "colUnit": "Өлшем бірлігі",
+          "colQuantity": "Саны",
+          "colUnitPrice": "Бірлік бағасы",
+          "colAmount": "Сома",
+          "rowActionsAria": "Жол әрекеті",
+          "quantityAria": "{name} саны",
+          "unitPriceAria": "{name} бірлік бағасы",
+          "deleteRowAria": "{name} жолын жою",
+          "linesEmpty": "Сатып алуға қосылған номенклатура жоқ — «Номенклатура қосу» түймесімен таңдаңыз.",
+          "total": "Жиынтық сома",
+          "saveChanges": "Өзгерістерді сақтау",
+          "create": "Сатып алуды құру",
+          "pickerTitle": "Сатып алу үшін номенклатура таңдау"
+        },
+        "errors": {
+          "vendorRequired": "Жеткізушіні таңдаңыз.",
+          "dateRequired": "Сатып алу күнін енгізіңіз.",
+          "linesRequired": "Кемінде бір номенклатура қосыңыз.",
+          "lineInvalid": "Әр жолда номенклатура, оң сан және дұрыс баға таңдаңыз."
+        },
+        "detailTitle": "Сатып алу мәліметтері",
+        "backToList": "← Сатып алуларға оралу",
+        "detailLead": "Сатып алу, жеткізуші және тауар жолдары бойынша ақпарат.",
+        "detail": {
+          "errors": {
+            "denied": "Бұл операцияны көруге рұқсатыңыз жоқ.",
+            "notFound": "Сатып алу табылмады.",
+            "loadFailed": "Деректер жүктелмеді",
+            "title": "Сатып алу деректері алынбады"
+          },
+          "loading": "Сатып алу деректері жүктелуде…",
+          "pdfPreparing": "PDF дайындалуда…",
+          "downloadPdf": "Сатып алу құжатын PDF жүктеу",
+          "cancelPurchase": "Сатып алуды болдырмау",
+          "receiving": "Қабылдануда…",
+          "receive": "Қабылдап, қоймаға жіберу",
+          "generalInfo": "Жалпы ақпарат",
+          "invoiceNumber": "Шот-фактура нөмірі",
+          "totalAmount": "Жиынтық сома",
+          "lines": "Сатып алу жолдары",
+          "noLines": "Бұл сатып алу үшін жол деректері жоқ.",
+          "colMaterial": "Материал / қызмет",
+          "backToList": "Тізімге оралу",
+          "notices": {
+            "received": "Сатып алу қабылданып, қоймаға жіберілді.",
+            "cancelled": "Сатып алу болдырылмады.",
+            "updated": "Сатып алу деректері жаңартылды."
+          }
+        }
+      },
+      "expenses": {
+        "title": "Шығыстарды енгізу",
+        "leadContract": "Жеткізушінің шартындағы бір реттік қызмет бойынша шығыс енгізіңіз — қарыз бен төлем автоматты түрде жабылады, жеткізуші балансында көрінеді.",
+        "leadFreeform": "Ешбір шартқа/жеткізушіге байланысты емес шағын, күтпеген шығыстар осында тіркеледі. Қайталанатын шығыстар үшін «Жеткізушілер» бөлімінен шарт жасаңыз.",
+        "readOnly": "Бұл бетте тек жаңа шығыс енгізу мүмкін, қарау үшін ештеңе жоқ — өткен шығыстар «Транзакциялар» бөлімінде көрінеді.",
+        "modeAria": "Шығыс түрі",
+        "tabContract": "Шарт қызметі",
+        "tabFreeform": "Еркін шығыс",
+        "contractTitle": "Шарт қызметі бойынша шығыс",
+        "vendor": "Жеткізуші",
+        "vendorsLoading": "Жеткізушілер жүктелуде…",
+        "noVendors": "Белсенді жеткізуші жоқ — алдымен «Жеткізушілер» бөлімінен біреуін қосыңыз.",
+        "vendorPlaceholder": "Жеткізушіні таңдаңыз…",
+        "oneTimeService": "Бір реттік қызмет",
+        "servicesLoading": "Қызметтер жүктелуде…",
+        "noServices": "Бұл жеткізуші үшін бір реттік қызмет табылмады — «Шарттар» бөлімінен қосыңыз.",
+        "servicePlaceholder": "Қызметті таңдаңыз…",
+        "amountLabel": "Сома (₼)",
+        "notesOptional": "Ескертпе (міндетті емес)",
+        "invoiceDoc": "Шот-фактура/құжат (міндетті емес)",
+        "submit": "Шығысты тіркеу",
+        "savedContract": "{name} — {amount} тіркеліп, төленді.",
+        "freeformTitle": "Жаңа еркін шығыс",
+        "category": "Санат",
+        "categoryName": "Санат атауы",
+        "customCategoryPlaceholder": "мысалы, Домофон қызметі",
+        "savedFreeform": "{category} — {amount} тіркелді.",
+        "errors": {
+          "serviceRequired": "Қызметті таңдаңыз.",
+          "amountPositive": "Сома 0-ден үлкен болуы керек.",
+          "categoryRequired": "Санат міндетті."
+        },
+        "categories": {
+          "electricity": "AzərIşıq (электр)",
+          "water": "Sukanal (су)",
+          "gas": "Azəriqaz (газ)",
+          "heating": "Жылу",
+          "garbage": "Қоқыс тасымалы",
+          "cleaning": "Тазалау қызметі",
+          "security": "Күзет / қауіпсіздік",
+          "elevator": "Лифт қызметі",
+          "currentRepair": "Ағымдағы жөндеу",
+          "majorRepair": "Күрделі жөндеу",
+          "yard": "Ауланы абаттандыру",
+          "bankFee": "Банк қызмет ақысы",
+          "insurance": "Сақтандыру",
+          "legal": "Құқықтық / бухгалтерлік қызмет",
+          "office": "Кеңсе шығыстары",
+          "other": "Басқа"
+        }
+      },
+      "extraIncome": {
+        "title": "Қосымша кірістерді енгізу",
+        "lead": "Тұрғындардың пәтер/гараж төлемдері автоматты түрде тіркеледі («Төлемдерді енгізу» бөлімі). Оған қатысы жоқ қосымша кірістер (жалдау, айыппұл, пайыз және т.б.) осында тіркеледі. Тіркелген кірістерді «Транзакциялар» бөлімінде көре аласыз.",
+        "readOnly": "Бұл бетте тек жаңа кіріс енгізу мүмкін, қарау үшін ештеңе жоқ — тіркелген кірістер «Транзакциялар» бөлімінде көрінеді.",
+        "sectionTitle": "Жаңа кіріс",
+        "category": "Санат",
+        "categoryName": "Санат атауы",
+        "customCategoryPlaceholder": "мысалы, Шатырдағы жабдықты жалдау",
+        "amountLabel": "Сома (₼)",
+        "notesOptional": "Ескертпе (міндетті емес)",
+        "docOptional": "Құжат (міндетті емес)",
+        "submit": "Кірісті тіркеу",
+        "saved": "{category} — {amount} тіркелді.",
+        "errors": {
+          "categoryRequired": "Санат міндетті.",
+          "amountPositive": "Сома 0-ден үлкен болуы керек."
+        },
+        "categories": {
+          "commonAreaRent": "Ортақ аумақтарды жалдау",
+          "parking": "Автотұрақ (қонақ) ақысы",
+          "advertising": "Жарнама / антенна орнату",
+          "fine": "Айыппұл",
+          "bankInterest": "Банк пайызы",
+          "sponsorship": "Демеушілік / қайырымдылық",
+          "soldMaterial": "Сатылған материал құны",
+          "other": "Басқа"
+        }
+      },
+      "tariffs": {
+        "title": "Тарифтер",
+        "lead": "Айлық есептеу осы тарифтерге негізделеді: пәтерлер үшін м² бойынша, гараждар үшін тұрақты (қаласа, гараж түріне жеке).",
+        "newRate": "+ Жаңа тариф",
+        "modalTitle": "Жаңа тариф",
+        "currentTitle": "Ағымдағы тарифтер",
+        "empty": "Әзірге ешбір тариф тағайындалмаған.",
+        "appliesFrom": "{date} бастап қолданылады",
+        "noCurrent": "Әзірге күшіндегі тариф жоқ.",
+        "upcoming": "Болашақта",
+        "upcomingFrom": "{date} бастап: <b>{amount} / {unit}</b>",
+        "history": "Тарих ({count})",
+        "apartmentLabel": "Пәтер — м² бойынша",
+        "garageLabel": "Гараж — {type}",
+        "allGarageTypes": "Барлық түрлер (әдепкі)",
+        "unitGarage": "гараж",
+        "unitM2": "м²",
+        "rateTypes": {
+          "PerSquareMeter": "м² бойынша (пәтер)",
+          "FixedGarage": "Тұрақты (гараж)"
+        },
+        "garageTypes": {
+          "OpenParking": "Ашық тұрақ",
+          "CoveredGarage": "Жабық гараж",
+          "Storage": "Қойма орны"
+        },
+        "form": {
+          "type": "Түрі",
+          "garageType": "Гараж түрі",
+          "amount": "Сома (₼)",
+          "effectiveFrom": "Күшіне ену күні",
+          "description": "Сипаттама",
+          "submit": "Тариф құру"
+        },
+        "errors": {
+          "amountPositive": "Сома 0-ден үлкен болуы керек."
+        }
+      },
+      "payroll": {
+        "title": "Жалақы",
+        "lead": "Барлық қызметкерлер үшін айлық жалақыны есептеңіз. Бонустар мен түзетулер HR-дан автоматты түрде қосылады.",
+        "previousMonth": "Алдыңғы ай",
+        "nextMonth": "Келесі ай",
+        "period": "Кезең",
+        "calculating": "Есептелуде...",
+        "calculated": "Есептелді",
+        "calculate": "Есептеу",
+        "locked": "Жабық",
+        "periodNote": "Жалақы ай аяқталғаннан кейін есептеледі — қазір тек <strong>{period}</strong> үшін жаңа есептеу жасауға болады. Бұрынғы айларды көруге болады.",
+        "empty": {
+          "title": "{period} үшін жалақы есептелмеген",
+          "hint": "«Есептеу» түймесін басыңыз — жалақы барлық қызметкерлер үшін автоматты түрде есептеледі.",
+          "locked": "Бұл кезең үшін жаңа есептеу жасау мүмкін емес. Есептеу үшін {period} кезеңін таңдаңыз."
+        },
+        "stats": {
+          "gross": "Gross жиынтығы",
+          "grossCaption": "Негізгі жалақы + бонус + түзетулер",
+          "net": "Net жиынтығы",
+          "netCaption": "Салық және ұсталымдардан кейін төленетін",
+          "cost": "Жұмыс беруші шығысы",
+          "costCaption": "Net сома + жұмыс берушінің салықтары мен ұсталымдары",
+          "count": "Қызметкер саны",
+          "countCaption": "{period} кезеңі"
+        },
+        "table": {
+          "employees": "Қызметкерлер",
+          "approve": "Бекіту",
+          "approving": "Бекітілуде...",
+          "paymentMethod": "Төлем әдісі",
+          "payAll": "Барлығын төлеу",
+          "payingAll": "Төленуде...",
+          "recalculate": "Қайта есептеу",
+          "recalculating": "Есептелуде...",
+          "recalculateHint": "Кейін қосылған бонустарды/түзетулерді де қосу үшін есептеуді қайта жасайды",
+          "exportAll": "PDF (барлығы)",
+          "exporting": "Экспортталуда...",
+          "colEmployee": "Қызметкер",
+          "colBase": "Негізгі жалақы",
+          "colBonus": "Бонус",
+          "colAdjustment": "Түзету",
+          "colGross": "Gross",
+          "colNet": "Net",
+          "colPayment": "Төлем",
+          "paid": "Төленді",
+          "paidWithMethod": "Төленді ({method})",
+          "unpaid": "Төленбеді",
+          "pay": "Төлеу",
+          "pdf": "PDF"
+        },
+        "runStatus": {
+          "1": "Жоба",
+          "2": "Есептелді",
+          "3": "Бекітілді",
+          "4": "Төленді"
+        },
+        "method": {
+          "Cash": "Қолма-қол",
+          "BankTransfer": "Банк аударымы",
+          "Card": "Карта"
+        },
+        "confirms": {
+          "approve": "Жалақы есептеуін бекітесіз бе?",
+          "payAll": "Барлық жалақыларды төленді деп белгілейсіз бе?",
+          "recalculate": "Есептеу қайта жасалады және кейін қосылған бонустар/түзетулер ескеріледі. Жалғастырылсын ба?",
+          "paySlip": "Бұл қызметкердің жалақысын төленді деп белгілейсіз бе?"
+        }
+      },
+      "vacationPays": {
+        "title": "Демалыс төлемдері",
+        "lead": "Барлық қызметкерлер бойынша демалыс ақысы төлемдерінің тізімі және басқару.",
+        "errorTitle": "Қате",
+        "periodRange": "{start} - {end}",
+        "totalCount": "Барлығы {count} төлем — {page}/{pages} бет",
+        "filters": {
+          "employeePlaceholder": "Қызметкер аты...",
+          "allStatuses": "Барлық мәртебелер",
+          "clear": "Сүзгілерді тазалау ({count})"
+        },
+        "table": {
+          "employee": "Қызметкер",
+          "period": "Демалыс кезеңі",
+          "days": "Күндер",
+          "avgMonthly": "Орташа айлық",
+          "avgDaily": "Орташа күндік",
+          "amount": "Сома",
+          "dueDate": "Соңғы төлем",
+          "overdue": "(мерзімі өтті)",
+          "pay": "Төлеу",
+          "paid": "✓ Төленді"
+        },
+        "status": {
+          "1": "Күтілуде",
+          "2": "Төленді"
+        },
+        "method": {
+          "Cash": "Қолма-қол",
+          "BankTransfer": "Банк аударымы",
+          "Card": "Карта"
+        },
+        "payModal": {
+          "title": "Демалыс ақысын төлеу",
+          "employee": "Қызметкер:",
+          "period": "Кезең:",
+          "days": "Күндер:",
+          "amount": "Сома:",
+          "dueDate": "Төлемнің соңғы күні:",
+          "paymentMethod": "Төлем әдісі",
+          "paying": "Төленуде…",
+          "pay": "Төлеу"
+        }
+      }
+    },
+    "sharedFinance": {
+      "common": {
+        "date": "Күні",
+        "amount": "Сома",
+        "status": "Мәртебе",
+        "method": "Әдісі",
+        "note": "Ескертпе",
+        "property": "Мүлік"
+      },
+      "status": {
+        "Unpaid": "Төленбеген",
+        "PartiallyPaid": "Ішінара төленген",
+        "Paid": "Төленген",
+        "Cancelled": "Болдырылмаған",
+        "Pending": "Күтілуде",
+        "Completed": "Аяқталды"
+      },
+      "method": {
+        "Cash": "Қолма-қол",
+        "BankTransfer": "Банк аударымы",
+        "Card": "Карта"
+      },
+      "balance": {
+        "debt": "{amount} қарыз",
+        "credit": "{amount} аванс",
+        "settled": "Есеп айырысылды"
+      },
+      "charge": {
+        "perSquareMeter": "Айлық пәтер төлемі ({period}): {area} м² × {rate}/м²",
+        "fixedGarage": "Айлық гараж төлемі ({period}): тұрақты {amount}",
+        "fallback": "Төлем ({period})"
+      },
+      "charges": {
+        "title": "Есептеулер",
+        "empty": "Әзірге ешбір есептеу қалыптаспаған.",
+        "colProperty": "Мүлік",
+        "colDate": "Есептеу күні",
+        "colDescription": "Сипаттама",
+        "colAmount": "Сома",
+        "colPaid": "Төленді",
+        "colRemaining": "Қалдық қарыз",
+        "colStatus": "Мәртебе"
+      },
+      "payments": {
+        "title": "Төлемдер",
+        "empty": "Әзірге ешбір төлем жасалмаған.",
+        "colDate": "Төлем күні",
+        "colAmount": "Сома",
+        "colMethod": "Әдісі",
+        "colStatus": "Мәртебе"
+      },
+      "pay": {
+        "button": "Төлеу",
+        "modalTitle": "Төлемді тіркеу",
+        "amountLabel": "Сома (₼)",
+        "amountWithDebt": " — қарыз: {amount}",
+        "notes": "Ескертпе",
+        "receiptOptional": "Түбіртек/құжат (міндетті емес)",
+        "submit": "Тіркеу",
+        "amountPositive": "Сома 0-ден үлкен болуы керек.",
+        "exceedsDebt": "Мүлік бойынша төлем қалдық қарыздан үлкен болмауы керек (қарыз: {amount}). Аванс үшін мүлік таңдамай жалпы иесі төлемін жасаңыз."
+      },
+      "chargeDetail": {
+        "title": "Есептеу толық мәліметі",
+        "paid": "Төленді",
+        "description": "Түсініктеме",
+        "createdBy": "Әрекетті орындады: <strong>{name}</strong>",
+        "allocationTitle": "Бөлу — бұл есептеуді қай төлемдер жапты",
+        "allocationLoading": "Бөлу деректері жүктелуде…",
+        "allocationEmpty": "Бұл есептеуге әзірге ешбір төлем қолданылмаған.",
+        "colPaymentDate": "Төлем күні",
+        "colApplied": "Бұл есептеуге қолданылды (₼)",
+        "colRemaining": "Қалдық (₼)",
+        "colExecutor": "Орындаған",
+        "remainingDebt": "Қалдық қарыз:"
+      },
+      "paymentDetail": {
+        "title": "Төлем құжаты",
+        "downloading": "Жүктелуде…",
+        "downloadReceipt": "Түбіртекті жүктеу (PDF)",
+        "downloadFailed": "Түбіртекті жүктеу мүмкін болмады.",
+        "errorStatus": "Қате ({status})",
+        "pendingNote": "Бұл төлем әлі күту мәртебесінде, аяқталмаған.",
+        "allocationTitle": "Бөлу — бұл төлем қайда кетті",
+        "allocationEmpty": "Бұл төлем әлі ешбір есептеуге қолданылмаған — толық {amount} иесінің шотында аванс ретінде сақталады.",
+        "colCharge": "Есептеу",
+        "colAmount": "Сома (₼)",
+        "colApplied": "Қолданылды (₼)",
+        "colRemaining": "Қалдық (₼)",
+        "leftover": "Қалған <strong>{amount}</strong> иесінің шотында аванс ретінде сақталады және келесі есептеуге автоматты түрде қолданылады."
+      },
+      "ownerCharges": {
+        "searchPlaceholder": "Іздеу (сипаттама, кезең…)",
+        "loading": "Жүктелуде…",
+        "empty": "Нәтиже табылмады.",
+        "total": "Барлығы {count} есептеу — {page}/{pages} бет",
+        "prev": "Алдыңғы",
+        "next": "Келесі"
+      },
+      "ownerPayments": {
+        "searchPlaceholder": "Іздеу (ескертпе…)",
+        "total": "Барлығы {count} төлем — {page}/{pages} бет"
+      },
+      "ownerPanels": {
+        "loading": "Жүктелуде…",
+        "empty": "Нәтиже табылмады."
+      }
+    },
+    "hr": {
+      "requests": {
+        "title": "Өтінімдер",
+        "lead": "Қызметкерлердің демалыс, рұқсат, лауазымды өзгерту және басқа да өтінімдері.",
+        "newRequest": "Жаңа өтінім",
+        "clearFiltersCount": "Сүзгілерді тазалау ({count})",
+        "applicationNo": "Өтінім №",
+        "employeeOrApplicant": "Қызметкер / үміткер",
+        "createdBy": "Құрушы",
+        "openRelatedOrder": "Байланысты бұйрықты ашу",
+        "convertedToOrderWithNumber": "Бұйрыққа айналды · №{number}",
+        "convertedToOrder": "Бұйрыққа айналды",
+        "types": {
+          "JobApplication": "Бос орынға өтінім",
+          "ChangeOfPosition": "Лауазымды ауыстыру",
+          "VacationCompensation": "Демалыс өтемақысы",
+          "UnpaidLeave": "Ақысыз демалыс",
+          "Vacation": "Еңбек демалысы",
+          "EducationLeave": "Оқу демалысы",
+          "EmploymentStatusChange": "Жұмыс режимін өзгерту",
+          "VacationReturn": "Демалыстан шақыртып алу"
+        },
+        "status": {
+          "PendingApproval": "Күтуде",
+          "ConvertedToOrder": "Бұйрыққа айналды"
+        }
+      },
+      "orders": {
+        "title": "Бұйрықтар",
+        "lead": "Жұмысқа қабылдау, демалыс, сыйақы, айыппұл және басқа бұйрықтардың тізімі.",
+        "newOrder": "Жаңа бұйрық",
+        "clearFiltersCount": "Сүзгілерді тазалау ({count})",
+        "orderNo": "Бұйрық №",
+        "employeeOrApplicant": "Қызметкер / үміткер",
+        "createdBy": "Құрушы",
+        "allEmployees": "Барлық қызметкерлер",
+        "types": {
+          "Employment": "Жұмысқа қабылдау",
+          "ChangeOfPosition": "Лауазымды ауыстыру",
+          "UnexcusedAbsence": "Дәлелсіз себепсіз жұмыста болмау",
+          "Warning": "Ескерту",
+          "VacationCompensation": "Демалыс өтемақысы",
+          "UnpaidLeave": "Ақысыз демалыс",
+          "Vacation": "Еңбек демалысы",
+          "EducationLeave": "Оқу демалысы",
+          "Reprimand": "Сөгіс",
+          "SevereReprimand": "Қатаң сөгіс",
+          "Bonus": "Сыйақы",
+          "WorkOnNonWorkday": "Демалыс/мереке күніндегі жұмыс",
+          "EmploymentStatusChange": "Жұмыс режимін өзгерту",
+          "VacationReturn": "Демалыстан шақыртып алу"
+        }
+      },
+      "timesheet": {
+        "title": "Табель",
+        "lead": "Қызметкерлердің айлық жұмыс уақытын есепке алу табелі.",
+        "prevMonth": "Алдыңғы ай",
+        "nextMonth": "Келесі ай",
+        "month": "Ай",
+        "year": "Жыл",
+        "thisMonth": "Осы ай",
+        "exportExcel": "Excel-ге жүктеу",
+        "exporting": "Дайындалуда…",
+        "employees": "Қызметкер",
+        "calendarDays": "Күнтізбелік күн",
+        "weekendDays": "Сенбі және жексенбі",
+        "normWorkingDays": "Жұмыс күні нормасы",
+        "employee": "Қызметкер",
+        "normHeader": "Норма",
+        "actualHeader": "Нақты",
+        "vacationHeader": "Демалыс",
+        "daysHours": "күн / сағат",
+        "days": "күн",
+        "noEmployees": "Бұл ай үшін қызметкер жоқ.",
+        "cellTitle": "{date} · {hours} сағат",
+        "legend": {
+          "workRest": "Жұмыс және демалыс",
+          "leaves": "Демалыстар",
+          "other": "Басқа",
+          "weekendTitle": "Демалыс күндері",
+          "weekendChip": "Сен · Жек",
+          "weekendHint": "Сенбі және жексенбі бағандары қызғылт сары фонмен белгіленеді"
+        },
+        "codes": {
+          "İ": "Жұмыс күні (астында жұмыс сағаты)",
+          "Q": "Жұмыс емес күн (демалыс)",
+          "B": "Мереке / аза тұту күні",
+          "H": "Мереке / аза тұту күні",
+          "M": "Еңбек демалысы",
+          "TM": "Оқу демалысы",
+          "ÖM": "Ақысыз демалыс",
+          "Y": "Әлеуметтік демалыс",
+          "X": "Ауру парағы",
+          "E": "Іссапар",
+          "İG": "Жұмысқа келмеу (себепсіз)"
+        },
+        "months": [
+          "Қаңтар",
+          "Ақпан",
+          "Наурыз",
+          "Сәуір",
+          "Мамыр",
+          "Маусым",
+          "Шілде",
+          "Тамыз",
+          "Қыркүйек",
+          "Қазан",
+          "Қараша",
+          "Желтоқсан"
+        ],
+        "weekdays": [
+          "Жс",
+          "Дс",
+          "Сс",
+          "Ср",
+          "Бс",
+          "Жм",
+          "Сб"
+        ]
+      },
+      "calendar": {
+        "title": "Өндірістік күнтізбе",
+        "lead": "Мерекелер және жұмыс емес күндер. Табель мен демалыс мерзімі осы күнтізбеге сәйкес есептеледі.",
+        "prevYear": "Алдыңғы жыл",
+        "nextYear": "Келесі жыл",
+        "workWeekAria": "Жұмыс аптасы",
+        "scheduleTab": "{days} күндік жұмыс аптасы",
+        "bulkAdd": "Жаппай қосу",
+        "addDay": "Күн қосу",
+        "workingDays": "Жұмыс күні",
+        "nonWorkingDays": "Жұмыс емес күн",
+        "markedDays": "Белгіленген күн",
+        "workingDaysSchedules": "Жұмыс күні: {five} / {six} күндік",
+        "confirmDelete": "{date} — «{name}» жойылсын ба?",
+        "legend": {
+          "holiday": "Мереке",
+          "replacement": "Ауыстырылған жұмыс күні",
+          "nonWorking": "Жұмыс емес күн (белгі)",
+          "weekend": "Демалыс күні",
+          "hint": "Күнге басып қосыңыз немесе өңдеңіз"
+        },
+        "monthSummary": "<b>{working}</b> жұмыс күні · {nonWorking} жұмыс емес",
+        "entryTitle": "{name} · {type}",
+        "noEntries": "Жазба жоқ",
+        "scheduleDays": "{days} күн",
+        "dayTypes": {
+          "1": {
+            "label": "Мереке",
+            "hint": "Мереке немесе аза тұту күні — жұмыс емес күн"
+          },
+          "2": {
+            "label": "Жұмыс күні",
+            "hint": "Демалыс күнінің орнына жұмыс істелетін күн"
+          },
+          "3": {
+            "label": "Жұмыс емес күн",
+            "hint": "Қосымша демалыс күні"
+          }
+        },
+        "dayType": "Күн түрі",
+        "dayTypeAria": "Күн түрі",
+        "scheduleAria": "Жұмыс кестесі",
+        "scheduleAll": "Барлығына",
+        "scheduleOnly": "Тек {days} күндік",
+        "editDayTitle": "Күнтізбе күнін өңдеу",
+        "newDayTitle": "Жаңа күнтізбе күні",
+        "namePlaceholder": "Мысалы, Наурыз мейрамы",
+        "appliesTo": "Қай жұмыс кестесіне қолданылады",
+        "reasonOptional": "Себебі (міндетті емес)",
+        "bulkTitle": "Күнтізбе күндерін жаппай қосу",
+        "start": "Басы",
+        "endOptional": "Соңы (бос болса 1 күн)",
+        "end": "Соңы",
+        "addRow": "Жол қосу",
+        "deleteRow": "Жолды жою",
+        "totalDays": "Барлығы {count} күн",
+        "skipNote": "Бар күндер өткізіліп жіберіледі.",
+        "endBeforeStart": "Аяқталу күні басталу күнінен бұрын болмауы керек",
+        "bulkSaved": "{created} күн қосылды.",
+        "bulkSavedSkipped": "{created} күн қосылды, {skipped} күн бар болғандықтан өткізілді.",
+        "months": [
+          "Қаңтар",
+          "Ақпан",
+          "Наурыз",
+          "Сәуір",
+          "Мамыр",
+          "Маусым",
+          "Шілде",
+          "Тамыз",
+          "Қыркүйек",
+          "Қазан",
+          "Қараша",
+          "Желтоқсан"
+        ],
+        "weekdays": [
+          "Дс",
+          "Сс",
+          "Ср",
+          "Бс",
+          "Жм",
+          "Сб",
+          "Жс"
+        ]
+      },
+      "dictionaries": {
+        "title": "Анықтамалықтар",
+        "lead": "Қызметкер карточкасында, өтінімдер мен бұйрықтарда таңдау ретінде қолданылатын лауазымдар мен оқу орындары.",
+        "navAria": "Анықтамалықтар",
+        "sections": {
+          "jobs": {
+            "title": "Лауазымдар",
+            "hint": "Қызметкер карточкасында, өтінімдер мен бұйрықтарда таңдалатын лауазымдар"
+          },
+          "institutions": {
+            "title": "Оқу орындары",
+            "hint": "Университеттер мен колледждер — қызметкердің білім жазбалары үшін"
+          }
+        },
+        "newJob": "Жаңа лауазым",
+        "newInstitution": "Жаңа оқу орны",
+        "searchJobs": "Лауазым іздеу…",
+        "searchInstitutions": "Оқу орнын іздеу…",
+        "resultsCount": "{count} нәтиже",
+        "noResults": "Нәтиже табылмады",
+        "changeSearch": "Іздеу сөзін өзгертіңіз.",
+        "jobsEmptyTitle": "Лауазымдар тізімі бос",
+        "institutionsEmptyTitle": "Оқу орындары тізімі бос",
+        "emptyHint": "Алғашқы жазбаны қосу үшін жоғарыдағы түймені қолданыңыз.",
+        "confirmDeleteJob": "«{name}» лауазымы жойылсын ба?",
+        "confirmDeleteInstitution": "«{name}» жойылсын ба?",
+        "editJob": "Лауазымды өңдеу",
+        "editInstitution": "Оқу орнын өңдеу",
+        "jobName": "Лауазым атауы",
+        "institutionName": "Оқу орнының атауы",
+        "institutionTypes": {
+          "1": "Жоғары оқу орны",
+          "2": "Колледж"
+        }
+      },
+      "common": {
+        "loading": "Жүктелуде…",
+        "confirmDeleteTitle": "Жоюды растаңыз",
+        "selectEmployee": "Қызметкерді таңдаңыз…",
+        "selectJob": "Лауазымды таңдаңыз…",
+        "selectInstitution": "Оқу орнын таңдаңыз…"
+      },
+      "enums": {
+        "months": {
+          "1": "Қаңтар",
+          "2": "Ақпан",
+          "3": "Наурыз",
+          "4": "Сәуір",
+          "5": "Мамыр",
+          "6": "Маусым",
+          "7": "Шілде",
+          "8": "Тамыз",
+          "9": "Қыркүйек",
+          "10": "Қазан",
+          "11": "Қараша",
+          "12": "Желтоқсан"
+        },
+        "gender": {
+          "1": "Ер",
+          "2": "Әйел"
+        },
+        "text": {
+          "Male": "Ер",
+          "Female": "Әйел",
+          "FullTime": "Толық ставка",
+          "HalfTime": "Жарты ставка"
+        },
+        "maritalStatuses": {
+          "0": "Тұрмыста емес",
+          "1": "Тұрмыста"
+        },
+        "militaryServices": {
+          "1": "Әскери қызмет өтпеген",
+          "2": "Әскери қызмет өткен",
+          "3": "Әскери қызметтен босатылған"
+        },
+        "educationLevels": {
+          "0": "Жоқ",
+          "1": "Жоғары (бакалавр)",
+          "2": "Жоғары (магистр)",
+          "3": "Жоғары (докторантура)",
+          "4": "Жалпы орта",
+          "5": "Толық орта",
+          "6": "Бастауыш кәсіптік",
+          "7": "Орта кәсіптік",
+          "8": "Орта кәсіптік (жалпы орта негізінде)",
+          "9": "Орта кәсіптік (толық орта негізінде)",
+          "10": "Жоғары (аяқталмаған, 1993 жылға дейін)",
+          "11": "Жоғары (толық, 1997 жылға дейін)"
+        },
+        "employmentTypes": {
+          "1": "Толық ставка",
+          "2": "Жарты ставка"
+        },
+        "employeeStatuses": {
+          "1": "Белсенді",
+          "2": "Белсенді емес"
+        },
+        "workingDays": {
+          "1": "5 күндік жұмыс аптасы",
+          "2": "6 күндік жұмыс аптасы"
+        },
+        "disciplinaryTypes": {
+          "1": "Ескерту",
+          "2": "Сөгіс",
+          "3": "Қатаң сөгіс"
+        },
+        "paymentMethods": {
+          "Cash": "Қолма-қол",
+          "BankTransfer": "Банк аударымы",
+          "Card": "Карта"
+        },
+        "payrollStatus": {
+          "1": "Жоба",
+          "2": "Есептелді",
+          "3": "Бекітілді",
+          "4": "Төленді"
+        },
+        "salaryPaymentStatus": {
+          "1": "Жоба",
+          "2": "Төленді"
+        },
+        "vacationPayStatus": {
+          "1": "Күтілуде",
+          "2": "Төленді"
+        },
+        "applicationStatus": {
+          "PendingApproval": "Күтуде",
+          "ConvertedToOrder": "Бұйрыққа айналды"
+        }
+      },
+      "forms": {
+        "selectPlaceholder": "Таңдаңыз…",
+        "fieldRequired": "«{field}» өрісі толтырылуы керек.",
+        "applicationKinds": {
+          "JobApplication": "Бос орынға өтінім",
+          "ChangeOfPosition": "Лауазымды ауыстыру",
+          "VacationCompensation": "Демалыс өтемақысы",
+          "UnpaidLeave": "Ақысыз демалыс",
+          "Vacation": "Еңбек демалысы",
+          "EducationLeave": "Оқу демалысы",
+          "EmploymentStatusChange": "Жұмыс режимін өзгерту",
+          "VacationReturn": "Демалыстан шақыртып алу"
+        },
+        "orderKinds": {
+          "Employment": "Жұмысқа қабылдау",
+          "ChangeOfPosition": "Лауазымды ауыстыру",
+          "UnexcusedAbsence": "Дәлелсіз себепсіз жұмыста болмау",
+          "Warning": "Ескерту / сөгіс",
+          "VacationCompensation": "Демалыс өтемақысы",
+          "UnpaidLeave": "Ақысыз демалыс",
+          "Vacation": "Еңбек демалысы",
+          "EducationLeave": "Оқу демалысы",
+          "Reprimand": "Сөгіс",
+          "SevereReprimand": "Қатаң сөгіс",
+          "Bonus": "Сыйақы",
+          "WorkOnNonWorkday": "Демалыс / мереке күніндегі жұмыс",
+          "EmploymentStatusChange": "Жұмыс режимін өзгерту",
+          "VacationReturn": "Демалыстан шақыртып алу"
+        },
+        "labels": {
+          "surname": "Тегі",
+          "name": "Аты",
+          "fathersName": "Әкесінің аты",
+          "gender": "Жынысы",
+          "telephone": "Телефон",
+          "homePhone": "Үй телефоны",
+          "address": "Мекенжай",
+          "job": "Лауазым",
+          "jobStartDate": "Жұмысқа кіріскен күні",
+          "employee": "Қызметкер",
+          "newJob": "Жаңа лауазым",
+          "changeDate": "Өзгеріс күні",
+          "compensationDays": "Өтелетін күн саны",
+          "notes": "Ескертпе",
+          "startDate": "Басталу күні",
+          "endDate": "Аяқталу күні",
+          "daysCount": "Күн саны",
+          "reason": "Себебі",
+          "newEmploymentType": "Жаңа жұмыс режимі",
+          "orderSupervisor": "Бұйрықтың орындалуын бақылаушы",
+          "returnDate": "Жұмысқа қайту күні",
+          "bonusAmount": "Сыйақы сомасы (₼)",
+          "salaryMonth": "Жалақы айы",
+          "salaryYear": "Жалақы жылы",
+          "absenceDate": "Жұмыста болмаған күні",
+          "type": "Түрі",
+          "date": "Күні"
+        },
+        "hints": {
+          "vacationEnd": "Аяқталу күнін немесе күн санын ғана толтырыңыз. Мереке күндері автоматты түрде шегеріледі.",
+          "workOnNonWorkdayEnd": "Бос қалдырсаңыз, тек басталу күні есепке алынады."
+        }
+      },
+      "documents": {
+        "createApplication": {
+          "title": "Жаңа өтінім",
+          "kind": "Өтінім түрі",
+          "pastDateWarning": "⚠️ Өткен күн таңдалды. PayrollRun finalized болмағанына көз жеткізіңіз."
+        },
+        "createOrder": {
+          "title": "Жаңа бұйрық",
+          "kind": "Бұйрық түрі",
+          "lead": "Мұнда тек өтінімсіз берілетін бұйрықтар жасалады. Жұмысқа қабылдау, демалыс, лауазым және жұмыс режимін өзгерту бұйрықтары тиісті өтінім бекітілгенде автоматты түрде жасалады.",
+          "payrollFinalized": "⚠️ {year}/{month} айы үшін PayrollRun әлдеқашан finalized (мәртебе: {status}). Сыйақы қосу мүмкін емес!"
+        },
+        "detail": {
+          "application": "Өтінім",
+          "order": "Бұйрық",
+          "title": "{kind} · {type}",
+          "titleWithNumber": "{kind} №{number} · {type}",
+          "back": "← Артқа",
+          "noData": "Қосымша деректер жоқ.",
+          "relatedDocument": "Байланысты құжат",
+          "related": {
+            "orderNumber": "Бұйрық №{number}",
+            "applicationNumber": "Өтінім №{number}",
+            "application": "Байланысты өтінім"
+          },
+          "convertedNotice": "Өтінім бұйрыққа айналдырылды.",
+          "deleteConfirm": "{what} №{number} жойылсын ба?",
+          "deleteConfirmNoNumber": "{what} жойылсын ба?",
+          "deleting": "Жойылуда…",
+          "delete": "Жою",
+          "preparing": "Дайындалуда…",
+          "converting": "Айналдырылуда…",
+          "convert": "Бұйрыққа айналдыру",
+          "downloadPdf": "Құжатты жүктеу (PDF)",
+          "candidate": "Үміткер",
+          "percentValue": "{value}%",
+          "daysCount": "{count, plural, one {# күн} other {# күн}}",
+          "laborCase": {
+            "withArticle": "Еңбек кодексі, {article}-бап · {clause}-тармақ",
+            "withoutArticle": "Еңбек кодексі · {clause}-тармақ"
+          },
+          "fields": {
+            "employee": "Қызметкер",
+            "currentJob": "Ағымдағы лауазым",
+            "newJob": "Жаңа лауазым",
+            "job": "Лауазым",
+            "jobApplication": "Бос орынға өтінім",
+            "laborCodeCase": "Шарттың негізі",
+            "orderExecutionSupervisor": "Бұйрықтың орындалуын бақылаушы",
+            "startDate": "Басталу күні",
+            "endDate": "Аяқталу күні",
+            "setDate": "Күні",
+            "returnDate": "Жұмысқа қайту күні",
+            "returnToWorkDate": "Жұмысқа шығу күні",
+            "unusedDaysReturned": "Балансқа қайтарылған күн",
+            "requestedDays": "Күн саны",
+            "totalRequestedDays": "Күн саны",
+            "vacationDays": "Демалыс күндері",
+            "compensatedDays": "Өтемақы күндері",
+            "workYearStart": "Жұмыс жылының басы",
+            "workYearEnd": "Жұмыс жылының соңы",
+            "notes": "Ескертпе",
+            "reason": "Себебі",
+            "currentEmploymentType": "Ағымдағы жұмыс режимі",
+            "newEmploymentType": "Жаңа жұмыс режимі",
+            "bonusQuantity": "Сыйақы сомасы",
+            "salaryMonth": "Жалақы айы",
+            "salaryYear": "Жалақы жылы",
+            "district": "Аудан / сот",
+            "judgementNo": "Шешім №",
+            "judgementDate": "Шешім күні",
+            "percentageSalary": "Ұсталым пайызы",
+            "stateFee": "Мемлекеттік баж",
+            "creditor": "Алушы (кредитор)",
+            "debt": "Қарыз",
+            "totalPaid": "Төленген сома",
+            "remainingDebt": "Қалған қарыз",
+            "disciplinaryType": "Тәртіптік жаза түрі",
+            "name": "Аты",
+            "surname": "Тегі",
+            "fathersName": "Әкесінің аты",
+            "gender": "Жынысы",
+            "telephone": "Телефон",
+            "homeTelephoneNumber": "Үй телефоны",
+            "address": "Мекенжай",
+            "createdBy": "Құрушы",
+            "createdAt": "Құрылған күні",
+            "updatedAt": "Соңғы өзгеріс"
+          }
+        },
+        "signed": {
+          "title": "Қол қойылған құжат",
+          "note": "Құжатты PDF ретінде жүктеп, басып шығарып, қол қойыңыз да, сканерленген көшірмесін осында қосыңыз.",
+          "upload": "+ Қол қойылған құжатты жүктеу",
+          "uploading": "Жүктелуде…",
+          "empty": "Әзірге қол қойылған құжат жүктелмеген.",
+          "view": "Көру",
+          "download": "Жүктеу",
+          "delete": "Жою",
+          "deleteConfirm": "«{name}» жойылсын ба?",
+          "popupBlocked": "Браузер жаңа қойындыны ашуға жол бермеді. Pop-up рұқсатын беріңіз немесе «Жүктеу» түймесін қолданыңыз.",
+          "tooLarge": "Файл өлшемі 20 MB-тан аспауы керек."
+        },
+        "convertJobApplication": {
+          "title": "{name} — жұмысқа қабылдау бұйрығы",
+          "contractStart": "Шарттың басталуы",
+          "contractEnd": "Шарттың аяқталуы",
+          "basis": "Мерзімді шарттың негізі",
+          "basisHint": "Әзірбайжан Республикасы Еңбек кодексінің тиісті бабы мен тармағы таңдалуы керек.",
+          "caseRequired": "Мерзімді шарттың негізі таңдалуы керек.",
+          "submit": "Бұйрыққа айналдыру"
+        },
+        "laborCase": {
+          "placeholder": "Бап пен тармақты таңдаңыз…",
+          "searchPlaceholder": "Тармақ бойынша іздеу…",
+          "noResults": "Нәтиже табылмады",
+          "article": "{code}-бап",
+          "shortArticle": "б. {code}"
+        }
+      },
+      "employees": {
+        "experience": "{years, plural, one {# жыл} other {# жыл}}, {months, plural, one {# ай} other {# ай}}, {days, plural, one {# күн} other {# күн}}",
+        "list": {
+          "title": "Қызметкерлер",
+          "lead": "Қызметкерлер тізімі, лауазым және жалақы деректері.",
+          "searchPlaceholder": "Аты, тегі немесе әкесінің аты бойынша іздеу…",
+          "clearFilters": "Сүзгілерді тазалау",
+          "clearFiltersCount": "Сүзгілерді тазалау ({count})",
+          "add": "+ Жаңа қызметкер",
+          "filtersAria": "Сүзгілер",
+          "sortAria": "Сұрыптау",
+          "columns": {
+            "no": "№",
+            "employee": "Қызметкер",
+            "job": "Лауазым",
+            "fin": "ЖСН",
+            "phone": "Телефон",
+            "employmentType": "Жұмыс режимі",
+            "startWork": "Жұмысқа кіріскен",
+            "status": "Мәртебе"
+          },
+          "sort": {
+            "registerAsc": "Табель № ↑",
+            "registerDesc": "Табель № ↓",
+            "surnameAsc": "Тегі A→Z",
+            "surnameDesc": "Тегі Z→A",
+            "newest": "Ең жаңа жұмысқа қабылдау",
+            "oldest": "Ең ескі жұмысқа қабылдау"
+          },
+          "emptyNotFoundTitle": "Нәтиже табылмады",
+          "emptyFilterHint": "Іздеуді немесе сүзгілерді өзгертіңіз.",
+          "emptyTitle": "Әзірге қызметкер жоқ",
+          "emptyHint": "Алғашқы қызметкерді қосу үшін «+ Жаңа қызметкер» түймесін қолданыңыз.",
+          "open": "Ашу",
+          "deleteConfirm": "{name} жойылсын ба?",
+          "tenureYears": "{count} жыл",
+          "tenureMonths": "{count} ай",
+          "tenureLessThanMonth": "1 айдан аз",
+          "loadFailedTitle": "Деректер алынбады",
+          "createTitle": "Жаңа қызметкер",
+          "jobRequired": "Лауазым таңдалуы керек."
+        },
+        "detail": {
+          "title": "Қызметкер карточкасы",
+          "lead": "Жеке деректер, жұмыс кестесі, бұрынғы жұмыс орындары және білімі.",
+          "back": "← Қызметкерлерге оралу",
+          "errorTitle": "Қызметкер алынбады",
+          "jobNotAssigned": "Лауазым тағайындалмаған",
+          "registerNumber": "Табель №{number}",
+          "startedAt": "Жұмысқа кіріскен",
+          "inThisOrganization": "Осы ұйымда",
+          "employmentType": "Жұмыс режимі",
+          "tabs": {
+            "info": "Деректер",
+            "schedule": "Жұмыс кестесі",
+            "work": "Жұмыс тарихы",
+            "education": "Білім",
+            "vacation": "Демалыс балансы",
+            "documents": "Өтінімдер мен бұйрықтар",
+            "payments": "Жалақы төлемдері"
+          }
+        },
+        "fields": {
+          "surname": "Тегі",
+          "name": "Аты",
+          "fathersName": "Әкесінің аты",
+          "gender": "Жынысы",
+          "birthDate": "Туған күні",
+          "nationality": "Ұлты",
+          "finCode": "ЖСН код",
+          "idCardNumber": "Жеке куәлік нөмірі",
+          "socialSecurityNumber": "Әлеуметтік сақтандыру нөмірі (SSN)",
+          "maritalStatus": "Отбасылық жағдайы",
+          "numberOfChildren": "Балалар саны",
+          "childrenUnder14Count": "14 жасқа дейінгі балалар саны",
+          "militaryService": "Әскери қызмет",
+          "education": "Білімі",
+          "veteran": "Ардагер",
+          "disability": "Мүгедектік",
+          "karabakhWorker": "Қарабақ және азат етілген аумақтарда жұмыс істейді",
+          "singleParent": "Жалғыз ата-ана",
+          "disabledChild": "Мүгедек баласы бар",
+          "phoneNumber": "Ұялы телефон",
+          "homePhoneNumber": "Үй телефоны",
+          "email": "E-mail",
+          "registeredAddress": "Тіркелген мекенжайы",
+          "currentAddress": "Нақты мекенжайы",
+          "job": "Лауазым",
+          "startWorkDate": "Жұмысқа кіріскен күні",
+          "employmentType": "Жұмыс режимі",
+          "workingDays": "Жұмыс аптасы",
+          "vacationDays": "Жылдық негізгі демалыс (күн)",
+          "status": "Мәртебе",
+          "contractNumber": "Еңбек шартының нөмірі",
+          "baseSalary": "Негізгі жалақы (₼)",
+          "salaryBank": "Жалақы банкі",
+          "bankAccount": "Банк шоты"
+        },
+        "sections": {
+          "personal": "Жеке деректер",
+          "family": "Отбасы және әлеуметтік жағдайы",
+          "contact": "Байланыс",
+          "work": "Жұмыс деректері",
+          "bank": "Шарт және банк",
+          "jobChangeNote": "Лауазымды ауыстыру тиісті өтінім және бұйрық арқылы жүргізіледі."
+        },
+        "info": {
+          "gender": "Жынысы",
+          "birthDate": "Туған күні",
+          "nationality": "Ұлты",
+          "finCode": "ЖСН код",
+          "idCardNumber": "Жеке куәлік",
+          "ssn": "SSN",
+          "maritalStatus": "Отбасылық жағдайы",
+          "numberOfChildren": "Балалар саны",
+          "childrenUnder14Count": "14 жасқа дейінгі балалар",
+          "militaryService": "Әскери қызмет",
+          "education": "Білімі",
+          "veteran": "Ардагер",
+          "disability": "Мүгедектік",
+          "karabakhWorker": "Қарабақ және азат етілген аумақтарда",
+          "singleParent": "Жалғыз ата-ана",
+          "disabledChild": "Мүгедек баласы бар",
+          "phoneNumber": "Ұялы телефон",
+          "homePhoneNumber": "Үй телефоны",
+          "email": "E-mail",
+          "registeredAddress": "Тіркелген мекенжайы",
+          "currentAddress": "Нақты мекенжайы",
+          "job": "Лауазым",
+          "employmentType": "Жұмыс режимі",
+          "workingDays": "Жұмыс аптасы",
+          "annualVacation": "Жылдық негізгі демалыс",
+          "totalExperience": "Жалпы еңбек өтілі",
+          "organizationExperience": "Осы ұйымдағы өтіл",
+          "contractNumber": "Еңбек шарты №",
+          "baseSalary": "Негізгі жалақы",
+          "salaryBank": "Жалақы банкі",
+          "bankAccount": "Банк шоты",
+          "createdBy": "Тіркеген",
+          "daysCount": "{count, plural, one {# күн} other {# күн}}"
+        },
+        "schedule": {
+          "title": "Апталық жұмыс кестесі",
+          "note": "Әр күн үшін жұмыс уақытын белгілеңіз, демалыс күндерін өшіріңіз. Жаңа кесте сақталған күннен күшіне енеді, табель қызметкердің кестесіне сәйкес есептеледі",
+          "currentScheduleFrom": " (ағымдағы кесте {date} бастап).",
+          "presetsLabel": "Дайын үлгі",
+          "presets": {
+            "fiveDays": "5 күндік · 8 сағат",
+            "sixDays": "6 күндік · 8 сағат",
+            "partTime": "Жарты ставка · 4 сағат"
+          },
+          "days": {
+            "monday": "Дүйсенбі",
+            "tuesday": "Сейсенбі",
+            "wednesday": "Сәрсенбі",
+            "thursday": "Бейсенбі",
+            "friday": "Жұма",
+            "saturday": "Сенбі",
+            "sunday": "Жексенбі"
+          },
+          "workDay": "Жұмыс күні",
+          "restDay": "Демалыс",
+          "dayHoursAria": "{day} жұмыс уақыты",
+          "hoursUnit": "сағат",
+          "workDaysStat": "Жұмыс күні",
+          "weeklyHoursStat": "Апталық сағат",
+          "saved": "Кесте сақталды ✓",
+          "save": "Кестені сақтау"
+        },
+        "vacation": {
+          "title": "Демалыс балансы",
+          "recalculate": "Қайта есептеу",
+          "recalculating": "Есептелуде…",
+          "recalculated": "✓ Баланс қайта есептелді",
+          "emptyTitle": "Демалыс балансы жоқ",
+          "emptyText": "Қызметкер үшін әзірге демалыс балансы жасалмаған.",
+          "summaryTitle": "Барлық жылдар бойынша жиынтық",
+          "workYears": "{count} жұмыс жылы",
+          "totals": {
+            "entitled": "Жалпы құқық",
+            "used": "Пайдаланылды",
+            "compensated": "Өтемақы",
+            "remaining": "Қалдық"
+          },
+          "byYears": "Жұмыс жылдары бойынша ({count} жыл)",
+          "columns": {
+            "workYear": "Жұмыс жылы",
+            "base": "Негізгі",
+            "experience": "Өтіл",
+            "karabakh": "Қарабақ",
+            "child": "Бала",
+            "disabled": "Мүгедек",
+            "yearTotal": "Жыл бойынша жиынтық",
+            "used": "Пайдаланылды",
+            "comp": "Өтем.",
+            "remaining": "Қалдық"
+          },
+          "note": "Қызметкердің демалыс балансы жұмысқа кіріскен күннің жылдығына негізделіп есептеледі. Пайдаланылмаған күндер келесі жылға ауысады. Жасыл нүкте ағымдағы жұмыс жылын көрсетеді."
+        },
+        "workHistory": {
+          "title": "Бұрынғы жұмыс орындары",
+          "add": "+ Жұмыс орнын қосу",
+          "note": "Қызметкердің осы ұйымға дейінгі жұмыс орындары. Мұнда енгізілген мерзімдер жалпы еңбек өтілін есептеуге қосылады.",
+          "emptyTitle": "Бұрынғы жұмыс орны тіркелмеген",
+          "emptyText": "Өтіл дұрыс есептелуі үшін қызметкердің бұрынғы жұмыс орындарын қосыңыз.",
+          "ongoing": "жалғасуда",
+          "deleteConfirm": "{name} жазбасы жойылсын ба?",
+          "modalTitle": "Бұрынғы жұмыс орны",
+          "company": "Ұйым",
+          "position": "Лауазым",
+          "startDate": "Басталу күні",
+          "endDate": "Аяқталу күні",
+          "notes": "Ескертпе"
+        },
+        "education": {
+          "title": "Білімі",
+          "add": "+ Білім қосу",
+          "note": "Қызметкер бітірген немесе жалғастырып жатқан оқу орындары, диплом деректері.",
+          "emptyTitle": "Білім жазбасы жоқ",
+          "emptyText": "Қызметкердің оқу орнын және диплом деректерін қосыңыз.",
+          "ongoing": "жалғасуда",
+          "fallback": "Білім",
+          "deleteConfirm": "{name} жазбасы жойылсын ба?",
+          "diploma": "Диплом:",
+          "registerNumber": "Тіркеу №:",
+          "modalTitle": "Білім деректері",
+          "institution": "Оқу орны",
+          "level": "Білім деңгейі",
+          "faculty": "Факультет",
+          "specialty": "Мамандық",
+          "startDate": "Басы",
+          "endDate": "Соңы",
+          "diplomaNumber": "Диплом сериясы мен нөмірі",
+          "registerNumberLabel": "Тіркеу нөмірі",
+          "institutionRequired": "Оқу орны таңдалуы керек."
+        },
+        "documents": {
+          "applications": "Өтінімдер",
+          "addApplication": "+ Жаңа өтінім",
+          "noApplicationsTitle": "Өтінім жоқ",
+          "noApplicationsText": "Бұл қызметкерге қатысты өтінім әзірге жасалмаған.",
+          "orders": "Бұйрықтар",
+          "addOrder": "+ Жаңа бұйрық",
+          "noOrdersTitle": "Бұйрық жоқ",
+          "noOrdersText": "Бұл қызметкерге қатысты бұйрық әзірге жасалмаған.",
+          "columns": {
+            "no": "№",
+            "kind": "Түрі",
+            "date": "Күні",
+            "status": "Мәртебе"
+          },
+          "pending": "Күтуде",
+          "converted": "Бұйрыққа айналды",
+          "convertedWithOrder": "Бұйрыққа айналды · №{number} →",
+          "openOrder": "Байланысты бұйрықты ашу"
+        },
+        "payments": {
+          "title": "Жалақы төлемдері",
+          "note": "{name} үшін барлық жалақы төлемдері: автоматты payroll, қолмен төлемдер және демалыс ақысы.",
+          "payslipTab": "Жалақы төлемдері (Payslip)",
+          "vacationTab": "Демалыс төлемдері",
+          "payslips": {
+            "emptyTitle": "Payslip жоқ",
+            "emptyText": "Бұл қызметкер үшін әзірге жалақы есептелмеген.",
+            "columns": {
+              "period": "Кезең",
+              "baseSalary": "Негізгі жалақы",
+              "bonus": "Бонус",
+              "adjustment": "Түзету",
+              "gross": "Gross",
+              "net": "Таза",
+              "employerCost": "Жұмыс беруші шығысы",
+              "status": "Мәртебе",
+              "actions": "Әрекеттер"
+            },
+            "paid": "Төленді",
+            "pay": "Төлеу",
+            "payTitle": "Жалақыны төлеу",
+            "baseSalaryLabel": "Негізгі жалақы:",
+            "bonusLabel": "Бонус:",
+            "adjustmentLabel": "Түзету:",
+            "grossLabel": "Gross:",
+            "netLabel": "Таза:",
+            "employerCostLabel": "Жұмыс беруші шығысы:",
+            "paymentMethod": "Төлем әдісі",
+            "paying": "Төленуде…",
+            "paySubmit": "Төлем жасау"
+          },
+          "vacationPays": {
+            "emptyTitle": "Демалыс төлемі жоқ",
+            "emptyText": "Қызметкерге әзірге демалыс бұйрығы берілмеген немесе демалыс төлемі жасалмаған.",
+            "columns": {
+              "vacationPeriod": "Демалыс кезеңі",
+              "days": "Күндер",
+              "avgMonthly": "Орташа айлық",
+              "avgDaily": "Орташа күндік",
+              "amount": "Сома",
+              "dueDate": "Соңғы төлем",
+              "status": "Мәртебе",
+              "actions": "Әрекеттер"
+            },
+            "overdue": "(мерзімі өтті)",
+            "pay": "Төлеу",
+            "payTitle": "Демалыс ақысын төлеу",
+            "vacationLabel": "Демалыс:",
+            "daysLabel": "Күндер:",
+            "avgMonthlyLabel": "Орташа айлық жалақы:",
+            "avgDailyLabel": "Орташа күндік:",
+            "dueDateLabel": "Соңғы төлем:",
+            "amountLabel": "Сома:",
+            "paymentMethod": "Төлем әдісі",
+            "paying": "Төленуде…",
+            "paySubmit": "Төлем жасау"
+          },
+          "salaryPayments": {
+            "emptyTitle": "Қолмен төлем жоқ",
+            "emptyText": "Қызметкерге әзірге жеке жалақы төлемі жасалмаған.",
+            "columns": {
+              "date": "Күні",
+              "period": "Кезең (Ай/Жыл)",
+              "baseSalary": "Негізгі жалақы",
+              "bonuses": "Бонустар",
+              "adjustments": "Түзетулер",
+              "total": "Жалпы сома",
+              "paymentMethod": "Төлем әдісі",
+              "status": "Мәртебе"
+            },
+            "monthYear": "{month}/{year}"
+          }
+        }
+      }
+    },
+    "inventory": {
+      "categories": {
+        "Material": "Материал",
+        "Equipment": "Жабдық",
+        "Service": "Қызмет",
+        "Supply": "Жабдықтау",
+        "Other": "Басқа"
+      },
+      "purchaseStatus": {
+        "0": "Дайындалуда",
+        "1": "Қабылданды",
+        "2": "Болдырылмады",
+        "unknown": "Белгісіз"
+      },
+      "recordStatus": {
+        "active": "Белсенді",
+        "inactive": "Өшірілген"
+      },
+      "fields": {
+        "material": "Материал",
+        "nomenclature": "Номенклатура",
+        "invoice": "Шот-фактура",
+        "document": "Құжат",
+        "total": "Жалпы",
+        "currentStock": "Ағымдағы қалдық",
+        "unit": "Өлшем бірлігі",
+        "category": "Санат",
+        "minStock": "Ең аз қор",
+        "minStockFull": "Ең аз қор",
+        "lastTransaction": "Соңғы операция",
+        "stock": "Қалдық",
+        "deficit": "Жетіспейді",
+        "purchasePrice": "Сатып алу бағасы",
+        "unitPurchasePrice": "Бірлік сатып алу бағасы",
+        "lineTotal": "Жол сомасы",
+        "vendor": "Жеткізуші",
+        "lineCount": "Жол саны",
+        "issueNumber": "Құжат нөмірі",
+        "onHand": "Қоймадағы",
+        "description": "Сипаттама"
+      },
+      "pages": {
+        "warehouse": {
+          "title": "Қойма",
+          "badge": "Қойма",
+          "lead": "Материалдардың нақты уақыттағы қалдықтары. Кіріс қалдықты көбейтеді, шығыс азайтады."
+        },
+        "materials": {
+          "title": "Материалдар",
+          "badge": "Номенклатура",
+          "lead": "Қоймада қолданылатын тауарлар мен қызметтердің номенклатура тізілімі. Әр материалдың бірегей коды, санаты және өлшем бірлігі бар."
+        },
+        "receipts": {
+          "title": "Кірістер",
+          "badge": "Кіріс",
+          "lead": "Қоймаға келген тауарлар. Тауарлар «Төлемдер» бөліміндегі сатып алуларда алынады және сол жерде қабылданады — бұл бет тек сол қабылдаулардың тарихын көрсетеді."
+        },
+        "issues": {
+          "title": "Шығыстар",
+          "badge": "Шығыс",
+          "lead": "Шығыс құжаттары және қойма журналы. Құжат жасалған бойда қор азаяды."
+        },
+        "issueDetail": {
+          "title": "Шығыс құжаты",
+          "back": "← Шығыстарға оралу",
+          "lead": "Құжат, жолдар және шығарылған номенклатуралар."
+        },
+        "nomenclatureDetail": {
+          "title": "Номенклатура ақпараты",
+          "back": "← Материалдарға оралу",
+          "lead": "Материал деректері және бұрынғы сатып алу бағалары."
+        }
+      },
+      "actions": {
+        "newIssue": "+ Жаңа шығыс",
+        "newMaterial": "+ Жаңа материал",
+        "addNomenclature": "+ Номенклатура қосу",
+        "record": "Тіркеу",
+        "recording": "Тіркелуде…",
+        "recordIssue": "Шығысты тіркеу",
+        "details": "Толығырақ"
+      },
+      "movement": {
+        "typeReceipt": "Кіріс",
+        "typeIssue": "Шығыс",
+        "totalEntries": "жалпы жазба",
+        "thisMonth": "Осы ай",
+        "materialKinds": "{count, plural, one {# материал түрі} other {# материал түрі}}",
+        "totalAmount": "Жалпы сома",
+        "materialKindLabel": "Материал түрі",
+        "distinctIssued": "түрлі материал шығарылды",
+        "searchReceipt": "Іздеу (код, материал, шот-фактура, ескертпе…)",
+        "searchIssue": "Іздеу (код, материал, санат, ескертпе…)",
+        "receiptsTitle": "Кірістер",
+        "issuesTitle": "Шығыстар",
+        "visibleCount": "{count, plural, one {# жазба} other {# жазба}}",
+        "emptyReceipts": "Әзірге кіріс жоқ — сатып алулар «Төлемдер» бөлімінде қабылданады.",
+        "emptyIssues": "Әзірге шығыс жоқ.",
+        "viewInvoice": "Шот-фактураны көру",
+        "viewDocument": "Құжатты көру",
+        "noMaterials": "Материал жоқ",
+        "newIssue": "Жаңа шығыс",
+        "materialRequired": "Материал таңдалуы керек.",
+        "quantityPositive": "Саны 0-ден үлкен болуы керек.",
+        "issueRecorded": "Шығыс тіркелді."
+      },
+      "warehouse": {
+        "segmentsLabel": "Бөлім",
+        "stockTab": "Қалдықтар",
+        "lowTab": "Аз қалған",
+        "inStock": "Қоймада бар",
+        "inStockCaption": "материал қалдықта",
+        "low": "Аз қалған",
+        "lowCaption": "ең аз қордан төмен",
+        "out": "Таусылды",
+        "outCaption": "қалдығы нөлге тең",
+        "searchPlaceholder": "Іздеу (код, атауы…)",
+        "stockTitle": "Қойма қалдықтары",
+        "materialCount": "{count, plural, one {# материал} other {# материал}}",
+        "notFoundTitle": "Материал табылмады",
+        "notFoundSearch": "Бұл іздеуге сәйкес материал табылмады.",
+        "notFoundEmpty": "Әзірге ешбір материал қосылмаған.",
+        "lowTitle": "Ең аз қордан төмен",
+        "allSufficientTitle": "Барлық қор жеткілікті",
+        "allSufficientText": "Ешбір материал ең аз қор деңгейінен төмен емес.",
+        "stockStatus": {
+          "ok": "Жеткілікті",
+          "low": "Аз қалды",
+          "out": "Таусылды",
+          "none": "Енгізілмеген"
+        }
+      },
+      "materials": {
+        "searchPlaceholder": "Іздеу (код, атауы…)",
+        "registerTitle": "Материалдар тізілімі",
+        "count": "{count, plural, one {# жазба} other {# жазба}}",
+        "noResults": "Нәтиже табылмады.",
+        "purchaseHistory": "Сатып алу тарихы",
+        "deleteConfirm": "«{name}» жойылсын ба?",
+        "historyTitle": "{name} — сатып алу тарихы",
+        "historyEmpty": "Бұл материал бойынша сатып алу жазбасы жоқ.",
+        "viewInvoice": "Шот-фактураны көру",
+        "formNew": "Жаңа материал",
+        "formEdit": "Материалды өңдеу",
+        "minStockNegative": "Ең аз қор деңгейі теріс болмауы керек."
+      },
+      "nomenclature": {
+        "errorDenied": "Бұл деректерді көруге рұқсатыңыз жоқ.",
+        "errorNotFound": "Номенклатура табылмады.",
+        "loadFailed": "Деректер жүктелмеді",
+        "backToList": "Материалдарға оралу",
+        "loading": "Деректер жүктелуде…",
+        "generalInfo": "Жалпы ақпарат",
+        "lastPurchasePrice": "Соңғы сатып алу бағасы",
+        "vendorUnknown": "Жеткізуші белгісіз",
+        "noAcceptedPurchase": "Қабылданған сатып алу жазбасы жоқ.",
+        "previousPrices": "Бұрынғы сатып алу бағалары",
+        "neverPurchased": "Бұл номенклатура әзірге сатып алынбаған.",
+        "viewPurchase": "Сатып алуды көру",
+        "issuesTitle": "Бұл номенклатура бойынша шығыстар",
+        "noIssues": "Бұл номенклатура бойынша әзірге шығыс жазбасы жоқ."
+      },
+      "issues": {
+        "tabsLabel": "Шығыс бөлімдері",
+        "tabDocuments": "Құжаттар",
+        "tabJournal": "Журнал",
+        "searchPlaceholder": "Іздеу (құжат нөмірі, ескертпе…)",
+        "noResults": "Нәтиже табылмады.",
+        "empty": "Әзірге шығыс құжаты жоқ — «Жаңа шығыс» арқылы жасаңыз.",
+        "rowAria": "{number} құжатының толық мәліметін ашу",
+        "pagination": "Барлығы {count} құжат — {page}/{pages} бет",
+        "newDocument": "Жаңа шығыс құжаты",
+        "issueDate": "Шығыс күні",
+        "dateRequired": "Шығыс күнін енгізіңіз.",
+        "linesRequired": "Кемінде бір номенклатура қосыңыз.",
+        "invalidLines": "Әр жолда номенклатура мен оң санды таңдаңыз.",
+        "insufficientStock": "«{name}» бойынша қалдық жеткіліксіз. Қолжетімді: {count}.",
+        "nomenclatureFallback": "Номенклатура",
+        "linesAria": "Шығыс жолдары",
+        "linesTitle": "Шығыс жолдары",
+        "linesHint": "Номенклатураларды жаппай таңдап, санын және ескертпені енгізіңіз. Құжат жасалған бойда қордан шегеріледі.",
+        "loadingNomenclatures": "Номенклатуралар жүктелуде…",
+        "lineActionsAria": "Жол әрекеті",
+        "quantityAria": "{name} саны",
+        "noteAria": "{name} ескертпесі",
+        "removeAria": "{name} жолын жою",
+        "emptyLines": "Шығысқа қосылған номенклатура жоқ — «Номенклатура қосу» түймесімен таңдаңыз.",
+        "bulkTitle": "Жаппай шығыс қосу"
+      },
+      "issueDetail": {
+        "loadFailed": "Шығыс құжаты алынбады",
+        "errorDenied": "Бұл құжатты көруге рұқсатыңыз жоқ.",
+        "errorNotFound": "Шығыс құжаты табылмады.",
+        "statusPrefix": "Деректер жүктелмеді",
+        "backToList": "Тізімге оралу",
+        "loading": "Шығыс құжаты жүктелуде…",
+        "generalInfo": "Жалпы ақпарат",
+        "status": "Мәртебе",
+        "registered": "Тіркелді",
+        "linesTitle": "Шығыс жолдары",
+        "noLines": "Бұл құжат үшін жол деректері жоқ."
+      }
+    },
+    "reports": {
+      "title": "Есептер",
+      "lead": "Барлық пәтерлер мен гараждардың жылдық төлем кестесі — әр ай үшін төленді/төленбеді.",
+      "overviewLead": "Таңдалған айдың кіріс/шығыс есебі — басып шығаруға болатын форматта.",
+      "months": {
+        "short": {
+          "1": "Қаң",
+          "2": "Ақп",
+          "3": "Нау",
+          "4": "Сәу",
+          "5": "Мам",
+          "6": "Мау",
+          "7": "Шіл",
+          "8": "Там",
+          "9": "Қыр",
+          "10": "Қаз",
+          "11": "Қар",
+          "12": "Жел"
+        },
+        "long": {
+          "1": "Қаңтар",
+          "2": "Ақпан",
+          "3": "Наурыз",
+          "4": "Сәуір",
+          "5": "Мамыр",
+          "6": "Маусым",
+          "7": "Шілде",
+          "8": "Тамыз",
+          "9": "Қыркүйек",
+          "10": "Қазан",
+          "11": "Қараша",
+          "12": "Желтоқсан"
+        }
+      },
+      "chart": {
+        "tableTitle": "Жылдық төлем кестесі",
+        "propertyCount": "{count, plural, one {# мүлік} other {# мүлік}}",
+        "exportExcel": "Excel-ге шығару",
+        "exporting": "Жүктелуде…",
+        "propertyTypeAria": "Мүлік түрі",
+        "apartmentsTab": "Пәтерлер",
+        "garagesTab": "Гараждар",
+        "searchPlaceholder": "Іздеу (пәтер, ғимарат, гараж…)",
+        "clearFilters": "Сүзгілерді тазалау ({count})",
+        "filterBuilding": "Ғимарат",
+        "filterProperty": "Мүлік",
+        "filterDebt": "Қарыз",
+        "debtWith": "Қарызы бар",
+        "debtClear": "Қарызы жоқ",
+        "emptyTitle": "Мүлік табылмады",
+        "emptyText": "Бұл іздеуге/сүзгіге сәйкес пәтер немесе гараж жоқ.",
+        "apartmentRow": "Пәтер {number}",
+        "garageRow": "Гараж {number}",
+        "tooltipNoCharge": "Бұл ай үшін есептеу жасалмаған",
+        "tooltipStatus": "Жағдайы: {status}",
+        "tooltipMonthlyFee": "Айлық төлем: {amount}",
+        "tooltipPaid": "Төленді: {amount}",
+        "tooltipRemaining": "Қалдық қарыз: {amount}",
+        "chargeStatus": {
+          "0": "Төленбеген",
+          "1": "Ішінара төленген",
+          "2": "Төленген"
+        }
+      },
+      "summary": {
+        "prevMonth": "Алдыңғы ай",
+        "nextMonth": "Келесі ай",
+        "officialBalance": "Ресми баланс:",
+        "print": "Басып шығару",
+        "pdfPreparing": "PDF дайындалуда…",
+        "downloadPdf": "PDF жүктеу",
+        "reportTitle": "{month} айының есебі ({year})",
+        "incomeBand": "Айлық кірістер туралы есеп (манатпен)",
+        "expenseBand": "Айлық шығыстар туралы есеп (манатпен)",
+        "summaryBand": "Жиынтық есеп (манатпен)",
+        "columns": {
+          "collected": "Ағымдағы айдың нақты жиналымы",
+          "otherIncome": "Басқа кірістер",
+          "previousBalance": "Алдыңғы баланс",
+          "monthlyIncome": "Ағымдағы айдың жалпы кірісі",
+          "category": "Санат",
+          "description": "Сипаттама",
+          "amount": "Сома",
+          "currentMonthlyIncome": "Ағымдағы айлық кіріс",
+          "monthlyBalance": "Айлық жалпы баланс",
+          "totalMonthlyExpense": "Жалпы айлық шығыс",
+          "finalBalance": "Қорытынды баланс"
+        },
+        "emptyExpenses": "Бұл ай бойынша шығыс тіркелмеген.",
+        "totalExpense": "Жалпы шығыс",
+        "preparedOn": "Дайындалған күні: {date}",
+        "officialBalanceAll": "Ресми баланс (барлық мерзім бойынша):"
+      }
+    },
+    "sharedDebts": {
+      "columns": {
+        "service": "Қызмет",
+        "period": "Кезең",
+        "dueDate": "Соңғы мерзім",
+        "amount": "Сома",
+        "paid": "Төленді",
+        "outstanding": "Қалдық",
+        "status": "Мәртебе"
+      },
+      "serviceCharge": "Қызмет қарызы",
+      "overdue": "мерзімі өтті",
+      "overdueBadge": "Мерзімі өтті",
+      "status": {
+        "Unpaid": "Төленбеген",
+        "PartiallyPaid": "Ішінара төленген",
+        "Paid": "Төленген",
+        "Cancelled": "Болдырылмаған"
+      },
+      "summary": {
+        "overdueLabel": "Мерзімі өткен",
+        "openCount": "{count, plural, one {# төленбеген есептеу} other {# төленбеген есептеу}}",
+        "overdueCount": "{count, plural, one {# қарыздың мерзімі өтті} other {# қарыздың мерзімі өтті}}",
+        "allPeriods": "Барлық кезеңдер бойынша"
+      }
+    },
+    "transactions": {
+      "title": "Транзакциялар",
+      "badge": "Автоматты журнал",
+      "lead": "Тұрғындардың төлемдері автоматты түрде кіріс жазбасы ретінде түседі, болдырылмаған төлем болса қайтару жазбасын жасайды.",
+      "note": "Тұрғын/жеткізуші төлемінен пайда болған жазбалар автоматты және жойылмайды — төлем болдырылмаған кезде алдыңғы жазба жойылмайды, оған қарсы (қайтару) жазбасы қосылады. Жеткізушіге/шартқа байланысты емес тікелей шығыстар мен кірістер «Шығыстарды енгізу» / «Қосымша кірістер» бөлімдерінен қосылады.",
+      "summary": {
+        "income": "Кіріс",
+        "expense": "Шығыс",
+        "net": "Таза",
+        "count": "{count, plural, one {# операция} other {# операция}}",
+        "periodAll": "Барлық мерзім",
+        "periodFromBeginning": "басынан",
+        "periodUntilToday": "бүгінге дейін",
+        "periodRange": "{from} – {to}"
+      },
+      "quickRange": {
+        "currentMonth": "Осы ай",
+        "previousMonth": "Өткен ай",
+        "currentYear": "Осы жыл",
+        "all": "Барлығы"
+      },
+      "filters": {
+        "startDate": "Басы",
+        "endDate": "Соңы",
+        "search": "Іздеу",
+        "searchPlaceholder": "Санат немесе ескертпе бойынша…",
+        "kindAria": "Транзакция түрі",
+        "category": "Санат",
+        "kind": {
+          "all": "Барлығы",
+          "income": "Кіріс",
+          "expense": "Шығыс"
+        }
+      },
+      "table": {
+        "title": "Операциялар",
+        "clearCategory": "Санат сүзгісін тазалау ({count})",
+        "count": "{count, plural, one {# жазба} other {# жазба}}",
+        "emptyTitle": "Бұл аралықта транзакция жоқ",
+        "emptyText": "Күн аралығын кеңейтіңіз немесе іздеуді тазалаңыз.",
+        "openDocument": "Байланысты құжатты көру",
+        "columns": {
+          "date": "Күні",
+          "kind": "Түрі",
+          "category": "Санат",
+          "note": "Ескертпе",
+          "amount": "Сома (₼)",
+          "creator": "Құрушы"
+        },
+        "monthMeta": "{count, plural, one {# операция} other {# операция}} · Кіріс {income} · Шығыс {expense}",
+        "monthNet": "Таза {amount}"
+      },
+      "direction": {
+        "Income": "Кіріс",
+        "Expense": "Шығыс"
+      },
+      "method": {
+        "Cash": "Қолма-қол",
+        "BankTransfer": "Банк аударымы",
+        "Card": "Карта"
+      },
+      "paymentStatus": {
+        "Pending": "Күтілуде",
+        "Completed": "Аяқталды"
+      },
+      "purchaseStatus": {
+        "0": "Дайындалуда",
+        "1": "Қабылданды",
+        "2": "Болдырылмады"
+      },
+      "purchaseStatusUnknown": "Белгісіз",
+      "modal": {
+        "titlePurchase": "Сатып алу құжаты",
+        "titleVendorPayment": "Жеткізуші төлемі",
+        "titleResidentPayment": "Тұрғын төлемі",
+        "titleTransaction": "Транзакция құжаты",
+        "transactionHeading": "Транзакция ақпараты",
+        "date": "Күні",
+        "kind": "Түрі",
+        "category": "Санат",
+        "amount": "Сома",
+        "description": "Түсініктеме",
+        "loading": "Байланысты құжат жүктелуде…",
+        "purchaseHeading": "Сатып алу құжаты {number}",
+        "preparingPdf": "PDF дайындалуда…",
+        "downloadPdf": "PDF жүктеу",
+        "purchaseDetails": "Сатып алу мәліметтері",
+        "vendor": "Жеткізуші",
+        "vendorFallback": "Жеткізуші",
+        "status": "Мәртебе",
+        "total": "Жиынтық",
+        "note": "Ескертпе",
+        "purchaseColumns": {
+          "nomenclature": "Номенклатура",
+          "quantity": "Саны",
+          "unitPrice": "Бірлік бағасы",
+          "amount": "Сома"
+        },
+        "nomenclatureFallback": "Номенклатура",
+        "paymentHeading": "Төлем ақпараты",
+        "openingReceipt": "Түбіртек ашылуда…",
+        "viewReceipt": "Түбіртекті көру",
+        "receiptNumber": "Түбіртек №",
+        "payer": "Төлеуші",
+        "property": "Байланысты мүлік",
+        "generalPayment": "Жалпы төлем",
+        "paymentDate": "Күні",
+        "paymentMethod": "Төлем әдісі",
+        "allocationColumns": {
+          "property": "Мүлік",
+          "period": "Кезең",
+          "charge": "Есептеу",
+          "paid": "Төленген"
+        },
+        "monthlyFee": "Айлық төлем"
+      }
+    },
+    "vendors": {
+      "title": "Жеткізушілер",
+      "lead": "Шарт жасасқан тауар және қызмет жеткізушілері және олардың алдындағы қарызымыз. Шарт бойынша қызмет қарыздары автоматты түрде, тауар қарыздары болса ілеспе құжат бойынша жасалады.",
+      "badge": "Жабдықтау",
+      "segments": {
+        "label": "Бөлім",
+        "vendors": "Жеткізушілер",
+        "debts": "Қарыздар"
+      },
+      "type": {
+        "LegalEntity": "Заңды тұлға",
+        "Individual": "Жеке тұлға",
+        "SoleProprietor": "Жеке кәсіпкер"
+      },
+      "list": {
+        "searchPlaceholder": "Іздеу (аты, БСН, басшы, e-mail…)",
+        "newVendor": "+ Жаңа жеткізуші",
+        "registry": "Жеткізушілер тізілімі",
+        "count": "{count} жазба",
+        "columns": {
+          "vendor": "Жеткізуші",
+          "contact": "Байланыс",
+          "voen": "БСН",
+          "status": "Мәртебе"
+        },
+        "noResults": "Нәтиже табылмады.",
+        "active": "Белсенді",
+        "suspended": "Тоқтатылған",
+        "edit": "Өңдеу",
+        "suspend": "Тоқтату",
+        "activate": "Іске қосу",
+        "delete": "Жою",
+        "confirmDelete": "{name} жойылсын ба? Бұл әрекетті кері қайтару мүмкін емес."
+      },
+      "debts": {
+        "eyebrow": "ЖЕТКІЗУШІЛЕР · ҚАРЖЫ",
+        "title": "Жеткізуші қарыздары",
+        "lead": "Ашық қызмет төлемдері, мерзімі өткендер және жеткізушілерге жасалған төлемдер.",
+        "summaryAria": "Жеткізуші қарыздарының қорытындысы",
+        "openLabel": "Ашық қарыз",
+        "paidLabel": "Төленген",
+        "filterAria": "Жеткізуші қарыздарын іздеу және сүзгілер",
+        "filterTitle": "Қарыз тізімі",
+        "visibleCount": "{count} есептеу көрсетілуде",
+        "searchPlaceholder": "Жеткізуші, қызмет немесе кезең бойынша іздеу",
+        "scopeAria": "Қарыз ауқымы",
+        "scopeOpen": "Ашық қарыздар",
+        "scopeAll": "Барлығы",
+        "emptyOpenTitle": "Ашық қарыз жоқ",
+        "emptyOpenText": "Барлық қарыздар төленген немесе болдырылмаған.",
+        "emptyNoneTitle": "Сәйкес қарыз табылмады",
+        "emptyNoneText": "Іздеуді өзгертіңіз немесе басқа сүзгіні таңдаңыз.",
+        "loadingList": "Қарыздар жүктелуде",
+        "groupAria": "{name} қарыздары",
+        "chargesCount": "{count, plural, one {# есептеу} other {# есептеу}}",
+        "totalRemaining": "Жалпы қалдық",
+        "note": "Қызмет қарыздары (техникалық тексеру, сақтандыру және т.б.) әр айдың 1-інде автоматты түрде жасалады. Төлемдер транзакциялар журналында шығыс ретінде көрсетіледі.",
+        "pay": "Төлеу",
+        "allocations": "Бөлу",
+        "confirmCancel": "«{description}» қарызы болдырылмасын ба?",
+        "vendorFallback": "Жеткізуші",
+        "allocation": {
+          "title": "Төлемді бөлу",
+          "chargeInfo": "Есептеу ақпараты",
+          "vendor": "Жеткізуші",
+          "serviceAndPeriod": "Қызмет және кезең",
+          "chargeAmount": "Есептеу сомасы",
+          "outstanding": "Қалдық қарыз",
+          "payments": "Төлемдер",
+          "loadingPayments": "Төлем деректері жүктелуде…",
+          "noPayments": "Бұл қарызға әзірге төлем қолданылмаған.",
+          "paymentDate": "Төлем күні",
+          "amount": "Сома",
+          "source": "Көзі",
+          "executedBy": "Орындаған",
+          "fromAdvance": "Аванстан",
+          "direct": "Тікелей төлем"
+        }
+      },
+      "form": {
+        "editTitle": "Жеткізушіні өңдеу",
+        "createTitle": "Жаңа жеткізуші",
+        "name": "Атауы",
+        "type": "Түрі",
+        "voen": "БСН",
+        "director": "Басшы / өкіл",
+        "phone": "Телефон",
+        "email": "E-mail",
+        "address": "Мекенжай",
+        "note": "Ескертпе",
+        "save": "Сақтау",
+        "create": "Құру"
+      },
+      "detail": {
+        "title": "Жеткізуші",
+        "lead": "Жеткізушінің байланыс деректері, қарыздары және төлем тарихы.",
+        "notFound": "Жеткізуші табылмады.",
+        "back": "← Жеткізушілерге оралу",
+        "voen": "БСН: {value}",
+        "executedBy": "Әрекетті орындады",
+        "pay": "Төлем жасау",
+        "active": "Белсенді",
+        "suspended": "Тоқтатылған",
+        "openDebt": "Ашық қарыз",
+        "overdue": "Мерзімі өткен",
+        "lastPayment": "Соңғы төлем",
+        "debtsTitle": "Қарыздар",
+        "noDebts": "Әзірге ешбір қарыз қалыптаспаған.",
+        "columns": {
+          "description": "Сипаттама",
+          "period": "Кезең",
+          "amount": "Сома (₼)",
+          "paid": "Төленді (₼)",
+          "outstanding": "Қалдық (₼)",
+          "status": "Мәртебе"
+        },
+        "overdueNote": "Соңғы мерзім {date} — мерзімі өтті",
+        "payRow": "Төлеу",
+        "cancel": "Болдырмау",
+        "confirmCancel": "«{description}» қарызы болдырылмасын ба?"
+      },
+      "payModal": {
+        "title": "Жеткізушіге төлем",
+        "remaining": "қалдық қарыз",
+        "totalOpen": "Жалпы ашық қарыз",
+        "autoApply": "— төлем ашық қарыздарға ең ескісінен автоматты түрде қолданылады.",
+        "amountLabel": "Сома (₼)",
+        "positiveAmount": "Төлем сомасы оң болуы керек.",
+        "submit": "Төлеу",
+        "submitting": "Төленуде…"
+      }
+    }
+  }
+}

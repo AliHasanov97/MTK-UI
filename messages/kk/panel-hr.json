@@ -1,0 +1,616 @@
+{
+  "panel": {
+    "hr": {
+      "common": {
+        "loading": "Жүктелуде…",
+        "confirmDeleteTitle": "Жоюды растаңыз",
+        "selectEmployee": "Қызметкерді таңдаңыз…",
+        "selectJob": "Лауазымды таңдаңыз…",
+        "selectInstitution": "Оқу орнын таңдаңыз…"
+      },
+      "enums": {
+        "months": {
+          "1": "Қаңтар",
+          "2": "Ақпан",
+          "3": "Наурыз",
+          "4": "Сәуір",
+          "5": "Мамыр",
+          "6": "Маусым",
+          "7": "Шілде",
+          "8": "Тамыз",
+          "9": "Қыркүйек",
+          "10": "Қазан",
+          "11": "Қараша",
+          "12": "Желтоқсан"
+        },
+        "gender": {
+          "1": "Ер",
+          "2": "Әйел"
+        },
+        "text": {
+          "Male": "Ер",
+          "Female": "Әйел",
+          "FullTime": "Толық ставка",
+          "HalfTime": "Жарты ставка"
+        },
+        "maritalStatuses": {
+          "0": "Тұрмыста емес",
+          "1": "Тұрмыста"
+        },
+        "militaryServices": {
+          "1": "Әскери қызмет өтпеген",
+          "2": "Әскери қызмет өткен",
+          "3": "Әскери қызметтен босатылған"
+        },
+        "educationLevels": {
+          "0": "Жоқ",
+          "1": "Жоғары (бакалавр)",
+          "2": "Жоғары (магистр)",
+          "3": "Жоғары (докторантура)",
+          "4": "Жалпы орта",
+          "5": "Толық орта",
+          "6": "Бастауыш кәсіптік",
+          "7": "Орта кәсіптік",
+          "8": "Орта кәсіптік (жалпы орта негізінде)",
+          "9": "Орта кәсіптік (толық орта негізінде)",
+          "10": "Жоғары (аяқталмаған, 1993 жылға дейін)",
+          "11": "Жоғары (толық, 1997 жылға дейін)"
+        },
+        "employmentTypes": {
+          "1": "Толық ставка",
+          "2": "Жарты ставка"
+        },
+        "employeeStatuses": {
+          "1": "Белсенді",
+          "2": "Белсенді емес"
+        },
+        "workingDays": {
+          "1": "5 күндік жұмыс аптасы",
+          "2": "6 күндік жұмыс аптасы"
+        },
+        "disciplinaryTypes": {
+          "1": "Ескерту",
+          "2": "Сөгіс",
+          "3": "Қатаң сөгіс"
+        },
+        "paymentMethods": {
+          "Cash": "Қолма-қол",
+          "BankTransfer": "Банк аударымы",
+          "Card": "Карта"
+        },
+        "payrollStatus": {
+          "1": "Жоба",
+          "2": "Есептелді",
+          "3": "Бекітілді",
+          "4": "Төленді"
+        },
+        "salaryPaymentStatus": {
+          "1": "Жоба",
+          "2": "Төленді"
+        },
+        "vacationPayStatus": {
+          "1": "Күтілуде",
+          "2": "Төленді"
+        },
+        "applicationStatus": {
+          "PendingApproval": "Күтуде",
+          "ConvertedToOrder": "Бұйрыққа айналды"
+        }
+      },
+      "forms": {
+        "selectPlaceholder": "Таңдаңыз…",
+        "fieldRequired": "«{field}» өрісі толтырылуы керек.",
+        "applicationKinds": {
+          "JobApplication": "Бос орынға өтінім",
+          "ChangeOfPosition": "Лауазымды ауыстыру",
+          "VacationCompensation": "Демалыс өтемақысы",
+          "UnpaidLeave": "Ақысыз демалыс",
+          "Vacation": "Еңбек демалысы",
+          "EducationLeave": "Оқу демалысы",
+          "EmploymentStatusChange": "Жұмыс режимін өзгерту",
+          "VacationReturn": "Демалыстан шақыртып алу"
+        },
+        "orderKinds": {
+          "Employment": "Жұмысқа қабылдау",
+          "ChangeOfPosition": "Лауазымды ауыстыру",
+          "UnexcusedAbsence": "Дәлелсіз себепсіз жұмыста болмау",
+          "Warning": "Ескерту / сөгіс",
+          "VacationCompensation": "Демалыс өтемақысы",
+          "UnpaidLeave": "Ақысыз демалыс",
+          "Vacation": "Еңбек демалысы",
+          "EducationLeave": "Оқу демалысы",
+          "Reprimand": "Сөгіс",
+          "SevereReprimand": "Қатаң сөгіс",
+          "Bonus": "Сыйақы",
+          "WorkOnNonWorkday": "Демалыс / мереке күніндегі жұмыс",
+          "EmploymentStatusChange": "Жұмыс режимін өзгерту",
+          "VacationReturn": "Демалыстан шақыртып алу"
+        },
+        "labels": {
+          "surname": "Тегі",
+          "name": "Аты",
+          "fathersName": "Әкесінің аты",
+          "gender": "Жынысы",
+          "telephone": "Телефон",
+          "homePhone": "Үй телефоны",
+          "address": "Мекенжай",
+          "job": "Лауазым",
+          "jobStartDate": "Жұмысқа кіріскен күні",
+          "employee": "Қызметкер",
+          "newJob": "Жаңа лауазым",
+          "changeDate": "Өзгеріс күні",
+          "compensationDays": "Өтелетін күн саны",
+          "notes": "Ескертпе",
+          "startDate": "Басталу күні",
+          "endDate": "Аяқталу күні",
+          "daysCount": "Күн саны",
+          "reason": "Себебі",
+          "newEmploymentType": "Жаңа жұмыс режимі",
+          "orderSupervisor": "Бұйрықтың орындалуын бақылаушы",
+          "returnDate": "Жұмысқа қайту күні",
+          "bonusAmount": "Сыйақы сомасы (₼)",
+          "salaryMonth": "Жалақы айы",
+          "salaryYear": "Жалақы жылы",
+          "absenceDate": "Жұмыста болмаған күні",
+          "type": "Түрі",
+          "date": "Күні"
+        },
+        "hints": {
+          "vacationEnd": "Аяқталу күнін немесе күн санын ғана толтырыңыз. Мереке күндері автоматты түрде шегеріледі.",
+          "workOnNonWorkdayEnd": "Бос қалдырсаңыз, тек басталу күні есепке алынады."
+        }
+      },
+      "documents": {
+        "createApplication": {
+          "title": "Жаңа өтінім",
+          "kind": "Өтінім түрі",
+          "pastDateWarning": "⚠️ Өткен күн таңдалды. PayrollRun finalized болмағанына көз жеткізіңіз."
+        },
+        "createOrder": {
+          "title": "Жаңа бұйрық",
+          "kind": "Бұйрық түрі",
+          "lead": "Мұнда тек өтінімсіз берілетін бұйрықтар жасалады. Жұмысқа қабылдау, демалыс, лауазым және жұмыс режимін өзгерту бұйрықтары тиісті өтінім бекітілгенде автоматты түрде жасалады.",
+          "payrollFinalized": "⚠️ {year}/{month} айы үшін PayrollRun әлдеқашан finalized (мәртебе: {status}). Сыйақы қосу мүмкін емес!"
+        },
+        "detail": {
+          "application": "Өтінім",
+          "order": "Бұйрық",
+          "title": "{kind} · {type}",
+          "titleWithNumber": "{kind} №{number} · {type}",
+          "back": "← Артқа",
+          "noData": "Қосымша деректер жоқ.",
+          "relatedDocument": "Байланысты құжат",
+          "related": {
+            "orderNumber": "Бұйрық №{number}",
+            "applicationNumber": "Өтінім №{number}",
+            "application": "Байланысты өтінім"
+          },
+          "convertedNotice": "Өтінім бұйрыққа айналдырылды.",
+          "deleteConfirm": "{what} №{number} жойылсын ба?",
+          "deleteConfirmNoNumber": "{what} жойылсын ба?",
+          "deleting": "Жойылуда…",
+          "delete": "Жою",
+          "preparing": "Дайындалуда…",
+          "converting": "Айналдырылуда…",
+          "convert": "Бұйрыққа айналдыру",
+          "downloadPdf": "Құжатты жүктеу (PDF)",
+          "candidate": "Үміткер",
+          "percentValue": "{value}%",
+          "daysCount": "{count, plural, one {# күн} other {# күн}}",
+          "laborCase": {
+            "withArticle": "Еңбек кодексі, {article}-бап · {clause}-тармақ",
+            "withoutArticle": "Еңбек кодексі · {clause}-тармақ"
+          },
+          "fields": {
+            "employee": "Қызметкер",
+            "currentJob": "Ағымдағы лауазым",
+            "newJob": "Жаңа лауазым",
+            "job": "Лауазым",
+            "jobApplication": "Бос орынға өтінім",
+            "laborCodeCase": "Шарттың негізі",
+            "orderExecutionSupervisor": "Бұйрықтың орындалуын бақылаушы",
+            "startDate": "Басталу күні",
+            "endDate": "Аяқталу күні",
+            "setDate": "Күні",
+            "returnDate": "Жұмысқа қайту күні",
+            "returnToWorkDate": "Жұмысқа шығу күні",
+            "unusedDaysReturned": "Балансқа қайтарылған күн",
+            "requestedDays": "Күн саны",
+            "totalRequestedDays": "Күн саны",
+            "vacationDays": "Демалыс күндері",
+            "compensatedDays": "Өтемақы күндері",
+            "workYearStart": "Жұмыс жылының басы",
+            "workYearEnd": "Жұмыс жылының соңы",
+            "notes": "Ескертпе",
+            "reason": "Себебі",
+            "currentEmploymentType": "Ағымдағы жұмыс режимі",
+            "newEmploymentType": "Жаңа жұмыс режимі",
+            "bonusQuantity": "Сыйақы сомасы",
+            "salaryMonth": "Жалақы айы",
+            "salaryYear": "Жалақы жылы",
+            "district": "Аудан / сот",
+            "judgementNo": "Шешім №",
+            "judgementDate": "Шешім күні",
+            "percentageSalary": "Ұсталым пайызы",
+            "stateFee": "Мемлекеттік баж",
+            "creditor": "Алушы (кредитор)",
+            "debt": "Қарыз",
+            "totalPaid": "Төленген сома",
+            "remainingDebt": "Қалған қарыз",
+            "disciplinaryType": "Тәртіптік жаза түрі",
+            "name": "Аты",
+            "surname": "Тегі",
+            "fathersName": "Әкесінің аты",
+            "gender": "Жынысы",
+            "telephone": "Телефон",
+            "homeTelephoneNumber": "Үй телефоны",
+            "address": "Мекенжай",
+            "createdBy": "Құрушы",
+            "createdAt": "Құрылған күні",
+            "updatedAt": "Соңғы өзгеріс"
+          }
+        },
+        "signed": {
+          "title": "Қол қойылған құжат",
+          "note": "Құжатты PDF ретінде жүктеп, басып шығарып, қол қойыңыз да, сканерленген көшірмесін осында қосыңыз.",
+          "upload": "+ Қол қойылған құжатты жүктеу",
+          "uploading": "Жүктелуде…",
+          "empty": "Әзірге қол қойылған құжат жүктелмеген.",
+          "view": "Көру",
+          "download": "Жүктеу",
+          "delete": "Жою",
+          "deleteConfirm": "«{name}» жойылсын ба?",
+          "popupBlocked": "Браузер жаңа қойындыны ашуға жол бермеді. Pop-up рұқсатын беріңіз немесе «Жүктеу» түймесін қолданыңыз.",
+          "tooLarge": "Файл өлшемі 20 MB-тан аспауы керек."
+        },
+        "convertJobApplication": {
+          "title": "{name} — жұмысқа қабылдау бұйрығы",
+          "contractStart": "Шарттың басталуы",
+          "contractEnd": "Шарттың аяқталуы",
+          "basis": "Мерзімді шарттың негізі",
+          "basisHint": "Әзірбайжан Республикасы Еңбек кодексінің тиісті бабы мен тармағы таңдалуы керек.",
+          "caseRequired": "Мерзімді шарттың негізі таңдалуы керек.",
+          "submit": "Бұйрыққа айналдыру"
+        },
+        "laborCase": {
+          "placeholder": "Бап пен тармақты таңдаңыз…",
+          "searchPlaceholder": "Тармақ бойынша іздеу…",
+          "noResults": "Нәтиже табылмады",
+          "article": "{code}-бап",
+          "shortArticle": "б. {code}"
+        }
+      },
+      "employees": {
+        "experience": "{years, plural, one {# жыл} other {# жыл}}, {months, plural, one {# ай} other {# ай}}, {days, plural, one {# күн} other {# күн}}",
+        "list": {
+          "title": "Қызметкерлер",
+          "lead": "Қызметкерлер тізімі, лауазым және жалақы деректері.",
+          "searchPlaceholder": "Аты, тегі немесе әкесінің аты бойынша іздеу…",
+          "clearFilters": "Сүзгілерді тазалау",
+          "clearFiltersCount": "Сүзгілерді тазалау ({count})",
+          "add": "+ Жаңа қызметкер",
+          "filtersAria": "Сүзгілер",
+          "sortAria": "Сұрыптау",
+          "columns": {
+            "no": "№",
+            "employee": "Қызметкер",
+            "job": "Лауазым",
+            "fin": "ЖСН",
+            "phone": "Телефон",
+            "employmentType": "Жұмыс режимі",
+            "startWork": "Жұмысқа кіріскен",
+            "status": "Мәртебе"
+          },
+          "sort": {
+            "registerAsc": "Табель № ↑",
+            "registerDesc": "Табель № ↓",
+            "surnameAsc": "Тегі A→Z",
+            "surnameDesc": "Тегі Z→A",
+            "newest": "Ең жаңа жұмысқа қабылдау",
+            "oldest": "Ең ескі жұмысқа қабылдау"
+          },
+          "emptyNotFoundTitle": "Нәтиже табылмады",
+          "emptyFilterHint": "Іздеуді немесе сүзгілерді өзгертіңіз.",
+          "emptyTitle": "Әзірге қызметкер жоқ",
+          "emptyHint": "Алғашқы қызметкерді қосу үшін «+ Жаңа қызметкер» түймесін қолданыңыз.",
+          "open": "Ашу",
+          "deleteConfirm": "{name} жойылсын ба?",
+          "tenureYears": "{count} жыл",
+          "tenureMonths": "{count} ай",
+          "tenureLessThanMonth": "1 айдан аз",
+          "loadFailedTitle": "Деректер алынбады",
+          "createTitle": "Жаңа қызметкер",
+          "jobRequired": "Лауазым таңдалуы керек."
+        },
+        "detail": {
+          "title": "Қызметкер карточкасы",
+          "lead": "Жеке деректер, жұмыс кестесі, бұрынғы жұмыс орындары және білімі.",
+          "back": "← Қызметкерлерге оралу",
+          "errorTitle": "Қызметкер алынбады",
+          "jobNotAssigned": "Лауазым тағайындалмаған",
+          "registerNumber": "Табель №{number}",
+          "startedAt": "Жұмысқа кіріскен",
+          "inThisOrganization": "Осы ұйымда",
+          "employmentType": "Жұмыс режимі",
+          "tabs": {
+            "info": "Деректер",
+            "schedule": "Жұмыс кестесі",
+            "work": "Жұмыс тарихы",
+            "education": "Білім",
+            "vacation": "Демалыс балансы",
+            "documents": "Өтінімдер мен бұйрықтар",
+            "payments": "Жалақы төлемдері"
+          }
+        },
+        "fields": {
+          "surname": "Тегі",
+          "name": "Аты",
+          "fathersName": "Әкесінің аты",
+          "gender": "Жынысы",
+          "birthDate": "Туған күні",
+          "nationality": "Ұлты",
+          "finCode": "ЖСН код",
+          "idCardNumber": "Жеке куәлік нөмірі",
+          "socialSecurityNumber": "Әлеуметтік сақтандыру нөмірі (SSN)",
+          "maritalStatus": "Отбасылық жағдайы",
+          "numberOfChildren": "Балалар саны",
+          "childrenUnder14Count": "14 жасқа дейінгі балалар саны",
+          "militaryService": "Әскери қызмет",
+          "education": "Білімі",
+          "veteran": "Ардагер",
+          "disability": "Мүгедектік",
+          "karabakhWorker": "Қарабақ және азат етілген аумақтарда жұмыс істейді",
+          "singleParent": "Жалғыз ата-ана",
+          "disabledChild": "Мүгедек баласы бар",
+          "phoneNumber": "Ұялы телефон",
+          "homePhoneNumber": "Үй телефоны",
+          "email": "E-mail",
+          "registeredAddress": "Тіркелген мекенжайы",
+          "currentAddress": "Нақты мекенжайы",
+          "job": "Лауазым",
+          "startWorkDate": "Жұмысқа кіріскен күні",
+          "employmentType": "Жұмыс режимі",
+          "workingDays": "Жұмыс аптасы",
+          "vacationDays": "Жылдық негізгі демалыс (күн)",
+          "status": "Мәртебе",
+          "contractNumber": "Еңбек шартының нөмірі",
+          "baseSalary": "Негізгі жалақы (₼)",
+          "salaryBank": "Жалақы банкі",
+          "bankAccount": "Банк шоты"
+        },
+        "sections": {
+          "personal": "Жеке деректер",
+          "family": "Отбасы және әлеуметтік жағдайы",
+          "contact": "Байланыс",
+          "work": "Жұмыс деректері",
+          "bank": "Шарт және банк",
+          "jobChangeNote": "Лауазымды ауыстыру тиісті өтінім және бұйрық арқылы жүргізіледі."
+        },
+        "info": {
+          "gender": "Жынысы",
+          "birthDate": "Туған күні",
+          "nationality": "Ұлты",
+          "finCode": "ЖСН код",
+          "idCardNumber": "Жеке куәлік",
+          "ssn": "SSN",
+          "maritalStatus": "Отбасылық жағдайы",
+          "numberOfChildren": "Балалар саны",
+          "childrenUnder14Count": "14 жасқа дейінгі балалар",
+          "militaryService": "Әскери қызмет",
+          "education": "Білімі",
+          "veteran": "Ардагер",
+          "disability": "Мүгедектік",
+          "karabakhWorker": "Қарабақ және азат етілген аумақтарда",
+          "singleParent": "Жалғыз ата-ана",
+          "disabledChild": "Мүгедек баласы бар",
+          "phoneNumber": "Ұялы телефон",
+          "homePhoneNumber": "Үй телефоны",
+          "email": "E-mail",
+          "registeredAddress": "Тіркелген мекенжайы",
+          "currentAddress": "Нақты мекенжайы",
+          "job": "Лауазым",
+          "employmentType": "Жұмыс режимі",
+          "workingDays": "Жұмыс аптасы",
+          "annualVacation": "Жылдық негізгі демалыс",
+          "totalExperience": "Жалпы еңбек өтілі",
+          "organizationExperience": "Осы ұйымдағы өтіл",
+          "contractNumber": "Еңбек шарты №",
+          "baseSalary": "Негізгі жалақы",
+          "salaryBank": "Жалақы банкі",
+          "bankAccount": "Банк шоты",
+          "createdBy": "Тіркеген",
+          "daysCount": "{count, plural, one {# күн} other {# күн}}"
+        },
+        "schedule": {
+          "title": "Апталық жұмыс кестесі",
+          "note": "Әр күн үшін жұмыс уақытын белгілеңіз, демалыс күндерін өшіріңіз. Жаңа кесте сақталған күннен күшіне енеді, табель қызметкердің кестесіне сәйкес есептеледі",
+          "currentScheduleFrom": " (ағымдағы кесте {date} бастап).",
+          "presetsLabel": "Дайын үлгі",
+          "presets": {
+            "fiveDays": "5 күндік · 8 сағат",
+            "sixDays": "6 күндік · 8 сағат",
+            "partTime": "Жарты ставка · 4 сағат"
+          },
+          "days": {
+            "monday": "Дүйсенбі",
+            "tuesday": "Сейсенбі",
+            "wednesday": "Сәрсенбі",
+            "thursday": "Бейсенбі",
+            "friday": "Жұма",
+            "saturday": "Сенбі",
+            "sunday": "Жексенбі"
+          },
+          "workDay": "Жұмыс күні",
+          "restDay": "Демалыс",
+          "dayHoursAria": "{day} жұмыс уақыты",
+          "hoursUnit": "сағат",
+          "workDaysStat": "Жұмыс күні",
+          "weeklyHoursStat": "Апталық сағат",
+          "saved": "Кесте сақталды ✓",
+          "save": "Кестені сақтау"
+        },
+        "vacation": {
+          "title": "Демалыс балансы",
+          "recalculate": "Қайта есептеу",
+          "recalculating": "Есептелуде…",
+          "recalculated": "✓ Баланс қайта есептелді",
+          "emptyTitle": "Демалыс балансы жоқ",
+          "emptyText": "Қызметкер үшін әзірге демалыс балансы жасалмаған.",
+          "summaryTitle": "Барлық жылдар бойынша жиынтық",
+          "workYears": "{count} жұмыс жылы",
+          "totals": {
+            "entitled": "Жалпы құқық",
+            "used": "Пайдаланылды",
+            "compensated": "Өтемақы",
+            "remaining": "Қалдық"
+          },
+          "byYears": "Жұмыс жылдары бойынша ({count} жыл)",
+          "columns": {
+            "workYear": "Жұмыс жылы",
+            "base": "Негізгі",
+            "experience": "Өтіл",
+            "karabakh": "Қарабақ",
+            "child": "Бала",
+            "disabled": "Мүгедек",
+            "yearTotal": "Жыл бойынша жиынтық",
+            "used": "Пайдаланылды",
+            "comp": "Өтем.",
+            "remaining": "Қалдық"
+          },
+          "note": "Қызметкердің демалыс балансы жұмысқа кіріскен күннің жылдығына негізделіп есептеледі. Пайдаланылмаған күндер келесі жылға ауысады. Жасыл нүкте ағымдағы жұмыс жылын көрсетеді."
+        },
+        "workHistory": {
+          "title": "Бұрынғы жұмыс орындары",
+          "add": "+ Жұмыс орнын қосу",
+          "note": "Қызметкердің осы ұйымға дейінгі жұмыс орындары. Мұнда енгізілген мерзімдер жалпы еңбек өтілін есептеуге қосылады.",
+          "emptyTitle": "Бұрынғы жұмыс орны тіркелмеген",
+          "emptyText": "Өтіл дұрыс есептелуі үшін қызметкердің бұрынғы жұмыс орындарын қосыңыз.",
+          "ongoing": "жалғасуда",
+          "deleteConfirm": "{name} жазбасы жойылсын ба?",
+          "modalTitle": "Бұрынғы жұмыс орны",
+          "company": "Ұйым",
+          "position": "Лауазым",
+          "startDate": "Басталу күні",
+          "endDate": "Аяқталу күні",
+          "notes": "Ескертпе"
+        },
+        "education": {
+          "title": "Білімі",
+          "add": "+ Білім қосу",
+          "note": "Қызметкер бітірген немесе жалғастырып жатқан оқу орындары, диплом деректері.",
+          "emptyTitle": "Білім жазбасы жоқ",
+          "emptyText": "Қызметкердің оқу орнын және диплом деректерін қосыңыз.",
+          "ongoing": "жалғасуда",
+          "fallback": "Білім",
+          "deleteConfirm": "{name} жазбасы жойылсын ба?",
+          "diploma": "Диплом:",
+          "registerNumber": "Тіркеу №:",
+          "modalTitle": "Білім деректері",
+          "institution": "Оқу орны",
+          "level": "Білім деңгейі",
+          "faculty": "Факультет",
+          "specialty": "Мамандық",
+          "startDate": "Басы",
+          "endDate": "Соңы",
+          "diplomaNumber": "Диплом сериясы мен нөмірі",
+          "registerNumberLabel": "Тіркеу нөмірі",
+          "institutionRequired": "Оқу орны таңдалуы керек."
+        },
+        "documents": {
+          "applications": "Өтінімдер",
+          "addApplication": "+ Жаңа өтінім",
+          "noApplicationsTitle": "Өтінім жоқ",
+          "noApplicationsText": "Бұл қызметкерге қатысты өтінім әзірге жасалмаған.",
+          "orders": "Бұйрықтар",
+          "addOrder": "+ Жаңа бұйрық",
+          "noOrdersTitle": "Бұйрық жоқ",
+          "noOrdersText": "Бұл қызметкерге қатысты бұйрық әзірге жасалмаған.",
+          "columns": {
+            "no": "№",
+            "kind": "Түрі",
+            "date": "Күні",
+            "status": "Мәртебе"
+          },
+          "pending": "Күтуде",
+          "converted": "Бұйрыққа айналды",
+          "convertedWithOrder": "Бұйрыққа айналды · №{number} →",
+          "openOrder": "Байланысты бұйрықты ашу"
+        },
+        "payments": {
+          "title": "Жалақы төлемдері",
+          "note": "{name} үшін барлық жалақы төлемдері: автоматты payroll, қолмен төлемдер және демалыс ақысы.",
+          "payslipTab": "Жалақы төлемдері (Payslip)",
+          "vacationTab": "Демалыс төлемдері",
+          "payslips": {
+            "emptyTitle": "Payslip жоқ",
+            "emptyText": "Бұл қызметкер үшін әзірге жалақы есептелмеген.",
+            "columns": {
+              "period": "Кезең",
+              "baseSalary": "Негізгі жалақы",
+              "bonus": "Бонус",
+              "adjustment": "Түзету",
+              "gross": "Gross",
+              "net": "Таза",
+              "employerCost": "Жұмыс беруші шығысы",
+              "status": "Мәртебе",
+              "actions": "Әрекеттер"
+            },
+            "paid": "Төленді",
+            "pay": "Төлеу",
+            "payTitle": "Жалақыны төлеу",
+            "baseSalaryLabel": "Негізгі жалақы:",
+            "bonusLabel": "Бонус:",
+            "adjustmentLabel": "Түзету:",
+            "grossLabel": "Gross:",
+            "netLabel": "Таза:",
+            "employerCostLabel": "Жұмыс беруші шығысы:",
+            "paymentMethod": "Төлем әдісі",
+            "paying": "Төленуде…",
+            "paySubmit": "Төлем жасау"
+          },
+          "vacationPays": {
+            "emptyTitle": "Демалыс төлемі жоқ",
+            "emptyText": "Қызметкерге әзірге демалыс бұйрығы берілмеген немесе демалыс төлемі жасалмаған.",
+            "columns": {
+              "vacationPeriod": "Демалыс кезеңі",
+              "days": "Күндер",
+              "avgMonthly": "Орташа айлық",
+              "avgDaily": "Орташа күндік",
+              "amount": "Сома",
+              "dueDate": "Соңғы төлем",
+              "status": "Мәртебе",
+              "actions": "Әрекеттер"
+            },
+            "overdue": "(мерзімі өтті)",
+            "pay": "Төлеу",
+            "payTitle": "Демалыс ақысын төлеу",
+            "vacationLabel": "Демалыс:",
+            "daysLabel": "Күндер:",
+            "avgMonthlyLabel": "Орташа айлық жалақы:",
+            "avgDailyLabel": "Орташа күндік:",
+            "dueDateLabel": "Соңғы төлем:",
+            "amountLabel": "Сома:",
+            "paymentMethod": "Төлем әдісі",
+            "paying": "Төленуде…",
+            "paySubmit": "Төлем жасау"
+          },
+          "salaryPayments": {
+            "emptyTitle": "Қолмен төлем жоқ",
+            "emptyText": "Қызметкерге әзірге жеке жалақы төлемі жасалмаған.",
+            "columns": {
+              "date": "Күні",
+              "period": "Кезең (Ай/Жыл)",
+              "baseSalary": "Негізгі жалақы",
+              "bonuses": "Бонустар",
+              "adjustments": "Түзетулер",
+              "total": "Жалпы сома",
+              "paymentMethod": "Төлем әдісі",
+              "status": "Мәртебе"
+            },
+            "monthYear": "{month}/{year}"
+          }
+        }
+      }
+    }
+  }
+}

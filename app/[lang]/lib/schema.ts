@@ -49,7 +49,7 @@ export function organizationSchema(name: string, contact: CompanyContact) {
               contactType: "customer support",
               email: contact.email,
               ...(isPlaceholder(contact.phone) ? {} : { telephone: contact.phone }),
-              availableLanguage: ["az", "ru"],
+              availableLanguage: ["az", "ru", "kk"],
             },
           ],
         }
