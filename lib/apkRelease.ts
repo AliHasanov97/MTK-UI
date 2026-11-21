@@ -48,6 +48,11 @@ export function getApkFile(): ApkFile | null {
 
   if (!stat.isFile() || stat.size <= 0) return null;
 
+  // Versiya parametri faylın dəyişmə vaxtından götürülür: yeni APK deploy
+  // olunanda brauzer köhnə keşlənmiş faylı vermir.
+  const modifiedAt = Number.isNaN(stat.mtimeMs) ? null : new Date(stat.mtimeMs).toISOString();
+  const cacheBuster = Number.isNaN(stat.mtimeMs) ? "" : `?v=${Math.floor(stat.mtimeMs)}`;
+
   let version = process.env.APK_VERSION?.trim() ?? "";
   if (!version) {
     try {
@@ -58,9 +63,9 @@ export function getApkFile(): ApkFile | null {
   }
 
   return {
-    url: APK_STATIC_URL,
+    url: `${APK_STATIC_URL}${cacheBuster}`,
     sizeBytes: stat.size,
-    modifiedAt: Number.isNaN(stat.mtimeMs) ? null : new Date(stat.mtimeMs).toISOString(),
+    modifiedAt,
     version,
   };
 }
