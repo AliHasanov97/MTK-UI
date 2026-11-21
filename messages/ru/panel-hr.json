@@ -1,0 +1,616 @@
+{
+  "panel": {
+    "hr": {
+      "common": {
+        "loading": "Загрузка…",
+        "confirmDeleteTitle": "Подтвердите удаление",
+        "selectEmployee": "Выберите сотрудника…",
+        "selectJob": "Выберите должность…",
+        "selectInstitution": "Выберите учебное заведение…"
+      },
+      "enums": {
+        "months": {
+          "1": "Январь",
+          "2": "Февраль",
+          "3": "Март",
+          "4": "Апрель",
+          "5": "Май",
+          "6": "Июнь",
+          "7": "Июль",
+          "8": "Август",
+          "9": "Сентябрь",
+          "10": "Октябрь",
+          "11": "Ноябрь",
+          "12": "Декабрь"
+        },
+        "gender": {
+          "1": "Мужчина",
+          "2": "Женщина"
+        },
+        "text": {
+          "Male": "Мужчина",
+          "Female": "Женщина",
+          "FullTime": "Полная ставка",
+          "HalfTime": "Полставки"
+        },
+        "maritalStatuses": {
+          "0": "Не в браке",
+          "1": "В браке"
+        },
+        "militaryServices": {
+          "1": "Не служил",
+          "2": "Служил",
+          "3": "Освобождён от военной службы"
+        },
+        "educationLevels": {
+          "0": "Нет",
+          "1": "Высшее (бакалавр)",
+          "2": "Высшее (магистр)",
+          "3": "Высшее (докторантура)",
+          "4": "Общее среднее",
+          "5": "Полное среднее",
+          "6": "Начальное профессиональное",
+          "7": "Среднее специальное",
+          "8": "Среднее специальное (на базе общего среднего)",
+          "9": "Среднее специальное (на базе полного среднего)",
+          "10": "Высшее (незаконченное, до 1993 г.)",
+          "11": "Высшее (полное, до 1997 г.)"
+        },
+        "employmentTypes": {
+          "1": "Полная ставка",
+          "2": "Полставки"
+        },
+        "employeeStatuses": {
+          "1": "Активен",
+          "2": "Неактивен"
+        },
+        "workingDays": {
+          "1": "5-дневная рабочая неделя",
+          "2": "6-дневная рабочая неделя"
+        },
+        "disciplinaryTypes": {
+          "1": "Предупреждение",
+          "2": "Выговор",
+          "3": "Строгий выговор"
+        },
+        "paymentMethods": {
+          "Cash": "Наличные",
+          "BankTransfer": "Банковский перевод",
+          "Card": "Карта"
+        },
+        "payrollStatus": {
+          "1": "Черновик",
+          "2": "Рассчитано",
+          "3": "Утверждено",
+          "4": "Оплачено"
+        },
+        "salaryPaymentStatus": {
+          "1": "Черновик",
+          "2": "Оплачено"
+        },
+        "vacationPayStatus": {
+          "1": "Ожидает",
+          "2": "Оплачено"
+        },
+        "applicationStatus": {
+          "PendingApproval": "На рассмотрении",
+          "ConvertedToOrder": "Переведено в приказ"
+        }
+      },
+      "forms": {
+        "selectPlaceholder": "Выберите…",
+        "fieldRequired": "Поле «{field}» обязательно для заполнения.",
+        "applicationKinds": {
+          "JobApplication": "Отклик на вакансию",
+          "ChangeOfPosition": "Перевод на другую должность",
+          "VacationCompensation": "Компенсация отпуска",
+          "UnpaidLeave": "Отпуск без сохранения зарплаты",
+          "Vacation": "Трудовой отпуск",
+          "EducationLeave": "Учебный отпуск",
+          "EmploymentStatusChange": "Изменение режима работы",
+          "VacationReturn": "Отзыв из отпуска"
+        },
+        "orderKinds": {
+          "Employment": "Приём на работу",
+          "ChangeOfPosition": "Перевод на другую должность",
+          "UnexcusedAbsence": "Отсутствие без уважительной причины",
+          "Warning": "Предупреждение / выговор",
+          "VacationCompensation": "Компенсация отпуска",
+          "UnpaidLeave": "Отпуск без сохранения зарплаты",
+          "Vacation": "Трудовой отпуск",
+          "EducationLeave": "Учебный отпуск",
+          "Reprimand": "Выговор",
+          "SevereReprimand": "Строгий выговор",
+          "Bonus": "Премия",
+          "WorkOnNonWorkday": "Работа в выходной / праздничный день",
+          "EmploymentStatusChange": "Изменение режима работы",
+          "VacationReturn": "Отзыв из отпуска"
+        },
+        "labels": {
+          "surname": "Фамилия",
+          "name": "Имя",
+          "fathersName": "Отчество",
+          "gender": "Пол",
+          "telephone": "Телефон",
+          "homePhone": "Домашний телефон",
+          "address": "Адрес",
+          "job": "Должность",
+          "jobStartDate": "Дата приёма на работу",
+          "employee": "Сотрудник",
+          "newJob": "Новая должность",
+          "changeDate": "Дата изменения",
+          "compensationDays": "Количество дней компенсации",
+          "notes": "Примечание",
+          "startDate": "Дата начала",
+          "endDate": "Дата окончания",
+          "daysCount": "Количество дней",
+          "reason": "Причина",
+          "newEmploymentType": "Новый режим работы",
+          "orderSupervisor": "Контролирующий исполнение приказа",
+          "returnDate": "Дата возвращения к работе",
+          "bonusAmount": "Сумма премии (₼)",
+          "salaryMonth": "Месяц зарплаты",
+          "salaryYear": "Год зарплаты",
+          "absenceDate": "Дата отсутствия",
+          "type": "Тип",
+          "date": "Дата"
+        },
+        "hints": {
+          "vacationEnd": "Заполните только дату окончания или количество дней. Праздничные дни вычитаются автоматически.",
+          "workOnNonWorkdayEnd": "Если оставить пустым, учитывается только первый день."
+        }
+      },
+      "documents": {
+        "createApplication": {
+          "title": "Новое заявление",
+          "kind": "Тип заявления",
+          "pastDateWarning": "⚠️ Выбрана дата в прошлом. Убедитесь, что PayrollRun ещё не финализирован."
+        },
+        "createOrder": {
+          "title": "Новый приказ",
+          "kind": "Тип приказа",
+          "lead": "Здесь создаются только приказы, не требующие заявления. Приказы о приёме на работу, отпуске, переводе и изменении режима работы формируются автоматически после утверждения соответствующего заявления.",
+          "payrollFinalized": "⚠️ PayrollRun за {year}/{month} уже финализирован (статус: {status}). Премию добавить нельзя!"
+        },
+        "detail": {
+          "application": "Заявление",
+          "order": "Приказ",
+          "title": "{kind} · {type}",
+          "titleWithNumber": "{kind} №{number} · {type}",
+          "back": "← Назад",
+          "noData": "Дополнительных данных нет.",
+          "relatedDocument": "Связанный документ",
+          "related": {
+            "orderNumber": "Приказ №{number}",
+            "applicationNumber": "Заявление №{number}",
+            "application": "Связанное заявление"
+          },
+          "convertedNotice": "Заявление переведено в приказ.",
+          "deleteConfirm": "{what} №{number} удалить?",
+          "deleteConfirmNoNumber": "{what} удалить?",
+          "deleting": "Удаление…",
+          "delete": "Удалить",
+          "preparing": "Подготовка…",
+          "converting": "Перевод…",
+          "convert": "Перевести в приказ",
+          "downloadPdf": "Скачать документ (PDF)",
+          "candidate": "Кандидат",
+          "percentValue": "{value}%",
+          "daysCount": "{count, plural, one {# день} few {# дня} many {# дней} other {# дня}}",
+          "laborCase": {
+            "withArticle": "Трудовой кодекс, статья {article} · пункт {clause}",
+            "withoutArticle": "Трудовой кодекс · пункт {clause}"
+          },
+          "fields": {
+            "employee": "Сотрудник",
+            "currentJob": "Текущая должность",
+            "newJob": "Новая должность",
+            "job": "Должность",
+            "jobApplication": "Отклик на вакансию",
+            "laborCodeCase": "Основание договора",
+            "orderExecutionSupervisor": "Контролирующий исполнение приказа",
+            "startDate": "Дата начала",
+            "endDate": "Дата окончания",
+            "setDate": "Дата",
+            "returnDate": "Дата возвращения к работе",
+            "returnToWorkDate": "Дата выхода на работу",
+            "unusedDaysReturned": "Дни, возвращённые в баланс",
+            "requestedDays": "Количество дней",
+            "totalRequestedDays": "Количество дней",
+            "vacationDays": "Дни отпуска",
+            "compensatedDays": "Дни компенсации",
+            "workYearStart": "Начало рабочего года",
+            "workYearEnd": "Конец рабочего года",
+            "notes": "Примечание",
+            "reason": "Причина",
+            "currentEmploymentType": "Текущий режим работы",
+            "newEmploymentType": "Новый режим работы",
+            "bonusQuantity": "Сумма премии",
+            "salaryMonth": "Месяц зарплаты",
+            "salaryYear": "Год зарплаты",
+            "district": "Район / суд",
+            "judgementNo": "Решение №",
+            "judgementDate": "Дата решения",
+            "percentageSalary": "Процент удержания",
+            "stateFee": "Государственная пошлина",
+            "creditor": "Получатель (кредитор)",
+            "debt": "Задолженность",
+            "totalPaid": "Оплаченная сумма",
+            "remainingDebt": "Остаток задолженности",
+            "disciplinaryType": "Вид взыскания",
+            "name": "Имя",
+            "surname": "Фамилия",
+            "fathersName": "Отчество",
+            "gender": "Пол",
+            "telephone": "Телефон",
+            "homeTelephoneNumber": "Домашний телефон",
+            "address": "Адрес",
+            "createdBy": "Создал",
+            "createdAt": "Дата создания",
+            "updatedAt": "Последнее изменение"
+          }
+        },
+        "signed": {
+          "title": "Подписанный документ",
+          "note": "Скачайте документ в PDF, распечатайте и подпишите, затем добавьте отсканированную копию сюда.",
+          "upload": "+ Загрузить подписанный документ",
+          "uploading": "Загрузка…",
+          "empty": "Подписанный документ ещё не загружен.",
+          "view": "Просмотр",
+          "download": "Скачать",
+          "delete": "Удалить",
+          "deleteConfirm": "Удалить «{name}»?",
+          "popupBlocked": "Браузер заблокировал открытие новой вкладки. Разрешите всплывающие окна или воспользуйтесь кнопкой «Скачать».",
+          "tooLarge": "Размер файла не может превышать 20 МБ."
+        },
+        "convertJobApplication": {
+          "title": "{name} — приказ о приёме на работу",
+          "contractStart": "Начало договора",
+          "contractEnd": "Окончание договора",
+          "basis": "Основание срочного договора",
+          "basisHint": "Необходимо выбрать соответствующую статью и пункт Трудового кодекса Азербайджанской Республики.",
+          "caseRequired": "Необходимо выбрать основание срочного договора.",
+          "submit": "Перевести в приказ"
+        },
+        "laborCase": {
+          "placeholder": "Выберите статью и пункт…",
+          "searchPlaceholder": "Поиск по пункту…",
+          "noResults": "Ничего не найдено",
+          "article": "Статья {code}",
+          "shortArticle": "ст. {code}"
+        }
+      },
+      "employees": {
+        "experience": "{years, plural, one {# год} few {# года} many {# лет} other {# года}}, {months, plural, one {# месяц} few {# месяца} many {# месяцев} other {# месяца}}, {days, plural, one {# день} few {# дня} many {# дней} other {# дня}}",
+        "list": {
+          "title": "Сотрудники",
+          "lead": "Список сотрудников, должности и данные о заработной плате.",
+          "searchPlaceholder": "Поиск по имени, фамилии или отчеству…",
+          "clearFilters": "Сбросить фильтры",
+          "clearFiltersCount": "Сбросить фильтры ({count})",
+          "add": "+ Новый сотрудник",
+          "filtersAria": "Фильтры",
+          "sortAria": "Сортировка",
+          "columns": {
+            "no": "№",
+            "employee": "Сотрудник",
+            "job": "Должность",
+            "fin": "FIN",
+            "phone": "Телефон",
+            "employmentType": "Режим работы",
+            "startWork": "Дата приёма",
+            "status": "Статус"
+          },
+          "sort": {
+            "registerAsc": "Табельный № ↑",
+            "registerDesc": "Табельный № ↓",
+            "surnameAsc": "Фамилия А→Я",
+            "surnameDesc": "Фамилия Я→А",
+            "newest": "Сначала недавно принятые",
+            "oldest": "Сначала давно принятые"
+          },
+          "emptyNotFoundTitle": "Ничего не найдено",
+          "emptyFilterHint": "Измените запрос или фильтры.",
+          "emptyTitle": "Сотрудников пока нет",
+          "emptyHint": "Чтобы добавить первого сотрудника, нажмите «+ Новый сотрудник».",
+          "open": "Открыть",
+          "deleteConfirm": "Удалить {name}?",
+          "tenureYears": "{count} г.",
+          "tenureMonths": "{count} мес.",
+          "tenureLessThanMonth": "менее месяца",
+          "loadFailedTitle": "Не удалось загрузить данные",
+          "createTitle": "Новый сотрудник",
+          "jobRequired": "Необходимо выбрать должность."
+        },
+        "detail": {
+          "title": "Карточка сотрудника",
+          "lead": "Личные данные, график работы, предыдущие места работы и образование.",
+          "back": "← К списку сотрудников",
+          "errorTitle": "Не удалось загрузить сотрудника",
+          "jobNotAssigned": "Должность не назначена",
+          "registerNumber": "Табельный номер {number}",
+          "startedAt": "Дата приёма",
+          "inThisOrganization": "В этой организации",
+          "employmentType": "Режим работы",
+          "tabs": {
+            "info": "Данные",
+            "schedule": "График работы",
+            "work": "История работы",
+            "education": "Образование",
+            "vacation": "Баланс отпуска",
+            "documents": "Заявления и приказы",
+            "payments": "Выплаты зарплаты"
+          }
+        },
+        "fields": {
+          "surname": "Фамилия",
+          "name": "Имя",
+          "fathersName": "Отчество",
+          "gender": "Пол",
+          "birthDate": "Дата рождения",
+          "nationality": "Национальность",
+          "finCode": "FIN-код",
+          "idCardNumber": "Номер удостоверения личности",
+          "socialSecurityNumber": "Номер социального страхования (SSN)",
+          "maritalStatus": "Семейное положение",
+          "numberOfChildren": "Количество детей",
+          "childrenUnder14Count": "Количество детей до 14 лет",
+          "militaryService": "Военная служба",
+          "education": "Образование",
+          "veteran": "Ветеран",
+          "disability": "Инвалидность",
+          "karabakhWorker": "Работает в Карабахе и освобождённых районах",
+          "singleParent": "Одинокий родитель",
+          "disabledChild": "Есть ребёнок-инвалид",
+          "phoneNumber": "Мобильный телефон",
+          "homePhoneNumber": "Домашний телефон",
+          "email": "Эл. почта",
+          "registeredAddress": "Адрес регистрации",
+          "currentAddress": "Фактический адрес",
+          "job": "Должность",
+          "startWorkDate": "Дата приёма на работу",
+          "employmentType": "Режим работы",
+          "workingDays": "Рабочая неделя",
+          "vacationDays": "Ежегодный основной отпуск (дней)",
+          "status": "Статус",
+          "contractNumber": "Номер трудового договора",
+          "baseSalary": "Основная заработная плата (₼)",
+          "salaryBank": "Банк для зарплаты",
+          "bankAccount": "Банковский счёт"
+        },
+        "sections": {
+          "personal": "Личные данные",
+          "family": "Семейное и социальное положение",
+          "contact": "Контакты",
+          "work": "Данные о работе",
+          "bank": "Договор и банк",
+          "jobChangeNote": "Изменение должности оформляется соответствующим заявлением и приказом."
+        },
+        "info": {
+          "gender": "Пол",
+          "birthDate": "Дата рождения",
+          "nationality": "Национальность",
+          "finCode": "FIN-код",
+          "idCardNumber": "Удостоверение личности",
+          "ssn": "SSN",
+          "maritalStatus": "Семейное положение",
+          "numberOfChildren": "Количество детей",
+          "childrenUnder14Count": "Дети до 14 лет",
+          "militaryService": "Военная служба",
+          "education": "Образование",
+          "veteran": "Ветеран",
+          "disability": "Инвалидность",
+          "karabakhWorker": "Карабах и освобождённые районы",
+          "singleParent": "Одинокий родитель",
+          "disabledChild": "Есть ребёнок-инвалид",
+          "phoneNumber": "Мобильный телефон",
+          "homePhoneNumber": "Домашний телефон",
+          "email": "Эл. почта",
+          "registeredAddress": "Адрес регистрации",
+          "currentAddress": "Фактический адрес",
+          "job": "Должность",
+          "employmentType": "Режим работы",
+          "workingDays": "Рабочая неделя",
+          "annualVacation": "Ежегодный основной отпуск",
+          "totalExperience": "Общий трудовой стаж",
+          "organizationExperience": "Стаж в этой организации",
+          "contractNumber": "Трудовой договор №",
+          "baseSalary": "Основная заработная плата",
+          "salaryBank": "Банк для зарплаты",
+          "bankAccount": "Банковский счёт",
+          "createdBy": "Кем добавлен",
+          "daysCount": "{count, plural, one {# день} few {# дня} many {# дней} other {# дня}}"
+        },
+        "schedule": {
+          "title": "График работы на неделю",
+          "note": "Укажите часы работы для каждого дня и отключите выходные. Новый график действует с даты сохранения, а табель рассчитывается по графику сотрудника",
+          "currentScheduleFrom": " (текущий график с {date}).",
+          "presetsLabel": "Готовый шаблон",
+          "presets": {
+            "fiveDays": "5 дней · 8 часов",
+            "sixDays": "6 дней · 8 часов",
+            "partTime": "Полставки · 4 часа"
+          },
+          "days": {
+            "monday": "Понедельник",
+            "tuesday": "Вторник",
+            "wednesday": "Среда",
+            "thursday": "Четверг",
+            "friday": "Пятница",
+            "saturday": "Суббота",
+            "sunday": "Воскресенье"
+          },
+          "workDay": "Рабочий день",
+          "restDay": "Выходной",
+          "dayHoursAria": "Рабочие часы: {day}",
+          "hoursUnit": "ч",
+          "workDaysStat": "Рабочих дней",
+          "weeklyHoursStat": "Часов в неделю",
+          "saved": "График сохранён ✓",
+          "save": "Сохранить график"
+        },
+        "vacation": {
+          "title": "Баланс отпуска",
+          "recalculate": "Пересчитать",
+          "recalculating": "Расчёт…",
+          "recalculated": "✓ Баланс пересчитан",
+          "emptyTitle": "Баланса отпуска нет",
+          "emptyText": "Для сотрудника ещё не создан баланс отпуска.",
+          "summaryTitle": "Итого за все годы",
+          "workYears": "{count, plural, one {# рабочий год} few {# рабочих года} many {# рабочих лет} other {# рабочего года}}",
+          "totals": {
+            "entitled": "Всего положено",
+            "used": "Использовано",
+            "compensated": "Компенсация",
+            "remaining": "Остаток"
+          },
+          "byYears": "По рабочим годам ({count})",
+          "columns": {
+            "workYear": "Рабочий год",
+            "base": "Основной",
+            "experience": "Стаж",
+            "karabakh": "Карабах",
+            "child": "Дети",
+            "disabled": "Инвалид",
+            "yearTotal": "Итого за год",
+            "used": "Использовано",
+            "comp": "Комп.",
+            "remaining": "Остаток"
+          },
+          "note": "Баланс отпуска сотрудника рассчитывается от годовщины даты приёма на работу. Неиспользованные дни переносятся на следующий год. Зелёная точка обозначает текущий рабочий год."
+        },
+        "workHistory": {
+          "title": "Предыдущие места работы",
+          "add": "+ Добавить место работы",
+          "note": "Предыдущие места работы сотрудника до этой организации. Введённые здесь периоды учитываются в общем трудовом стаже.",
+          "emptyTitle": "Предыдущие места работы не указаны",
+          "emptyText": "Добавьте предыдущие места работы, чтобы стаж рассчитывался корректно.",
+          "ongoing": "по настоящее время",
+          "deleteConfirm": "Удалить запись «{name}»?",
+          "modalTitle": "Предыдущее место работы",
+          "company": "Организация",
+          "position": "Должность",
+          "startDate": "Дата начала",
+          "endDate": "Дата окончания",
+          "notes": "Примечание"
+        },
+        "education": {
+          "title": "Образование",
+          "add": "+ Добавить образование",
+          "note": "Учебные заведения, которые сотрудник окончил или продолжает, данные о дипломе.",
+          "emptyTitle": "Записей об образовании нет",
+          "emptyText": "Добавьте учебное заведение и данные о дипломе сотрудника.",
+          "ongoing": "по настоящее время",
+          "fallback": "Образование",
+          "deleteConfirm": "Удалить запись «{name}»?",
+          "diploma": "Диплом:",
+          "registerNumber": "Регистрационный №:",
+          "modalTitle": "Данные об образовании",
+          "institution": "Учебное заведение",
+          "level": "Уровень образования",
+          "faculty": "Факультет",
+          "specialty": "Специальность",
+          "startDate": "Начало",
+          "endDate": "Окончание",
+          "diplomaNumber": "Серия и номер диплома",
+          "registerNumberLabel": "Регистрационный номер",
+          "institutionRequired": "Необходимо выбрать учебное заведение."
+        },
+        "documents": {
+          "applications": "Заявления",
+          "addApplication": "+ Новое заявление",
+          "noApplicationsTitle": "Заявлений нет",
+          "noApplicationsText": "По этому сотруднику заявления ещё не создавались.",
+          "orders": "Приказы",
+          "addOrder": "+ Новый приказ",
+          "noOrdersTitle": "Приказов нет",
+          "noOrdersText": "По этому сотруднику приказы ещё не создавались.",
+          "columns": {
+            "no": "№",
+            "kind": "Тип",
+            "date": "Дата",
+            "status": "Статус"
+          },
+          "pending": "На рассмотрении",
+          "converted": "Переведено в приказ",
+          "convertedWithOrder": "Переведено в приказ · №{number} →",
+          "openOrder": "Открыть связанный приказ"
+        },
+        "payments": {
+          "title": "Выплаты заработной платы",
+          "note": "Все выплаты для {name}: автоматический расчёт, ручные выплаты и отпускные.",
+          "payslipTab": "Зарплатные выплаты (payslip)",
+          "vacationTab": "Отпускные выплаты",
+          "payslips": {
+            "emptyTitle": "Расчётных листов нет",
+            "emptyText": "Заработная плата этому сотруднику ещё не рассчитывалась.",
+            "columns": {
+              "period": "Период",
+              "baseSalary": "Базовый оклад",
+              "bonus": "Премия",
+              "adjustment": "Корректировка",
+              "gross": "Gross",
+              "net": "К выплате",
+              "employerCost": "Расходы работодателя",
+              "status": "Статус",
+              "actions": "Действия"
+            },
+            "paid": "Оплачено",
+            "pay": "Оплатить",
+            "payTitle": "Оплата заработной платы",
+            "baseSalaryLabel": "Базовый оклад:",
+            "bonusLabel": "Премия:",
+            "adjustmentLabel": "Корректировка:",
+            "grossLabel": "Gross:",
+            "netLabel": "На руки:",
+            "employerCostLabel": "Расходы работодателя:",
+            "paymentMethod": "Способ оплаты",
+            "paying": "Оплата…",
+            "paySubmit": "Произвести оплату"
+          },
+          "vacationPays": {
+            "emptyTitle": "Отпускных выплат нет",
+            "emptyText": "Сотруднику ещё не оформлен приказ об отпуске или не создана отпускная выплата.",
+            "columns": {
+              "vacationPeriod": "Период отпуска",
+              "days": "Дни",
+              "avgMonthly": "Средний месячный",
+              "avgDaily": "Средний дневной",
+              "amount": "Сумма",
+              "dueDate": "Срок оплаты",
+              "status": "Статус",
+              "actions": "Действия"
+            },
+            "overdue": "(просрочено)",
+            "pay": "Оплатить",
+            "payTitle": "Оплата отпускных",
+            "vacationLabel": "Отпуск:",
+            "daysLabel": "Дни:",
+            "avgMonthlyLabel": "Среднемесячная зарплата:",
+            "avgDailyLabel": "Среднедневной:",
+            "dueDateLabel": "Срок оплаты:",
+            "amountLabel": "Сумма:",
+            "paymentMethod": "Способ оплаты",
+            "paying": "Оплата…",
+            "paySubmit": "Произвести оплату"
+          },
+          "salaryPayments": {
+            "emptyTitle": "Ручных выплат нет",
+            "emptyText": "Сотруднику ещё не производились ручные выплаты зарплаты.",
+            "columns": {
+              "date": "Дата",
+              "period": "Период (месяц/год)",
+              "baseSalary": "Базовый оклад",
+              "bonuses": "Премии",
+              "adjustments": "Корректировки",
+              "total": "Общая сумма",
+              "paymentMethod": "Способ оплаты",
+              "status": "Статус"
+            },
+            "monthYear": "{month}/{year}"
+          }
+        }
+      }
+    }
+  }
+}

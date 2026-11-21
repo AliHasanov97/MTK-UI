@@ -1,5 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { getUpstreamApkUrl } from "../../lib/apkRelease";
+import { getUpstreamApkUrl } from "@/lib/apkRelease";
 
 export const dynamic = "force-dynamic";
 

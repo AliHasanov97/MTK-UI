@@ -1,0 +1,98 @@
+{
+  "panel": {
+    "reports": {
+      "title": "Hesabatlar",
+      "lead": "Bütün mənzil və qarajların illik ödəniş qrafiki — hər ay üçün ödənilib/ödənilməyib.",
+      "overviewLead": "Seçilmiş ayın gəlir/xərc hesabatı — çap edilə bilən formatda.",
+      "months": {
+        "short": {
+          "1": "Yan",
+          "2": "Fev",
+          "3": "Mar",
+          "4": "Apr",
+          "5": "May",
+          "6": "İyn",
+          "7": "İyl",
+          "8": "Avq",
+          "9": "Sen",
+          "10": "Okt",
+          "11": "Noy",
+          "12": "Dek"
+        },
+        "long": {
+          "1": "Yanvar",
+          "2": "Fevral",
+          "3": "Mart",
+          "4": "Aprel",
+          "5": "May",
+          "6": "İyun",
+          "7": "İyul",
+          "8": "Avqust",
+          "9": "Sentyabr",
+          "10": "Oktyabr",
+          "11": "Noyabr",
+          "12": "Dekabr"
+        }
+      },
+      "chart": {
+        "tableTitle": "İllik ödəniş qrafiki",
+        "propertyCount": "{count, plural, one {# əmlak} other {# əmlak}}",
+        "exportExcel": "Excel-ə ixrac",
+        "exporting": "Yüklənir…",
+        "propertyTypeAria": "Əmlak növü",
+        "apartmentsTab": "Mənzillər",
+        "garagesTab": "Qarajlar",
+        "searchPlaceholder": "Axtar (mənzil, bina, qaraj…)",
+        "clearFilters": "Filtrləri təmizlə ({count})",
+        "filterBuilding": "Bina",
+        "filterProperty": "Əmlak",
+        "filterDebt": "Borc",
+        "debtWith": "Borcu var",
+        "debtClear": "Borcu yoxdur",
+        "emptyTitle": "Əmlak tapılmadı",
+        "emptyText": "Bu axtarışa/filterə uyğun mənzil və ya qaraj yoxdur.",
+        "apartmentRow": "Mənzil {number}",
+        "garageRow": "Qaraj {number}",
+        "tooltipNoCharge": "Bu ay üçün haqq yaradılmayıb",
+        "tooltipStatus": "Vəziyyət: {status}",
+        "tooltipMonthlyFee": "Aylıq haqq: {amount}",
+        "tooltipPaid": "Ödənilib: {amount}",
+        "tooltipRemaining": "Qalıq borc: {amount}",
+        "chargeStatus": {
+          "0": "Ödənilməyib",
+          "1": "Qismən ödənilib",
+          "2": "Ödənilib"
+        }
+      },
+      "summary": {
+        "prevMonth": "Əvvəlki ay",
+        "nextMonth": "Növbəti ay",
+        "officialBalance": "Rəsmi balans:",
+        "print": "Çap et",
+        "pdfPreparing": "PDF hazırlanır…",
+        "downloadPdf": "PDF endir",
+        "reportTitle": "{month} ayının hesabatı ({year})",
+        "incomeBand": "Aylıq gəlirlər barədə hesabat (manatla)",
+        "expenseBand": "Aylıq xərclər barədə hesabat (manatla)",
+        "summaryBand": "Yekun hesabat (manatla)",
+        "columns": {
+          "collected": "Cari ay faktiki yığım",
+          "otherIncome": "Digər gəlirlər",
+          "previousBalance": "Əvvəlki balans",
+          "monthlyIncome": "Cari ay ümumi gəlir",
+          "category": "Kateqoriya",
+          "description": "Təsvir",
+          "amount": "Məbləğ",
+          "currentMonthlyIncome": "Cari aylıq gəlir",
+          "monthlyBalance": "Aylıq cəmi balans",
+          "totalMonthlyExpense": "Cəmi aylıq xərc",
+          "finalBalance": "Yekun balans"
+        },
+        "emptyExpenses": "Bu ay üzrə xərc qeydə alınmayıb.",
+        "totalExpense": "Cəmi xərc",
+        "preparedOn": "Hazırlanma tarixi: {date}",
+        "officialBalanceAll": "Rəsmi balans (bütün tarix üzrə):"
+      }
+    }
+  }
+}

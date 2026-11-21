@@ -1,0 +1,121 @@
+{
+  "panel": {
+    "transactions": {
+      "title": "Tranzaksiyalar",
+      "badge": "Avtomatik jurnal",
+      "lead": "Sakin ödənişləri avtomatik gəlir qeydi kimi düşür, ləğv edilən ödəniş isə geri qaytarma qeydi yaradır.",
+      "note": "Sakin/tədarükçü ödənişindən yaranan qeydlər avtomatikdir və silinə bilməz — ödəniş ləğv edildikdə əvvəlki qeyd silinmir, ona əks (geri qaytarma) qeydi əlavə olunur. Vendor/müqaviləyə bağlı olmayan birbaşa xərc və gəlirlər isə Xərclərin daxil edilməsi / Əlavə gəlirlər bölmələrindən əlavə olunur.",
+      "summary": {
+        "income": "Daxilolma",
+        "expense": "Xərc",
+        "net": "Xalis",
+        "count": "{count, plural, one {# əməliyyat} other {# əməliyyat}}",
+        "periodAll": "Bütün tarix",
+        "periodFromBeginning": "əvvəldən",
+        "periodUntilToday": "bu günə",
+        "periodRange": "{from} – {to}"
+      },
+      "quickRange": {
+        "currentMonth": "Bu ay",
+        "previousMonth": "Keçən ay",
+        "currentYear": "Bu il",
+        "all": "Hamısı"
+      },
+      "filters": {
+        "startDate": "Başlanğıc",
+        "endDate": "Son",
+        "search": "Axtarış",
+        "searchPlaceholder": "Kateqoriya və ya qeyd üzrə…",
+        "kindAria": "Tranzaksiya növü",
+        "category": "Kateqoriya",
+        "kind": {
+          "all": "Hamısı",
+          "income": "Gəlir",
+          "expense": "Xərc"
+        }
+      },
+      "table": {
+        "title": "Əməliyyatlar",
+        "clearCategory": "Kateqoriya filtrini təmizlə ({count})",
+        "count": "{count, plural, one {# qeyd} other {# qeyd}}",
+        "emptyTitle": "Bu aralıqda tranzaksiya yoxdur",
+        "emptyText": "Tarix aralığını genişləndirin və ya axtarışı təmizləyin.",
+        "openDocument": "Əlaqəli sənədə bax",
+        "columns": {
+          "date": "Tarix",
+          "kind": "Növ",
+          "category": "Kateqoriya",
+          "note": "Qeyd",
+          "amount": "Məbləğ (₼)",
+          "creator": "Yaradan"
+        },
+        "monthMeta": "{count, plural, one {# əməliyyat} other {# əməliyyat}} · Daxilolma {income} · Xərc {expense}",
+        "monthNet": "Xalis {amount}"
+      },
+      "direction": {
+        "Income": "Gəlir",
+        "Expense": "Xərc"
+      },
+      "method": {
+        "Cash": "Nağd",
+        "BankTransfer": "Bank köçürməsi",
+        "Card": "Kart"
+      },
+      "paymentStatus": {
+        "Pending": "Gözləyir",
+        "Completed": "Tamamlanıb"
+      },
+      "purchaseStatus": {
+        "0": "Hazırlanır",
+        "1": "Qəbul edilib",
+        "2": "Ləğv edilib"
+      },
+      "purchaseStatusUnknown": "Naməlum",
+      "modal": {
+        "titlePurchase": "Satınalma qaiməsi",
+        "titleVendorPayment": "Tədarükçü ödənişi",
+        "titleResidentPayment": "Sakin ödənişi",
+        "titleTransaction": "Tranzaksiya sənədi",
+        "transactionHeading": "Tranzaksiya məlumatı",
+        "date": "Tarix",
+        "kind": "Növ",
+        "category": "Kateqoriya",
+        "amount": "Məbləğ",
+        "description": "Açıqlama",
+        "loading": "Əlaqəli sənəd yüklənir…",
+        "purchaseHeading": "Satınalma qaiməsi {number}",
+        "preparingPdf": "PDF hazırlanır…",
+        "downloadPdf": "PDF yüklə",
+        "purchaseDetails": "Satınalma detalı",
+        "vendor": "Tədarükçü",
+        "vendorFallback": "Tədarükçü",
+        "status": "Status",
+        "total": "Yekun",
+        "note": "Qeyd",
+        "purchaseColumns": {
+          "nomenclature": "Nomenklatura",
+          "quantity": "Miqdar",
+          "unitPrice": "Vahid qiymət",
+          "amount": "Məbləğ"
+        },
+        "nomenclatureFallback": "Nomenklatura",
+        "paymentHeading": "Ödəniş məlumatı",
+        "openingReceipt": "Qəbz açılır…",
+        "viewReceipt": "Qəbzə bax",
+        "receiptNumber": "Qəbz №",
+        "payer": "Ödəyən",
+        "property": "Əlaqəli əmlak",
+        "generalPayment": "Ümumi ödəniş",
+        "paymentDate": "Tarix",
+        "paymentMethod": "Ödəniş üsulu",
+        "allocationColumns": {
+          "property": "Əmlak",
+          "period": "Dövr",
+          "charge": "Haqq",
+          "paid": "Ödənilən"
+        },
+        "monthlyFee": "Aylıq haqq"
+      }
+    }
+  }
+}

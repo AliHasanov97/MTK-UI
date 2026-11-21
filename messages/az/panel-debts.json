@@ -1,0 +1,115 @@
+{
+  "panel": {
+    "debts": {
+      "title": "Borclar",
+      "eyebrow": "MALİYYƏ İZLƏMƏSİ",
+      "lead": "Sakinlər üzrə açıq haqları, ödənişləri və qalıq borcları izləyin.",
+      "generateForPeriod": "Dövr üçün borcları yarat",
+      "addCharge": "+ Yeni haqq əlavə et",
+      "loadingList": "Borclar yüklənir",
+      "empty": {
+        "openTitle": "Açıq borc yoxdur",
+        "openText": "Bütün haqlar ödənilib.",
+        "noneTitle": "Uyğun borc tapılmadı",
+        "noneText": "Axtarışı dəyişin və ya başqa filtri seçin."
+      },
+      "pagination": "{count, plural, one {# haqq} other {# haqq}} · Səhifə {page}/{pages}",
+      "previous": "Əvvəlki",
+      "next": "Növbəti",
+      "residentFallback": "Sakin",
+      "chargesCount": "{count, plural, one {# haqq} other {# haqq}}",
+      "groupAria": "{name} borcları",
+      "addPaymentToAccount": "Hesaba ödəniş əlavə et",
+      "pageRemaining": "Səhifədə qalıq",
+      "columns": {
+        "property": "Əmlak",
+        "period": "Dövr",
+        "amount": "Məbləğ",
+        "paid": "Ödənilib",
+        "outstanding": "Qalıq",
+        "status": "Status"
+      },
+      "paidFromAdvance": "Avansdan ödənilib",
+      "allocations": "Bölgü",
+      "status": {
+        "Unpaid": "Ödənilməyib",
+        "PartiallyPaid": "Qismən ödənilib",
+        "Paid": "Ödənilib",
+        "Cancelled": "Ləğv edilib"
+      },
+      "filter": {
+        "aria": "Borc axtarışı və filtrləri",
+        "title": "Borc siyahısı",
+        "count": "{count, plural, one {# haqq} other {# haqq}}",
+        "searchPlaceholder": "Sakin, mənzil/qaraj nömrəsi və ya dövr üzrə axtar",
+        "statusAria": "Borc vəziyyəti",
+        "open": "Açıq borclar",
+        "paid": "Ödənilib",
+        "all": "Hamısı"
+      },
+      "addModal": {
+        "title": "Yeni haqq əlavə et",
+        "ownerRequired": "Sahib və əmlak seçilməlidir.",
+        "amountPositive": "Məbləğ 0-dan böyük olmalıdır.",
+        "property": "Əmlak",
+        "selectPlaceholder": "Seçin…",
+        "apartmentOption": "Mənzil {number} — {building}",
+        "garageOption": "Qaraj {number} ({type})",
+        "amountLabel": "Məbləğ (₼)",
+        "descriptionLabel": "Təsvir (məs. «Zədə haqqı»)"
+      },
+      "garageType": {
+        "OpenParking": "Açıq dayanacaq",
+        "CoveredGarage": "Örtülü qaraj",
+        "Storage": "Anbar yeri"
+      },
+      "allocation": {
+        "title": "Ödəniş bölgüsü",
+        "createdBy": "Haqqı yaradan",
+        "chargeInfo": "Haqq məlumatı",
+        "resident": "Sakin",
+        "propertyAndPeriod": "Əmlak və dövr",
+        "chargeAmount": "Haqqın məbləği",
+        "outstanding": "Qalıq borc",
+        "payments": "Ödənişlər",
+        "loadingPayments": "Ödəniş məlumatları yüklənir…",
+        "noPayments": "Bu haqqa hələ ödəniş tətbiq olunmayıb.",
+        "paymentDate": "Ödəniş tarixi",
+        "amount": "Məbləğ",
+        "source": "Mənbə",
+        "executedBy": "İcra edən",
+        "fromAdvance": "Avansdan",
+        "direct": "Birbaşa ödəniş"
+      },
+      "generate": {
+        "title": "Dövr üçün borcları yarat",
+        "intro": "Seçilmiş ay üçün hələ borcu olmayan mənzil, qaraj və müqavilə xidmətlərinə borc yaradılır. Artıq borcu olanlara toxunulmur, ona görə əməliyyatı təkrar etmək zərərsizdir. Ləğv edilmiş borcun əmlakı üçün borc yenidən yaradılır.",
+        "month": "Ay",
+        "year": "İl",
+        "months": {
+          "1": "Yanvar",
+          "2": "Fevral",
+          "3": "Mart",
+          "4": "Aprel",
+          "5": "May",
+          "6": "İyun",
+          "7": "İyul",
+          "8": "Avqust",
+          "9": "Sentyabr",
+          "10": "Oktyabr",
+          "11": "Noyabr",
+          "12": "Dekabr"
+        },
+        "submit": "{period} üçün yarat",
+        "creating": "Yaradılır…",
+        "adminOnly": "Bu əməliyyat yalnız idarəçi (admin) üçündür.",
+        "createdNotice": "<strong>{period}</strong> dövrü üçün {count} borc yaradıldı.",
+        "residentCharges": "Sakin borcları",
+        "vendorCharges": "Tədarükçü borcları",
+        "nothingCreated": "Bu dövr üçün bütün borclar artıq yaradılıb, yeni borc lazım olmadı.",
+        "skippedNoRate": "Tarif tapılmadığı üçün borc yazılmayanlar: {apartments} mənzil. Tarifi əlavə edib əməliyyatı təkrar edin.",
+        "skippedNoRateWithGarages": "Tarif tapılmadığı üçün borc yazılmayanlar: {apartments} mənzil, {garages} qaraj. Tarifi əlavə edib əməliyyatı təkrar edin."
+      }
+    }
+  }
+}

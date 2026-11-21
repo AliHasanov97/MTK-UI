@@ -1,0 +1,365 @@
+{
+  "panel": {
+    "users": {
+      "pages": {
+        "list": {
+          "title": "İstifadəçilər",
+          "lead": "Sistemdəki istifadəçiləri idarə edin, rol təyin edin."
+        }
+      },
+      "searchPlaceholder": "Axtar (ad, e-poçt, telefon)…",
+      "newUser": "+ Yeni istifadəçi",
+      "empty": "Nəticə tapılmadı.",
+      "table": {
+        "fullName": "Ad Soyad",
+        "email": "E-poçt",
+        "phone": "Telefon",
+        "status": "Status"
+      },
+      "actions": {
+        "roles": "Rollar"
+      },
+      "pagination": "{count, plural, one {Cəmi # istifadəçi} other {Cəmi # istifadəçi}} — səhifə {page}/{pages}",
+      "status": {
+        "Active": "Aktiv",
+        "Inactive": "Deaktiv",
+        "Blocked": "Bloklanıb",
+        "Pending": "Gözləmədə"
+      },
+      "delete": {
+        "title": "İstifadəçini sil",
+        "confirm": "«{name}» istifadəçisini silmək istədiyinizə əminsiniz?"
+      },
+      "form": {
+        "createTitle": "Yeni istifadəçi",
+        "editTitle": "İstifadəçini redaktə et",
+        "email": "E-poçt",
+        "firstName": "Ad",
+        "lastName": "Soyad",
+        "phone": "Telefon",
+        "password": "Şifrə"
+      },
+      "roles": {
+        "title": "{name} — rollar"
+      }
+    },
+    "roles": {
+      "pages": {
+        "list": {
+          "title": "Rollar",
+          "lead": "Sistem rollarını idarə edin."
+        }
+      },
+      "searchPlaceholder": "Rol axtar…",
+      "newRole": "+ Yeni rol",
+      "empty": "Rol tapılmadı.",
+      "table": {
+        "name": "Ad",
+        "description": "Təsvir",
+        "type": "Növ",
+        "active": "Aktiv"
+      },
+      "active": "Aktiv",
+      "inactive": "Deaktiv",
+      "roleTypes": {
+        "System": "Sistem",
+        "Custom": "Fərdi"
+      },
+      "form": {
+        "title": "Yeni rol",
+        "name": "Ad",
+        "description": "Təsvir"
+      },
+      "delete": {
+        "title": "Rolu sil",
+        "confirm": "«{name}» rolunu silmək istədiyinizə əminsiniz?"
+      }
+    },
+    "groups": {
+      "pages": {
+        "list": {
+          "title": "Qruplar",
+          "lead": "İstifadəçi qruplarını və onların rollarını idarə edin."
+        }
+      },
+      "newGroup": "+ Yeni qrup",
+      "empty": "Qrup tapılmadı.",
+      "table": {
+        "name": "Ad",
+        "description": "Təsvir"
+      },
+      "actions": {
+        "details": "Ətraflı"
+      },
+      "delete": {
+        "title": "Qrupu sil",
+        "confirm": "«{name}» qrupunu silmək istədiyinizə əminsiniz?"
+      },
+      "form": {
+        "title": "Yeni qrup",
+        "name": "Ad",
+        "description": "Təsvir"
+      },
+      "detail": {
+        "roles": "Rollar",
+        "noRoles": "Rol təyin edilməyib.",
+        "selectRole": "Rol seçin…",
+        "members": "Üzvlər",
+        "noMembers": "Üzv yoxdur.",
+        "removeMember": "Çıxar",
+        "selectUser": "İstifadəçi seçin…"
+      }
+    },
+    "news": {
+      "title": "Xəbərlər",
+      "lead": "Xəbər və elanları yaradın, redaktə edin, yayımlayın və silin. Yayımlananlar ictimai saytın “Xəbərlər” səhifəsində və ana səhifədə görünür.",
+      "newArticle": "+ Yeni xəbər",
+      "status": {
+        "Draft": "Qaralama",
+        "Published": "Yayımlanıb",
+        "Archived": "Arxivdə"
+      },
+      "searchPlaceholder": "Başlıq və ya məzmun üzrə axtar…",
+      "denied": "Bu bölməyə icazəniz yoxdur.",
+      "loadFailed": "Xəbər yüklənmədi. Yenidən cəhd edin.",
+      "empty": {
+        "title": "Xəbər yoxdur",
+        "filtered": "Bu süzgəclərə uyğun xəbər tapılmadı.",
+        "none": "İlk xəbəri yaratmaq üçün “+ Yeni xəbər” düyməsini basın."
+      },
+      "filesCount": "{count, plural, one {# fayl} other {# fayl}}",
+      "table": {
+        "article": "Xəbər",
+        "status": "Status",
+        "author": "Müəllif",
+        "publishedAt": "Yayım tarixi",
+        "views": "Baxış",
+        "actions": "Əməliyyat",
+        "language": "Dil"
+      },
+      "actions": {
+        "view": "Bax",
+        "publish": "Yayımla"
+      },
+      "pagination": "{count, plural, one {Cəmi # xəbər} other {Cəmi # xəbər}} — səhifə {page}/{pages}",
+      "delete": {
+        "title": "Xəbəri sil",
+        "confirm": "«{title}» xəbəri silinsin? Bu əməliyyat geri qaytarılmır."
+      },
+      "form": {
+        "createTitle": "Yeni xəbər",
+        "editTitle": "Xəbəri redaktə et",
+        "title": "Başlıq",
+        "summary": "Qısa məzmun",
+        "summaryPlaceholder": "Siyahıda və ana səhifədə göstərilən 1–2 cümlə",
+        "content": "Mətn",
+        "imageHint": "Şəkli mətnin içinə qoymaq üçün alətlər zolağındakı “Şəkil” düyməsindən istifadə edin (şəklin ünvanı ilə).",
+        "attachments": "Əlavə fayllar",
+        "deleteFileConfirm": "Silinsin?",
+        "download": "Endir",
+        "remove": "Çıxar",
+        "noFiles": "Bu xəbərə fayl əlavə olunmayıb.",
+        "addFile": "+ Fayl əlavə et",
+        "filesNoteNew": "Fayllar xəbər saxlanılanda yüklənir.",
+        "filesNoteEdit": "Fayllar “Yadda saxla” basılanda yüklənir.",
+        "filesPublic": "Xəbərə əlavə olunan bütün fayllar ictimaidir: saytda hər kəs endirə bilər.",
+        "tooBig": "«{name}» çox böyükdür (maksimum 20 MB).",
+        "uploadFailed": "Xəbər saxlanıldı, amma «{name}» yüklənmədi: {error}",
+        "saveDraft": "Qaralama kimi saxla",
+        "saveAndPublish": "Saxla və yayımla",
+        "language": "Xəbərin dili",
+        "languageHint": "İctimai saytda xəbər yalnız həmin dil seçildikdə görünür."
+      },
+      "languages": {
+        "az": "Azərbaycan dili",
+        "ru": "Rus dili"
+      }
+    },
+    "profile": {
+      "pages": {
+        "profile": {
+          "title": "Mənim profilim",
+          "lead": "Öz mənzil/qaraj və maliyyə məlumatlarınız."
+        }
+      },
+      "ownerNotFound": "Sizin adınıza bağlı sahib qeydi tapılmadı. Zəhmət olmasa idarəçi ilə əlaqə saxlayın.",
+      "active": "Aktiv",
+      "inactive": "Deaktiv",
+      "totalBalance": "Ümumi balans",
+      "lastPayment": "Son ödəniş",
+      "createdBy": "Əməliyyatı icra etdi: {name}",
+      "tabs": {
+        "apartments": "Mənzillərim",
+        "garages": "Qarajlarım",
+        "charges": "Haqlar",
+        "payments": "Ödənişlər"
+      },
+      "apartments": {
+        "title": "Mənzillərim",
+        "empty": "Adınıza heç bir mənzil qeydə alınmayıb."
+      },
+      "garages": {
+        "title": "Qarajlarım",
+        "empty": "Adınıza heç bir qaraj qeydə alınmayıb."
+      },
+      "table": {
+        "building": "Bina",
+        "number": "Nömrə",
+        "floor": "Mərtəbə",
+        "room": "Otaq",
+        "area": "Sahə (m²)",
+        "status": "Status",
+        "balance": "Balans",
+        "type": "Növ",
+        "note": "Qeyd"
+      },
+      "status": {
+        "Active": "Aktiv",
+        "Vacant": "Boş",
+        "InTransfer": "Köçürmədə",
+        "Inactive": "Deaktiv",
+        "UnderConstruction": "Tikintidə",
+        "UnderMaintenance": "Təmirdə"
+      },
+      "garageTypes": {
+        "OpenParking": "Açıq dayanacaq",
+        "CoveredGarage": "Örtülü qaraj",
+        "Storage": "Anbar yeri"
+      }
+    },
+    "administration": {
+      "pages": {
+        "index": {
+          "title": "Sistem idarəetməsi",
+          "lead": "Tezliklə burada əlavə sistem parametrləri olacaq."
+        }
+      },
+      "errors": {
+        "adminOnly": "Bu əməliyyat yalnız idarəçi (admin) üçündür."
+      },
+      "profile": {
+        "title": "Şirkət profili",
+        "lead": "Bu rekvizitlər əmək haqqı qəbzi, ödəniş qəbzi və əmr PDF-lərində, həmçinin saytın başlığında və altlığında göstərilir."
+      },
+      "notFound": {
+        "title": "Şirkət profili hələ qurulmayıb",
+        "manage": "Aşağıdakı məlumatları doldurub profili yaradın.",
+        "contact": "Profili qurmaq üçün admin ilə əlaqə saxlayın."
+      },
+      "fields": {
+        "companyName": "Şirkət adı",
+        "director": "Direktor",
+        "address": "Ünvan",
+        "email": "E-poçt",
+        "phone": "Telefon",
+        "workHours": "İş saatları"
+      },
+      "placeholders": {
+        "name": "Məs: Vahid MTK",
+        "director": "Ad Soyad Ata adı",
+        "address": "Küçə, bina",
+        "toBeAdded": "Əlavə olunacaq"
+      },
+      "saved": "✓ Dəyişikliklər saxlanıldı",
+      "createProfile": "Profili yarat",
+      "preview": {
+        "title": "SƏNƏDDƏ BELƏ GÖRÜNƏCƏK",
+        "ariaLabel": "Sənəddə görünüş"
+      }
+    },
+    "audit": {
+      "pages": {
+        "log": {
+          "title": "Dəyişiklik tarixçəsi",
+          "lead": "Sistemdə yaradılan, dəyişdirilən və silinən məlumatların tarixçəsi."
+        }
+      },
+      "filters": {
+        "module": "Modul",
+        "entity": "Nə dəyişib",
+        "action": "Əməliyyat",
+        "dateFrom": "Başlanğıc tarix",
+        "dateTo": "Son tarix"
+      },
+      "allEntities": "Nə dəyişib? (hamısı)",
+      "allActions": "Bütün əməliyyatlar",
+      "empty": "Nəticə tapılmadı.",
+      "entityTypeLine": "Obyekt növü: {type}",
+      "pagination": "{count, plural, one {Cəmi # qeyd} other {Cəmi # qeyd}} — səhifə {page}/{pages}",
+      "table": {
+        "date": "Tarix",
+        "entity": "Obyekt",
+        "action": "Əməliyyat",
+        "user": "İstifadəçi",
+        "field": "Sahə",
+        "previous": "Əvvəlki dəyər",
+        "new": "Yeni dəyər",
+        "value": "Dəyər"
+      },
+      "actions": {
+        "Created": "Yaradıldı",
+        "Updated": "Dəyişdirildi",
+        "Deleted": "Silindi"
+      },
+      "modules": {
+        "identity": "İdentifikasiya",
+        "buildings": "Binalar",
+        "payments": "Maliyyə və ödənişlər",
+        "hr": "HR",
+        "warehouse": "İnventar (anbar)"
+      },
+      "entities": {
+        "Charge": "Ödəniş tələbi",
+        "Payment": "Ödəniş",
+        "Contract": "Müqavilə",
+        "Rate": "Tarif",
+        "OwnerBalance": "Sahib balansı",
+        "Owner": "Sahib",
+        "Apartment": "Mənzil",
+        "Garage": "Qaraj",
+        "Building": "Bina",
+        "Section": "Bölmə",
+        "Floor": "Mərtəbə",
+        "Employee": "İşçi",
+        "User": "İstifadəçi",
+        "Role": "Rol",
+        "Invoice": "Hesab",
+        "Nomenclature": "İnventar",
+        "Purchase": "Alış",
+        "PaymentSource": "Ödəniş mənbəyi",
+        "Parent": "Valideyn"
+      },
+      "fields": {
+        "Amount": "Məbləğ",
+        "PaidAmount": "Ödənilmiş məbləğ",
+        "RateAmount": "Tarif məbləği",
+        "RateType": "Tarif növü",
+        "Period": "Dövr",
+        "Status": "Status",
+        "Description": "Açıqlama",
+        "IssuedOn": "Verilmə tarixi",
+        "CreatedAt": "Yaradılma tarixi",
+        "Name": "Ad",
+        "Title": "Başlıq",
+        "Email": "E-poçt",
+        "Phone": "Telefon",
+        "Number": "Nömrə",
+        "Note": "Qeyd",
+        "Date": "Tarix",
+        "StartDate": "Başlanğıc tarixi",
+        "EndDate": "Son tarix",
+        "Balance": "Balans"
+      },
+      "fieldWithId": "{name} (ID)",
+      "diff": {
+        "showTechnical": "Texniki məlumatları göstər",
+        "hideTechnical": "Texniki məlumatları gizlət",
+        "noData": "Əlavə məlumat yoxdur.",
+        "created": "Bu qeyd ilk dəfə yaradılıb. Əvvəlki dəyər yoxdur.",
+        "deleted": "Bu qeyd silinib. Silinməzdən əvvəlki dəyərlər:",
+        "noChanges": "Dəyişən sahə yoxdur.",
+        "changedFields": "Dəyişən sahələr ({count}):"
+      }
+    }
+  }
+}

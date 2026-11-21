@@ -1,0 +1,616 @@
+{
+  "panel": {
+    "hr": {
+      "common": {
+        "loading": "Yüklənir…",
+        "confirmDeleteTitle": "Silməni təsdiqləyin",
+        "selectEmployee": "İşçi seçin…",
+        "selectJob": "Vəzifə seçin…",
+        "selectInstitution": "Təhsil ocağı seçin…"
+      },
+      "enums": {
+        "months": {
+          "1": "Yanvar",
+          "2": "Fevral",
+          "3": "Mart",
+          "4": "Aprel",
+          "5": "May",
+          "6": "İyun",
+          "7": "İyul",
+          "8": "Avqust",
+          "9": "Sentyabr",
+          "10": "Oktyabr",
+          "11": "Noyabr",
+          "12": "Dekabr"
+        },
+        "gender": {
+          "1": "Kişi",
+          "2": "Qadın"
+        },
+        "text": {
+          "Male": "Kişi",
+          "Female": "Qadın",
+          "FullTime": "Tam ştat",
+          "HalfTime": "Yarım ştat"
+        },
+        "maritalStatuses": {
+          "0": "Subay",
+          "1": "Evli"
+        },
+        "militaryServices": {
+          "1": "Xidmət etməyib",
+          "2": "Xidmət edib",
+          "3": "Hərbi xidmətdən azaddır"
+        },
+        "educationLevels": {
+          "0": "Yoxdur",
+          "1": "Ali (bakalavr)",
+          "2": "Ali (magistr)",
+          "3": "Ali (doktorantura)",
+          "4": "Ümumi orta",
+          "5": "Tam orta",
+          "6": "İlk peşə-ixtisas",
+          "7": "Orta ixtisas",
+          "8": "Orta ixtisas (ümumi orta əsasında)",
+          "9": "Orta ixtisas (tam orta əsasında)",
+          "10": "Ali (natamam, 1993-dən əvvəl)",
+          "11": "Ali (tam, 1997-dən əvvəl)"
+        },
+        "employmentTypes": {
+          "1": "Tam ştat",
+          "2": "Yarım ştat"
+        },
+        "employeeStatuses": {
+          "1": "Aktiv",
+          "2": "Qeyri-aktiv"
+        },
+        "workingDays": {
+          "1": "5 günlük iş həftəsi",
+          "2": "6 günlük iş həftəsi"
+        },
+        "disciplinaryTypes": {
+          "1": "Xəbərdarlıq",
+          "2": "Töhmət",
+          "3": "Ciddi töhmət"
+        },
+        "paymentMethods": {
+          "Cash": "Nağd",
+          "BankTransfer": "Bank köçürməsi",
+          "Card": "Kart"
+        },
+        "payrollStatus": {
+          "1": "Qaralama",
+          "2": "Hesablanıb",
+          "3": "Təsdiqlənib",
+          "4": "Ödənilib"
+        },
+        "salaryPaymentStatus": {
+          "1": "Qaralama",
+          "2": "Ödənilib"
+        },
+        "vacationPayStatus": {
+          "1": "Gözləyir",
+          "2": "Ödənilib"
+        },
+        "applicationStatus": {
+          "PendingApproval": "Gözləmədə",
+          "ConvertedToOrder": "Əmrə çevrilib"
+        }
+      },
+      "forms": {
+        "selectPlaceholder": "Seçin…",
+        "fieldRequired": "«{field}» sahəsi doldurulmalıdır.",
+        "applicationKinds": {
+          "JobApplication": "Vakansiyaya müraciət",
+          "ChangeOfPosition": "Vəzifə dəyişikliyi",
+          "VacationCompensation": "Məzuniyyət əvəzi",
+          "UnpaidLeave": "Ödənişsiz məzuniyyət",
+          "Vacation": "Əmək məzuniyyəti",
+          "EducationLeave": "Təhsil məzuniyyəti",
+          "EmploymentStatusChange": "İş rejimi dəyişikliyi",
+          "VacationReturn": "Məzuniyyətdən geri çağırma"
+        },
+        "orderKinds": {
+          "Employment": "İşə qəbul",
+          "ChangeOfPosition": "Vəzifə dəyişikliyi",
+          "UnexcusedAbsence": "İcazəsiz qeyb",
+          "Warning": "Xəbərdarlıq / töhmət",
+          "VacationCompensation": "Məzuniyyət əvəzi",
+          "UnpaidLeave": "Ödənişsiz məzuniyyət",
+          "Vacation": "Əmək məzuniyyəti",
+          "EducationLeave": "Təhsil məzuniyyəti",
+          "Reprimand": "Töhmət",
+          "SevereReprimand": "Ciddi töhmət",
+          "Bonus": "Mükafat",
+          "WorkOnNonWorkday": "İstirahət / bayram günü işi",
+          "EmploymentStatusChange": "İş rejimi dəyişikliyi",
+          "VacationReturn": "Məzuniyyətdən geri çağırma"
+        },
+        "labels": {
+          "surname": "Soyad",
+          "name": "Ad",
+          "fathersName": "Ata adı",
+          "gender": "Cins",
+          "telephone": "Telefon",
+          "homePhone": "Ev telefonu",
+          "address": "Ünvan",
+          "job": "Vəzifə",
+          "jobStartDate": "İşə başlama tarixi",
+          "employee": "İşçi",
+          "newJob": "Yeni vəzifə",
+          "changeDate": "Dəyişiklik tarixi",
+          "compensationDays": "Kompensasiya ediləcək gün sayı",
+          "notes": "Qeyd",
+          "startDate": "Başlanğıc tarixi",
+          "endDate": "Bitmə tarixi",
+          "daysCount": "Gün sayı",
+          "reason": "Səbəb",
+          "newEmploymentType": "Yeni iş rejimi",
+          "orderSupervisor": "Əmrin icrasına nəzarət edən",
+          "returnDate": "İşə qayıtma tarixi",
+          "bonusAmount": "Mükafat məbləği (₼)",
+          "salaryMonth": "Maaş ayı",
+          "salaryYear": "Maaş ili",
+          "absenceDate": "Qeyb tarixi",
+          "type": "Növ",
+          "date": "Tarix"
+        },
+        "hints": {
+          "vacationEnd": "Bitmə tarixi və ya gün sayından yalnız birini doldurun. Bayram günləri avtomatik çıxılır.",
+          "workOnNonWorkdayEnd": "Boş buraxsanız yalnız başlanğıc günü nəzərdə tutulur."
+        }
+      },
+      "documents": {
+        "createApplication": {
+          "title": "Yeni ərizə",
+          "kind": "Ərizə növü",
+          "pastDateWarning": "⚠️ Keçmiş tarix seçildi. PayrollRun finalized olunmamış olduğundan əmin olun."
+        },
+        "createOrder": {
+          "title": "Yeni əmr",
+          "kind": "Əmr növü",
+          "lead": "Yalnız ərizəsiz verilən əmrlər burada yaradılır. İşə qəbul, məzuniyyət, vəzifə və iş rejimi dəyişikliyi əmrləri müvafiq ərizənin təsdiqi ilə avtomatik yaranır.",
+          "payrollFinalized": "⚠️ {year}/{month} ayı üçün PayrollRun artıq finalized-dır (status: {status}). Bonus əlavə edilə bilməz!"
+        },
+        "detail": {
+          "application": "Ərizə",
+          "order": "Əmr",
+          "title": "{kind} · {type}",
+          "titleWithNumber": "{kind} №{number} · {type}",
+          "back": "← Geri",
+          "noData": "Əlavə məlumat yoxdur.",
+          "relatedDocument": "Əlaqəli sənəd",
+          "related": {
+            "orderNumber": "Əmr №{number}",
+            "applicationNumber": "Ərizə №{number}",
+            "application": "Əlaqəli ərizə"
+          },
+          "convertedNotice": "Ərizə əmrə çevrildi.",
+          "deleteConfirm": "{what} №{number} silinsin?",
+          "deleteConfirmNoNumber": "{what} silinsin?",
+          "deleting": "Silinir…",
+          "delete": "Sil",
+          "preparing": "Hazırlanır…",
+          "converting": "Çevrilir…",
+          "convert": "Əmrə çevir",
+          "downloadPdf": "Sənədi yüklə (PDF)",
+          "candidate": "Namizəd",
+          "percentValue": "{value}%",
+          "daysCount": "{count, plural, one {# gün} other {# gün}}",
+          "laborCase": {
+            "withArticle": "Əmək Məcəlləsi, maddə {article} · bənd {clause}",
+            "withoutArticle": "Əmək Məcəlləsi · bənd {clause}"
+          },
+          "fields": {
+            "employee": "İşçi",
+            "currentJob": "Cari vəzifə",
+            "newJob": "Yeni vəzifə",
+            "job": "Vəzifə",
+            "jobApplication": "Vakansiyaya müraciət",
+            "laborCodeCase": "Müqavilənin əsası",
+            "orderExecutionSupervisor": "Əmrin icrasına nəzarət edən",
+            "startDate": "Başlanğıc tarixi",
+            "endDate": "Bitmə tarixi",
+            "setDate": "Tarix",
+            "returnDate": "İşə qayıtma tarixi",
+            "returnToWorkDate": "İşə çıxma tarixi",
+            "unusedDaysReturned": "Balansa qaytarılan gün",
+            "requestedDays": "Gün sayı",
+            "totalRequestedDays": "Gün sayı",
+            "vacationDays": "Məzuniyyət günləri",
+            "compensatedDays": "Kompensasiya günləri",
+            "workYearStart": "İş ilinin başlanğıcı",
+            "workYearEnd": "İş ilinin sonu",
+            "notes": "Qeyd",
+            "reason": "Səbəb",
+            "currentEmploymentType": "Cari iş rejimi",
+            "newEmploymentType": "Yeni iş rejimi",
+            "bonusQuantity": "Mükafat məbləği",
+            "salaryMonth": "Maaş ayı",
+            "salaryYear": "Maaş ili",
+            "district": "Rayon / məhkəmə",
+            "judgementNo": "Qərar №",
+            "judgementDate": "Qərar tarixi",
+            "percentageSalary": "Tutulma faizi",
+            "stateFee": "Dövlət rüsumu",
+            "creditor": "Alıcı (kreditor)",
+            "debt": "Borc",
+            "totalPaid": "Ödənilmiş məbləğ",
+            "remainingDebt": "Qalan borc",
+            "disciplinaryType": "İntizam növü",
+            "name": "Ad",
+            "surname": "Soyad",
+            "fathersName": "Ata adı",
+            "gender": "Cins",
+            "telephone": "Telefon",
+            "homeTelephoneNumber": "Ev telefonu",
+            "address": "Ünvan",
+            "createdBy": "Yaradan",
+            "createdAt": "Yaradılma tarixi",
+            "updatedAt": "Son dəyişiklik"
+          }
+        },
+        "signed": {
+          "title": "İmzalanmış sənəd",
+          "note": "Sənədi PDF kimi yükləyin, çap edib imzalayın və skan etdiyiniz nüsxəni bura əlavə edin.",
+          "upload": "+ İmzalı sənəd yüklə",
+          "uploading": "Yüklənir…",
+          "empty": "Hələ imzalanmış sənəd yüklənməyib.",
+          "view": "Baxış",
+          "download": "Yüklə",
+          "delete": "Sil",
+          "deleteConfirm": "“{name}” silinsin?",
+          "popupBlocked": "Brauzer yeni tabın açılmasını blokladı. Pop-up icazəsi verin və ya “Yüklə” düyməsindən istifadə edin.",
+          "tooLarge": "Faylın ölçüsü 20 MB-dan çox ola bilməz."
+        },
+        "convertJobApplication": {
+          "title": "{name} — işə qəbul əmri",
+          "contractStart": "Müqavilənin başlanğıcı",
+          "contractEnd": "Müqavilənin bitməsi",
+          "basis": "Müddətli müqavilənin əsası",
+          "basisHint": "Azərbaycan Respublikasının Əmək Məcəlləsinin müvafiq maddəsi və bəndi seçilməlidir.",
+          "caseRequired": "Müddətli müqavilənin əsası seçilməlidir.",
+          "submit": "Əmrə çevir"
+        },
+        "laborCase": {
+          "placeholder": "Maddə və bəndi seçin…",
+          "searchPlaceholder": "Bənd üzrə axtar…",
+          "noResults": "Nəticə tapılmadı",
+          "article": "Maddə {code}",
+          "shortArticle": "m. {code}"
+        }
+      },
+      "employees": {
+        "experience": "{years, plural, one {# il} other {# il}}, {months, plural, one {# ay} other {# ay}}, {days, plural, one {# gün} other {# gün}}",
+        "list": {
+          "title": "İşçilər",
+          "lead": "İşçilərin siyahısı, vəzifə və maaş məlumatları.",
+          "searchPlaceholder": "Ad, soyad və ya ata adı üzrə axtar…",
+          "clearFilters": "Filtrləri təmizlə",
+          "clearFiltersCount": "Filtrləri təmizlə ({count})",
+          "add": "+ Yeni işçi",
+          "filtersAria": "Filtrlər",
+          "sortAria": "Çeşidlə",
+          "columns": {
+            "no": "№",
+            "employee": "İşçi",
+            "job": "Vəzifə",
+            "fin": "FİN",
+            "phone": "Telefon",
+            "employmentType": "İş rejimi",
+            "startWork": "İşə başlama",
+            "status": "Status"
+          },
+          "sort": {
+            "registerAsc": "Tabel № ↑",
+            "registerDesc": "Tabel № ↓",
+            "surnameAsc": "Soyad A→Z",
+            "surnameDesc": "Soyad Z→A",
+            "newest": "Ən yeni işə qəbul",
+            "oldest": "Ən köhnə işə qəbul"
+          },
+          "emptyNotFoundTitle": "Nəticə tapılmadı",
+          "emptyFilterHint": "Axtarışı və ya filtrləri dəyişin.",
+          "emptyTitle": "Hələ işçi yoxdur",
+          "emptyHint": "İlk işçini əlavə etmək üçün “+ Yeni işçi” düyməsindən istifadə edin.",
+          "open": "Aç",
+          "deleteConfirm": "{name} silinsin?",
+          "tenureYears": "{count} il",
+          "tenureMonths": "{count} ay",
+          "tenureLessThanMonth": "1 aydan az",
+          "loadFailedTitle": "Məlumat alınmadı",
+          "createTitle": "Yeni işçi",
+          "jobRequired": "Vəzifə seçilməlidir."
+        },
+        "detail": {
+          "title": "İşçi kartı",
+          "lead": "Şəxsi məlumatlar, iş qrafiki, əvvəlki iş yerləri və təhsil.",
+          "back": "← İşçilərə qayıt",
+          "errorTitle": "İşçi alınmadı",
+          "jobNotAssigned": "Vəzifə təyin edilməyib",
+          "registerNumber": "Tabel №{number}",
+          "startedAt": "İşə başlama",
+          "inThisOrganization": "Bu təşkilatda",
+          "employmentType": "İş rejimi",
+          "tabs": {
+            "info": "Məlumatlar",
+            "schedule": "İş qrafiki",
+            "work": "İş tarixçəsi",
+            "education": "Təhsil",
+            "vacation": "Məzuniyyət balansı",
+            "documents": "Ərizə və əmrlər",
+            "payments": "Maaş ödənişləri"
+          }
+        },
+        "fields": {
+          "surname": "Soyad",
+          "name": "Ad",
+          "fathersName": "Ata adı",
+          "gender": "Cins",
+          "birthDate": "Doğum tarixi",
+          "nationality": "Milliyyət",
+          "finCode": "FİN kod",
+          "idCardNumber": "Şəxsiyyət vəsiqəsinin nömrəsi",
+          "socialSecurityNumber": "Sosial sığorta nömrəsi (SSN)",
+          "maritalStatus": "Ailə vəziyyəti",
+          "numberOfChildren": "Uşaqların sayı",
+          "childrenUnder14Count": "14 yaşadək uşaqların sayı",
+          "militaryService": "Hərbi xidmət",
+          "education": "Təhsil",
+          "veteran": "Veteran",
+          "disability": "Əlillik",
+          "karabakhWorker": "Qarabağ və azad olunmuş ərazilərdə çalışır",
+          "singleParent": "Tək valideyn",
+          "disabledChild": "Əlil uşağı var",
+          "phoneNumber": "Mobil telefon",
+          "homePhoneNumber": "Ev telefonu",
+          "email": "E-poçt",
+          "registeredAddress": "Qeydiyyat ünvanı",
+          "currentAddress": "Faktiki ünvan",
+          "job": "Vəzifə",
+          "startWorkDate": "İşə başlama tarixi",
+          "employmentType": "İş rejimi",
+          "workingDays": "İş həftəsi",
+          "vacationDays": "İllik əsas məzuniyyət (gün)",
+          "status": "Status",
+          "contractNumber": "Əmək müqaviləsinin nömrəsi",
+          "baseSalary": "Əsas əmək haqqı (₼)",
+          "salaryBank": "Maaş bankı",
+          "bankAccount": "Bank hesabı"
+        },
+        "sections": {
+          "personal": "Şəxsi məlumatlar",
+          "family": "Ailə və sosial vəziyyət",
+          "contact": "Əlaqə",
+          "work": "İş məlumatları",
+          "bank": "Müqavilə və bank",
+          "jobChangeNote": "Vəzifə dəyişikliyi müvafiq ərizə və əmr vasitəsilə aparılır."
+        },
+        "info": {
+          "gender": "Cins",
+          "birthDate": "Doğum tarixi",
+          "nationality": "Milliyyət",
+          "finCode": "FİN kod",
+          "idCardNumber": "Şəxsiyyət vəsiqəsi",
+          "ssn": "SSN",
+          "maritalStatus": "Ailə vəziyyəti",
+          "numberOfChildren": "Uşaqların sayı",
+          "childrenUnder14Count": "14 yaşadək uşaqlar",
+          "militaryService": "Hərbi xidmət",
+          "education": "Təhsil",
+          "veteran": "Veteran",
+          "disability": "Əlillik",
+          "karabakhWorker": "Qarabağ və azad olunmuş ərazilərdə",
+          "singleParent": "Tək valideyn",
+          "disabledChild": "Əlil uşağı var",
+          "phoneNumber": "Mobil telefon",
+          "homePhoneNumber": "Ev telefonu",
+          "email": "E-poçt",
+          "registeredAddress": "Qeydiyyat ünvanı",
+          "currentAddress": "Faktiki ünvan",
+          "job": "Vəzifə",
+          "employmentType": "İş rejimi",
+          "workingDays": "İş həftəsi",
+          "annualVacation": "İllik əsas məzuniyyət",
+          "totalExperience": "Ümumi iş stajı",
+          "organizationExperience": "Bu təşkilatdakı staj",
+          "contractNumber": "Əmək müqaviləsi №",
+          "baseSalary": "Əsas əmək haqqı",
+          "salaryBank": "Maaş bankı",
+          "bankAccount": "Bank hesabı",
+          "createdBy": "Qeydə alan",
+          "daysCount": "{count, plural, one {# gün} other {# gün}}"
+        },
+        "schedule": {
+          "title": "Həftəlik iş qrafiki",
+          "note": "Hər gün üçün iş saatını təyin edin, istirahət günlərini söndürün. Yeni qrafik saxlandığı gündən qüvvəyə minir, tabel isə işçinin qrafikinə görə hesablanır",
+          "currentScheduleFrom": " (cari qrafik {date} tarixindən).",
+          "presetsLabel": "Hazır şablon",
+          "presets": {
+            "fiveDays": "5 günlük · 8 saat",
+            "sixDays": "6 günlük · 8 saat",
+            "partTime": "Yarım ştat · 4 saat"
+          },
+          "days": {
+            "monday": "Bazar ertəsi",
+            "tuesday": "Çərşənbə axşamı",
+            "wednesday": "Çərşənbə",
+            "thursday": "Cümə axşamı",
+            "friday": "Cümə",
+            "saturday": "Şənbə",
+            "sunday": "Bazar"
+          },
+          "workDay": "İş günü",
+          "restDay": "İstirahət",
+          "dayHoursAria": "{day} iş saatı",
+          "hoursUnit": "saat",
+          "workDaysStat": "İş günü",
+          "weeklyHoursStat": "Həftəlik saat",
+          "saved": "Qrafik saxlanıldı ✓",
+          "save": "Qrafiki yadda saxla"
+        },
+        "vacation": {
+          "title": "Məzuniyyət balansı",
+          "recalculate": "Yenidən hesabla",
+          "recalculating": "Hesablanır…",
+          "recalculated": "✓ Balans yenidən hesablandı",
+          "emptyTitle": "Məzuniyyət balansı yoxdur",
+          "emptyText": "İşçi üçün hələ məzuniyyət balansı yaradılmayıb.",
+          "summaryTitle": "Bütün illər üzrə cəmi",
+          "workYears": "{count} iş ili",
+          "totals": {
+            "entitled": "Ümumi hüquq",
+            "used": "İstifadə",
+            "compensated": "Kompensasiya",
+            "remaining": "Qalıq"
+          },
+          "byYears": "İş illəri üzrə ({count} il)",
+          "columns": {
+            "workYear": "İş ili",
+            "base": "Əsas",
+            "experience": "Staj",
+            "karabakh": "Qarabağ",
+            "child": "Uşaq",
+            "disabled": "Əlil",
+            "yearTotal": "İl üzrə cəmi",
+            "used": "İstifadə",
+            "comp": "Komp.",
+            "remaining": "Qalıq"
+          },
+          "note": "İşçinin məzuniyyət balansı işə başlama tarixinin ildönümünə əsasən hesablanır. İstifadə olunmayan günlər növbəti ilə keçir. Yaşıl nöqtə cari iş ilini göstərir."
+        },
+        "workHistory": {
+          "title": "Əvvəlki iş yerləri",
+          "add": "+ İş yeri əlavə et",
+          "note": "İşçinin bu təşkilatdan əvvəlki iş yerləri. Burada daxil edilən müddətlər ümumi iş stajının hesablanmasına daxil olur.",
+          "emptyTitle": "Əvvəlki iş yeri qeydə alınmayıb",
+          "emptyText": "Staj düzgün hesablansın deyə işçinin əvvəlki iş yerlərini əlavə edin.",
+          "ongoing": "davam edir",
+          "deleteConfirm": "{name} qeydi silinsin?",
+          "modalTitle": "Əvvəlki iş yeri",
+          "company": "Təşkilat",
+          "position": "Vəzifə",
+          "startDate": "Başlanğıc tarixi",
+          "endDate": "Bitmə tarixi",
+          "notes": "Qeyd"
+        },
+        "education": {
+          "title": "Təhsil",
+          "add": "+ Təhsil əlavə et",
+          "note": "İşçinin bitirdiyi və ya davam etdirdiyi təhsil müəssisələri, diplom məlumatları.",
+          "emptyTitle": "Təhsil qeydi yoxdur",
+          "emptyText": "İşçinin təhsil müəssisəsini və diplom məlumatlarını əlavə edin.",
+          "ongoing": "davam edir",
+          "fallback": "Təhsil",
+          "deleteConfirm": "{name} qeydi silinsin?",
+          "diploma": "Diplom:",
+          "registerNumber": "Qeydiyyat №:",
+          "modalTitle": "Təhsil məlumatı",
+          "institution": "Təhsil ocağı",
+          "level": "Təhsil səviyyəsi",
+          "faculty": "Fakültə",
+          "specialty": "İxtisas",
+          "startDate": "Başlanğıc",
+          "endDate": "Bitmə",
+          "diplomaNumber": "Diplomun seriya və nömrəsi",
+          "registerNumberLabel": "Qeydiyyat nömrəsi",
+          "institutionRequired": "Təhsil ocağı seçilməlidir."
+        },
+        "documents": {
+          "applications": "Ərizələr",
+          "addApplication": "+ Yeni ərizə",
+          "noApplicationsTitle": "Ərizə yoxdur",
+          "noApplicationsText": "Bu işçiyə aid ərizə hələ yaradılmayıb.",
+          "orders": "Əmrlər",
+          "addOrder": "+ Yeni əmr",
+          "noOrdersTitle": "Əmr yoxdur",
+          "noOrdersText": "Bu işçiyə aid əmr hələ yaradılmayıb.",
+          "columns": {
+            "no": "№",
+            "kind": "Növ",
+            "date": "Tarix",
+            "status": "Status"
+          },
+          "pending": "Gözləmədə",
+          "converted": "Əmrə çevrilib",
+          "convertedWithOrder": "Əmrə çevrilib · №{number} →",
+          "openOrder": "Əlaqəli əmri aç"
+        },
+        "payments": {
+          "title": "Maaş Ödənişləri",
+          "note": "{name} üçün bütün maaş ödənişləri: avtomatik payroll, manual ödənişlər və məzuniyyət haqqı.",
+          "payslipTab": "Maaş Ödənişləri (Payslip)",
+          "vacationTab": "Məzuniyyət Ödənişləri",
+          "payslips": {
+            "emptyTitle": "Payslip yoxdur",
+            "emptyText": "Bu işçi üçün hələ əmək haqqı hesablanmayıb.",
+            "columns": {
+              "period": "Dövr",
+              "baseSalary": "Baza maaş",
+              "bonus": "Bonus",
+              "adjustment": "Düzəliş",
+              "gross": "Gross",
+              "net": "Xalis",
+              "employerCost": "İşəgötürən xərci",
+              "status": "Status",
+              "actions": "Əməliyyatlar"
+            },
+            "paid": "Ödənilib",
+            "pay": "Ödə",
+            "payTitle": "Əmək Haqqını Ödə",
+            "baseSalaryLabel": "Baza maaş:",
+            "bonusLabel": "Bonus:",
+            "adjustmentLabel": "Düzəliş:",
+            "grossLabel": "Gross:",
+            "netLabel": "Xalis:",
+            "employerCostLabel": "İşəgötürən xərci:",
+            "paymentMethod": "Ödəniş üsulu",
+            "paying": "Ödənilir…",
+            "paySubmit": "Ödəniş et"
+          },
+          "vacationPays": {
+            "emptyTitle": "Məzuniyyət ödənişi yoxdur",
+            "emptyText": "İşçiyə hələ məzuniyyət əmri verilməyib və ya məzuniyyət ödənişi yaradılmayıb.",
+            "columns": {
+              "vacationPeriod": "Məzuniyyət dövrü",
+              "days": "Günlər",
+              "avgMonthly": "Orta aylıq",
+              "avgDaily": "Orta günlük",
+              "amount": "Məbləğ",
+              "dueDate": "Son ödəmə",
+              "status": "Status",
+              "actions": "Əməliyyatlar"
+            },
+            "overdue": "(gecikdi)",
+            "pay": "Ödə",
+            "payTitle": "Məzuniyyət Haqqını Ödə",
+            "vacationLabel": "Məzuniyyət:",
+            "daysLabel": "Günlər:",
+            "avgMonthlyLabel": "Orta aylıq maaş:",
+            "avgDailyLabel": "Orta günlük:",
+            "dueDateLabel": "Son ödəmə:",
+            "amountLabel": "Məbləğ:",
+            "paymentMethod": "Ödəniş üsulu",
+            "paying": "Ödənilir…",
+            "paySubmit": "Ödəniş et"
+          },
+          "salaryPayments": {
+            "emptyTitle": "Manual ödəniş yoxdur",
+            "emptyText": "İşçiyə hələ fərdi maaş ödənişi edilməyib.",
+            "columns": {
+              "date": "Tarix",
+              "period": "Dövr (Ay/İl)",
+              "baseSalary": "Baza maaş",
+              "bonuses": "Bonuslar",
+              "adjustments": "Düzəlişlər",
+              "total": "Ümumi məbləğ",
+              "paymentMethod": "Ödəniş üsulu",
+              "status": "Status"
+            },
+            "monthYear": "{month}/{year}"
+          }
+        }
+      }
+    }
+  }
+}

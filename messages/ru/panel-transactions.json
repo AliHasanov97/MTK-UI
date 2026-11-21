@@ -1,0 +1,121 @@
+{
+  "panel": {
+    "transactions": {
+      "title": "Транзакции",
+      "badge": "Автоматический журнал",
+      "lead": "Оплаты жителей автоматически попадают в журнал как записи о доходах, а отменённая оплата создаёт запись о возврате.",
+      "note": "Записи, возникшие из оплат жителей или поставщиков, создаются автоматически и не могут быть удалены — при отмене оплаты прежняя запись не удаляется, а добавляется обратная (возвратная) запись. Прямые расходы и доходы, не привязанные к поставщику или договору, вносятся в разделах «Ввод расходов» и «Дополнительные доходы».",
+      "summary": {
+        "income": "Поступление",
+        "expense": "Расход",
+        "net": "Сальдо",
+        "count": "{count, plural, one {# операция} few {# операции} many {# операций} other {# операции}}",
+        "periodAll": "Весь период",
+        "periodFromBeginning": "с начала",
+        "periodUntilToday": "по сегодня",
+        "periodRange": "{from} – {to}"
+      },
+      "quickRange": {
+        "currentMonth": "Этот месяц",
+        "previousMonth": "Прошлый месяц",
+        "currentYear": "Этот год",
+        "all": "Все"
+      },
+      "filters": {
+        "startDate": "Начало",
+        "endDate": "Конец",
+        "search": "Поиск",
+        "searchPlaceholder": "По категории или примечанию…",
+        "kindAria": "Тип операции",
+        "category": "Категория",
+        "kind": {
+          "all": "Все",
+          "income": "Доход",
+          "expense": "Расход"
+        }
+      },
+      "table": {
+        "title": "Операции",
+        "clearCategory": "Сбросить фильтр категорий ({count})",
+        "count": "{count, plural, one {# запись} few {# записи} many {# записей} other {# записи}}",
+        "emptyTitle": "В этом диапазоне транзакций нет",
+        "emptyText": "Расширьте диапазон дат или очистите поиск.",
+        "openDocument": "Открыть связанный документ",
+        "columns": {
+          "date": "Дата",
+          "kind": "Тип",
+          "category": "Категория",
+          "note": "Примечание",
+          "amount": "Сумма (₼)",
+          "creator": "Создал"
+        },
+        "monthMeta": "{count, plural, one {# операция} few {# операции} many {# операций} other {# операции}} · Поступление {income} · Расход {expense}",
+        "monthNet": "Сальдо {amount}"
+      },
+      "direction": {
+        "Income": "Доход",
+        "Expense": "Расход"
+      },
+      "method": {
+        "Cash": "Наличные",
+        "BankTransfer": "Банковский перевод",
+        "Card": "Карта"
+      },
+      "paymentStatus": {
+        "Pending": "Ожидает",
+        "Completed": "Завершено"
+      },
+      "purchaseStatus": {
+        "0": "Подготовка",
+        "1": "Принято",
+        "2": "Отменено"
+      },
+      "purchaseStatusUnknown": "Неизвестно",
+      "modal": {
+        "titlePurchase": "Накладная закупки",
+        "titleVendorPayment": "Оплата поставщику",
+        "titleResidentPayment": "Оплата жителя",
+        "titleTransaction": "Документ операции",
+        "transactionHeading": "Данные операции",
+        "date": "Дата",
+        "kind": "Тип",
+        "category": "Категория",
+        "amount": "Сумма",
+        "description": "Описание",
+        "loading": "Загрузка связанного документа…",
+        "purchaseHeading": "Накладная закупки {number}",
+        "preparingPdf": "Подготовка PDF…",
+        "downloadPdf": "Скачать PDF",
+        "purchaseDetails": "Детали закупки",
+        "vendor": "Поставщик",
+        "vendorFallback": "Поставщик",
+        "status": "Статус",
+        "total": "Итого",
+        "note": "Примечание",
+        "purchaseColumns": {
+          "nomenclature": "Номенклатура",
+          "quantity": "Количество",
+          "unitPrice": "Цена за единицу",
+          "amount": "Сумма"
+        },
+        "nomenclatureFallback": "Номенклатура",
+        "paymentHeading": "Данные оплаты",
+        "openingReceipt": "Открытие квитанции…",
+        "viewReceipt": "Открыть квитанцию",
+        "receiptNumber": "№ квитанции",
+        "payer": "Плательщик",
+        "property": "Связанный объект",
+        "generalPayment": "Общая оплата",
+        "paymentDate": "Дата",
+        "paymentMethod": "Способ оплаты",
+        "allocationColumns": {
+          "property": "Объект",
+          "period": "Период",
+          "charge": "Начисление",
+          "paid": "Оплачено"
+        },
+        "monthlyFee": "Ежемесячная плата"
+      }
+    }
+  }
+}

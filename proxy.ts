@@ -1,12 +1,17 @@
-import { NextResponse, type NextRequest } from "next/server";
+import createIntlMiddleware from "next-intl/middleware";
+import type { NextRequest } from "next/server";
+import { routing } from "./i18n/routing";
 
 /**
- * Təhlükəsizlik başlıqları: statik olanlar `next.config.ts`-dədir, CSP isə burada
- * qurulur — çünki nonce hər sorğu üçün təzə olmalıdır (bax: TEHLUKESIZLIK.md, Mərhələ 2).
+ * İki iş bir yerdə:
+ *  1) Dil routingi (next-intl) — prefikssiz yolun /az və ya /ru-ya yönləndirilməsi.
+ *  2) CSP — nonce hər sorğu üçün təzə olmalıdır (bax: TEHLUKESIZLIK.md, Mərhələ 2).
  *
  * `CSP_ENFORCE=1` olana qədər başlıq `Content-Security-Policy-Report-Only` kimi
  * göndərilir: heç nə bloklanmır, yalnız pozuntular hesabat verilir.
  */
+
+const handleI18nRouting = createIntlMiddleware(routing);
 
 function originOf(value: string | undefined) {
   if (!value) return "";
@@ -58,24 +63,33 @@ export function proxy(request: NextRequest) {
   const isDev = process.env.NODE_ENV !== "production";
   const csp = buildCsp(nonce, isDev);
 
-  const requestHeaders = new Headers(request.headers);
-  requestHeaders.set("x-nonce", nonce);
-  requestHeaders.set("Content-Security-Policy", csp);
+  // next-intl gələn request başlıqlarını klonlayıb server komponentlərinə ötürür —
+  // ona görə nonce-u məhz burada yazırıq (layout `headers()` ilə oxuyur).
+  request.headers.set("x-nonce", nonce);
+  request.headers.set("Content-Security-Policy", csp);
+  // Qlobal 404 səhifəsi (`app/global-not-found.tsx`) layout-suz işlədiyi üçün
+  // dili yalnız buradan öyrənə bilir.
+  request.headers.set("x-pathname", request.nextUrl.pathname);
 
-  const response = NextResponse.next({ request: { headers: requestHeaders } });
+  const response = handleI18nRouting(request);
+
   const headerName =
     process.env.CSP_ENFORCE === "1"
       ? "Content-Security-Policy"
       : "Content-Security-Policy-Report-Only";
+  // Yönləndirmə (məs. / → /az) cavabında da CSP başlığı olur — zərəri yoxdur,
+  // əksinə, brauzer ilk cavabdan təhlükəsizlik siyasətini görür.
   response.headers.set(headerName, csp);
+
   return response;
 }
 
 export const config = {
   matcher: [
     {
-      // API, statik fayllar və prefetch-lər CSP-yə ehtiyac duymur.
-      source: "/((?!api|_next/static|_next/image|favicon.ico).*)",
+      // API, statik fayllar (nöqtəli yollar: sitemap.xml, robots.txt, ikonlar) və
+      // prefetch-lər dil routinginə ehtiyac duymur.
+      source: "/((?!api|_next|_vercel|.*\\..*).*)",
       missing: [
         { type: "header", key: "next-router-prefetch" },
         { type: "header", key: "purpose", value: "prefetch" },

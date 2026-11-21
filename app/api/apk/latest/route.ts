@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { getLatestApk } from "../../../lib/apkRelease";
+import { getLatestApk } from "@/lib/apkRelease";
 
 export const dynamic = "force-dynamic";
 

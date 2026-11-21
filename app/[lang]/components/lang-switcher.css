@@ -1,0 +1,29 @@
+/* Dil seçimi: qlobus + kod düyməsi və dropdown. */
+.lang-select{position:relative;display:inline-flex;flex-shrink:0}
+
+.lang-select-trigger{display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 9px 0 10px;border:1px solid #dfe5dc;border-radius:8px;background:#fff;color:#162522;font:inherit;font-size:11.5px;font-weight:700;letter-spacing:.08em;line-height:1;cursor:pointer;transition:background .2s,border-color .2s}
+.lang-select-trigger:hover{background:#f5f6f2}
+.lang-select-trigger:focus-visible{outline:2px solid #345c4a;outline-offset:2px}
+.lang-select-globe{color:#6b7771;flex:none}
+.lang-select-current{transform:translateY(.5px)}
+.lang-select-caret{font-size:10px;color:#8a958f;line-height:1;transform:translateY(-1px)}
+
+.lang-select-menu{position:absolute;top:calc(100% + 8px);right:0;z-index:120;display:flex;flex-direction:column;gap:2px;min-width:200px;padding:6px;background:#fff;border:1px solid #dfe5dc;border-radius:10px;box-shadow:0 14px 34px rgba(22,37,34,.16)}
+.lang-select-item{display:flex;align-items:center;gap:10px;width:100%;padding:9px 10px;border:0;border-radius:7px;background:transparent;font:inherit;font-size:13px;color:#162522;text-align:left;cursor:pointer;transition:background .15s}
+.lang-select-item:hover{background:#f2f4ee}
+.lang-select-item:focus-visible{outline:2px solid #345c4a;outline-offset:-2px}
+.lang-select-item[aria-checked=true]{background:#eef4e8;font-weight:700}
+.lang-select-code{flex:none;width:24px;font-size:10.5px;font-weight:800;letter-spacing:.09em;color:#6b7771}
+.lang-select-name{flex:1}
+.lang-select-check{flex:none;width:14px;color:#345c4a;font-weight:800;text-align:center}
+
+html[data-theme=dark] .lang-select-trigger{background:#16231e;border-color:#24362e;color:#e8efe9}
+html[data-theme=dark] .lang-select-trigger:hover{background:#1f322a}
+html[data-theme=dark] .lang-select-globe{color:#9fb0a6}
+html[data-theme=dark] .lang-select-caret{color:#8fa398}
+html[data-theme=dark] .lang-select-menu{background:#16231e;border-color:#24362e;box-shadow:0 14px 34px rgba(0,0,0,.5)}
+html[data-theme=dark] .lang-select-item{color:#e8efe9}
+html[data-theme=dark] .lang-select-item:hover{background:#1f322a}
+html[data-theme=dark] .lang-select-item[aria-checked=true]{background:#1c3329}
+html[data-theme=dark] .lang-select-code{color:#8fa398}
+html[data-theme=dark] .lang-select-check{color:#8fd1ab}

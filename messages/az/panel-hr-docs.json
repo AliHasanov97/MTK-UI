@@ -1,0 +1,228 @@
+{
+  "panel": {
+    "hr": {
+      "requests": {
+        "title": "Ərizələr",
+        "lead": "İşçilərin məzuniyyət, icazə, vəzifə dəyişikliyi və digər ərizələri.",
+        "newRequest": "Yeni ərizə",
+        "clearFiltersCount": "Filtrləri təmizlə ({count})",
+        "applicationNo": "Ərizə №",
+        "employeeOrApplicant": "İşçi / namizəd",
+        "createdBy": "Yaradan",
+        "openRelatedOrder": "Əlaqəli əmri aç",
+        "convertedToOrderWithNumber": "Əmrə çevrilib · №{number}",
+        "convertedToOrder": "Əmrə çevrilib",
+        "types": {
+          "JobApplication": "Vakansiyaya müraciət",
+          "ChangeOfPosition": "Vəzifə dəyişikliyi",
+          "VacationCompensation": "Məzuniyyət əvəzi",
+          "UnpaidLeave": "Ödənişsiz məzuniyyət",
+          "Vacation": "Əmək məzuniyyəti",
+          "EducationLeave": "Təhsil məzuniyyəti",
+          "EmploymentStatusChange": "İş rejimi dəyişikliyi",
+          "VacationReturn": "Məzuniyyətdən geri çağırma"
+        },
+        "status": {
+          "PendingApproval": "Gözləmədə",
+          "ConvertedToOrder": "Əmrə çevrilib"
+        }
+      },
+      "orders": {
+        "title": "Əmrlər",
+        "lead": "İşə qəbul, məzuniyyət, mükafat, cərimə və digər əmrlərin siyahısı.",
+        "newOrder": "Yeni əmr",
+        "clearFiltersCount": "Filtrləri təmizlə ({count})",
+        "orderNo": "Əmr №",
+        "employeeOrApplicant": "İşçi / namizəd",
+        "createdBy": "Yaradan",
+        "allEmployees": "Bütün işçilər",
+        "types": {
+          "Employment": "İşə qəbul",
+          "ChangeOfPosition": "Vəzifə dəyişikliyi",
+          "UnexcusedAbsence": "İcazəsiz qeyb",
+          "Warning": "Xəbərdarlıq",
+          "VacationCompensation": "Məzuniyyət əvəzi",
+          "UnpaidLeave": "Ödənişsiz məzuniyyət",
+          "Vacation": "Əmək məzuniyyəti",
+          "EducationLeave": "Təhsil məzuniyyəti",
+          "Reprimand": "Töhmət",
+          "SevereReprimand": "Ciddi töhmət",
+          "Bonus": "Mükafat",
+          "WorkOnNonWorkday": "İstirahət/bayram günü işi",
+          "EmploymentStatusChange": "İş rejimi dəyişikliyi",
+          "VacationReturn": "Məzuniyyətdən geri çağırma"
+        }
+      },
+      "timesheet": {
+        "title": "Tabel",
+        "lead": "İşçilərin aylıq iş vaxtının uçotu tabeli.",
+        "prevMonth": "Əvvəlki ay",
+        "nextMonth": "Növbəti ay",
+        "month": "Ay",
+        "year": "İl",
+        "thisMonth": "Bu ay",
+        "exportExcel": "Excel-ə yüklə",
+        "exporting": "Hazırlanır…",
+        "employees": "İşçi",
+        "calendarDays": "Təqvim günü",
+        "weekendDays": "Şənbə və bazar",
+        "normWorkingDays": "İş günü norması",
+        "employee": "İşçi",
+        "normHeader": "Norma",
+        "actualHeader": "Faktiki",
+        "vacationHeader": "Məzuniyyət",
+        "daysHours": "gün / saat",
+        "days": "gün",
+        "noEmployees": "Bu ay üçün işçi yoxdur.",
+        "cellTitle": "{date} · {hours} saat",
+        "legend": {
+          "workRest": "İş və istirahət",
+          "leaves": "Məzuniyyətlər",
+          "other": "Digər",
+          "weekendTitle": "Həftə sonu",
+          "weekendChip": "Şən · B",
+          "weekendHint": "Şənbə və bazar sütunları narıncı fonla seçilir"
+        },
+        "codes": {
+          "İ": "İş günü (altında iş saatı)",
+          "Q": "Qeyri-iş günü (istirahət)",
+          "B": "Bayram / hüzn günü",
+          "H": "Bayram / hüzn günü",
+          "M": "Əmək məzuniyyəti",
+          "TM": "Təhsil məzuniyyəti",
+          "ÖM": "Ödənişsiz məzuniyyət",
+          "Y": "Sosial məzuniyyət",
+          "X": "Xəstəlik vərəqəsi",
+          "E": "Ezamiyyət",
+          "İG": "İşə gəlməmə (üzrsüz)"
+        },
+        "months": [
+          "Yanvar",
+          "Fevral",
+          "Mart",
+          "Aprel",
+          "May",
+          "İyun",
+          "İyul",
+          "Avqust",
+          "Sentyabr",
+          "Oktyabr",
+          "Noyabr",
+          "Dekabr"
+        ],
+        "weekdays": ["B", "B.e", "Ç.a", "Çər", "C.a", "Cüm", "Şən"]
+      },
+      "calendar": {
+        "title": "İstehsalat təqvimi",
+        "lead": "Bayram və qeyri-iş günləri. Tabel və məzuniyyət müddəti bu təqvimə əsasən hesablanır.",
+        "prevYear": "Əvvəlki il",
+        "nextYear": "Növbəti il",
+        "workWeekAria": "İş həftəsi",
+        "scheduleTab": "{days} günlük iş həftəsi",
+        "bulkAdd": "Toplu əlavə et",
+        "addDay": "Gün əlavə et",
+        "workingDays": "İş günü",
+        "nonWorkingDays": "Qeyri-iş günü",
+        "markedDays": "Qeyd olunmuş gün",
+        "workingDaysSchedules": "İş günü: {five} / {six} günlük",
+        "confirmDelete": "{date} — «{name}» silinsin?",
+        "legend": {
+          "holiday": "Bayram",
+          "replacement": "Əvəz iş günü",
+          "nonWorking": "Qeyri-iş günü (qeyd)",
+          "weekend": "Həftə sonu",
+          "hint": "Gün üzərinə klikləyərək əlavə edin və ya redaktə edin"
+        },
+        "monthSummary": "<b>{working}</b> iş günü · {nonWorking} qeyri-iş",
+        "entryTitle": "{name} · {type}",
+        "noEntries": "Qeyd yoxdur",
+        "scheduleDays": "{days} gün",
+        "dayTypes": {
+          "1": {
+            "label": "Bayram",
+            "hint": "Bayram və ya hüzn günü — qeyri-iş günü"
+          },
+          "2": {
+            "label": "İş günü",
+            "hint": "İstirahət gününün əvəzinə işlənən gün"
+          },
+          "3": {
+            "label": "Qeyri-iş günü",
+            "hint": "Əlavə istirahət günü"
+          }
+        },
+        "dayType": "Gün növü",
+        "dayTypeAria": "Gün növü",
+        "scheduleAria": "İş qrafiki",
+        "scheduleAll": "Hamıya",
+        "scheduleOnly": "Yalnız {days} günlük",
+        "editDayTitle": "Təqvim gününü redaktə et",
+        "newDayTitle": "Yeni təqvim günü",
+        "namePlaceholder": "Məs. Novruz bayramı",
+        "appliesTo": "Hansı iş qrafikinə tətbiq olunur",
+        "reasonOptional": "Səbəb (ixtiyari)",
+        "bulkTitle": "Təqvim günlərini toplu əlavə et",
+        "start": "Başlanğıc",
+        "endOptional": "Bitmə (boşdursa 1 gün)",
+        "end": "Bitmə",
+        "addRow": "Sətir əlavə et",
+        "deleteRow": "Sətri sil",
+        "totalDays": "Cəmi {count} gün",
+        "skipNote": "Artıq mövcud tarixlər atlanır.",
+        "endBeforeStart": "Bitmə tarixi başlanğıc tarixindən əvvəl ola bilməz",
+        "bulkSaved": "{created} gün əlavə edildi.",
+        "bulkSavedSkipped": "{created} gün əlavə edildi, {skipped} gün artıq mövcud olduğu üçün atlandı.",
+        "months": [
+          "Yanvar",
+          "Fevral",
+          "Mart",
+          "Aprel",
+          "May",
+          "İyun",
+          "İyul",
+          "Avqust",
+          "Sentyabr",
+          "Oktyabr",
+          "Noyabr",
+          "Dekabr"
+        ],
+        "weekdays": ["B.e", "Ç.a", "Çər", "C.a", "Cüm", "Şən", "Baz"]
+      },
+      "dictionaries": {
+        "title": "Lüğətlər",
+        "lead": "İşçi kartı, ərizə və əmrlərdə seçim kimi istifadə olunan vəzifələr və təhsil ocaqları.",
+        "navAria": "Lüğətlər",
+        "sections": {
+          "jobs": {
+            "title": "Vəzifələr",
+            "hint": "İşçi kartı, ərizə və əmrlərdə seçilən vəzifələr"
+          },
+          "institutions": {
+            "title": "Təhsil ocaqları",
+            "hint": "Universitet və kolleclər — işçinin təhsil qeydləri üçün"
+          }
+        },
+        "newJob": "Yeni vəzifə",
+        "newInstitution": "Yeni təhsil ocağı",
+        "searchJobs": "Vəzifə axtar…",
+        "searchInstitutions": "Təhsil ocağı axtar…",
+        "resultsCount": "{count} nəticə",
+        "noResults": "Nəticə tapılmadı",
+        "changeSearch": "Axtarış sözünü dəyişin.",
+        "jobsEmptyTitle": "Vəzifələr siyahısı boşdur",
+        "institutionsEmptyTitle": "Təhsil ocaqları siyahısı boşdur",
+        "emptyHint": "İlk qeydi əlavə etmək üçün yuxarıdakı düymədən istifadə edin.",
+        "confirmDeleteJob": "«{name}» vəzifəsi silinsin?",
+        "confirmDeleteInstitution": "«{name}» silinsin?",
+        "editJob": "Vəzifəni redaktə et",
+        "editInstitution": "Təhsil ocağını redaktə et",
+        "jobName": "Vəzifənin adı",
+        "institutionName": "Təhsil ocağının adı",
+        "institutionTypes": {
+          "1": "Ali məktəb",
+          "2": "Kollec"
+        }
+      }
+    }
+  }
+}

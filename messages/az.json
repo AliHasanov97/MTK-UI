@@ -1,0 +1,3403 @@
+{
+  "meta": {
+    "description": "Məhəllədəki binalar, mənzillər, kommunal hesablar, maliyyə, inventar və işçi heyəti üçün vahid idarəetmə sistemi.",
+    "brandSubtitle": "İdarəetmə sistemi"
+  },
+  "common": {
+    "loading": "Yüklənir…",
+    "back": "← Geri qayıt",
+    "home": "Ana səhifə",
+    "homeAria": "{name} ana səhifə",
+    "retry": "Yenidən cəhd et",
+    "panel": "Panelə keç",
+    "done": "Əməliyyat yerinə yetirildi.",
+    "errorCode": "Xəta kodu: {code}",
+    "errorCodeLabel": "Xəta kodu",
+    "themeToggleAria": "İşıqlı / tund rejimi dəyiş",
+    "themeTitle": "İşıqlı / tund rejim",
+    "backToTop": "Yuxarı qayıt",
+    "contentAzOnly": "Xəbər məzmunu hazırda yalnız Azərbaycan dilindədir.",
+    "fallbackColumn": "Məlumat"
+  },
+  "lang": {
+    "label": "Dil",
+    "az": "AZ",
+    "ru": "RU",
+    "azName": "Azərbaycanca",
+    "ruName": "Русский"
+  },
+  "nav": {
+    "mainMenu": "Əsas menyu",
+    "mobileMenu": "Mobil menyu",
+    "home": "Əsas",
+    "breadcrumb": "Səhifə yolu",
+    "sistem": "Sistem",
+    "telimat": "Təlimat",
+    "xeberler": "Xəbərlər",
+    "haqqimizda": "Haqqımızda",
+    "faq": "FAQ",
+    "elaqe": "Əlaqə"
+  },
+  "video": {
+    "play": "Oynat",
+    "pause": "Fasilə ver",
+    "replay": "Videonu yenidən oynat",
+    "playVideo": "Videonu oynat",
+    "position": "Video mövqeyi",
+    "unmute": "Səsi aç",
+    "mute": "Səsi söndür",
+    "fullscreen": "Tam ekran",
+    "exitFullscreen": "Tam ekrandan çıx",
+    "loadError": "Video yüklənmədi. YouTube bağlantısını və embed icazəsini yoxlayın."
+  },
+  "confirm": {
+    "deleteTitle": "Silməni təsdiqləyin",
+    "cancelTitle": "Ləğvi təsdiqləyin",
+    "defaultTitle": "Təsdiq tələb olunur",
+    "deleteConfirm": "Bəli, sil",
+    "cancelConfirm": "Bəli, ləğv et",
+    "defaultConfirm": "Bəli, təsdiqlə",
+    "no": "Xeyr"
+  },
+  "assistant": {
+    "title": "AI köməkçi",
+    "subtitle": "Mənzil, borc və ödənişlər barədə soruşun",
+    "newConversation": "Yeni söhbət",
+    "clearTitle": "Söhbəti təmizlə",
+    "close": "Bağla",
+    "openAria": "AI köməkçini aç",
+    "closeAria": "AI köməkçini bağla",
+    "fabLabel": "AI köməkçi",
+    "fabClose": "Bağla",
+    "closeChatAria": "Söhbəti bağla",
+    "conversationAria": "Söhbət",
+    "emptyTitle": "Necə kömək edə bilərəm?",
+    "emptyText": "Mənzil nömrəsi, sahibin adı və ya məbləğ yazmaq kifayətdir.",
+    "suggestions": [
+      "290 saylı mənzilin borcu nə qədərdir?",
+      "Bu ay nə qədər ödəniş yığılıb?",
+      "Hazırkı tariflər hansılardır?",
+      "Kassada nə qədər pul var?"
+    ],
+    "thinkingAria": "Cavab hazırlanır",
+    "downloading": "Yüklənir…",
+    "downloadPdf": "PDF yüklə",
+    "closeDownloadAria": "Yükləmə kartını bağla",
+    "inputPlaceholder": "Məsələn: 290 saylı mənzil 100 manat ödəniş etdi",
+    "inputAria": "Mesajınız",
+    "micStopAria": "Səsi dayandır",
+    "micStartAria": "Səslə yaz",
+    "micStopTitle": "Dayandır",
+    "micStartTitle": "Səslə yaz",
+    "sendAria": "Göndər",
+    "sendTitle": "Göndər (Enter)",
+    "listening": "Dinlənirəm… danışın",
+    "hintEnter": "Enter — göndər",
+    "hintMic": "Mikrofon — səslə yaz",
+    "hintConfirm": "Ödəniş yalnız təsdiqlə qeydə alınır",
+    "cancel": "Ləğv et",
+    "confirm": "Təsdiq et",
+    "executing": "İcra olunur…",
+    "paymentIncomplete": "Ödəniş məlumatı natamamdır. Sualı yenidən verin.",
+    "actionIncomplete": "Əməliyyat məlumatı natamamdır. Sualı yenidən verin.",
+    "paymentRecorded": "Ödəniş qeydə alındı: {amount} ₼. Qəbzi aşağıdan yükləyə bilərsiniz.",
+    "receiptTitle": "Ödəniş qəbzi",
+    "receiptDownload": "Qəbzi yüklə (PDF)",
+    "done": "Əməliyyat yerinə yetirildi.",
+    "sessionExpired": "Sessiyanın müddəti bitdi. Yenidən daxil olun.",
+    "httpError": "Xəta baş verdi (HTTP {status}).",
+    "unexpectedError": "Gözlənilməz xəta baş verdi.",
+    "speechUnsupported": "Bu brauzer səslə yazmağı dəstəkləmir.",
+    "micError": "Mikrofonu işə salmaq mümkün olmadı.",
+    "micNotAllowed": "Mikrofona icazə verilmədi. Brauzer ayarlarından icazəni açın.",
+    "micBlocked": "Mikrofon bu brauzerdə bloklanıb.",
+    "micNotFound": "Mikrofon tapılmadı.",
+    "micNoSpeech": "Səs eşidilmədi — yenidən cəhd edin.",
+    "micNetwork": "Nitq tanıma xidmətinə qoşulmaq mümkün olmadı.",
+    "micLanguageUnsupported": "Bu dil brauzerdə səslə tanınmır.",
+    "micGenericError": "Səs tanınmadı. Yenidən cəhd edin."
+  },
+  "dateInput": {
+    "selectMonth": "Ay seçin",
+    "datePlaceholder": "gg.aa.iiii",
+    "openCalendar": "Kalendarı aç",
+    "selectDate": "Tarix seçimi",
+    "prevMonth": "Əvvəlki ay",
+    "prevYear": "Əvvəlki il",
+    "nextMonth": "Sonrakı ay",
+    "nextYear": "Sonrakı il",
+    "today": "Bu gün",
+    "thisMonth": "Bu ay",
+    "clear": "Təmizlə"
+  },
+  "editor": {
+    "write": "Yaz",
+    "preview": "Önizləmə",
+    "placeholder": "Mətni yazın. Alətlər zolağından formatlaşdırma əlavə edin.\nAbzasları boş sətirlə ayırın.",
+    "emptyPreview": "Önizləmə üçün mətn yazın.",
+    "tools": {
+      "bold": "Qalın (Ctrl+B)",
+      "italic": "Kursiv (Ctrl+I)",
+      "underline": "Altından xətt (Ctrl+U)",
+      "strike": "Üstündən xətt",
+      "h2": "Böyük başlıq",
+      "h3": "Kiçik başlıq",
+      "bulletList": "Markerli siyahı",
+      "numberedList": "Nömrəli siyahı",
+      "quote": "Sitat",
+      "link": "Link",
+      "image": "Şəkil (ünvan ilə)",
+      "hr": "Ayırıcı xətt"
+    },
+    "labels": {
+      "bulletList": "• Siyahı",
+      "numberedList": "1. Siyahı",
+      "quote": "❝ Sitat",
+      "link": "Link",
+      "image": "Şəkil"
+    },
+    "insert": {
+      "bold": "qalın mətn",
+      "italic": "kursiv mətn",
+      "underline": "mətn",
+      "strike": "mətn",
+      "h2": "Başlıq",
+      "h3": "Alt başlıq",
+      "bulletList": "bənd",
+      "numberedList": "bənd",
+      "quote": "sitat",
+      "link": "link mətni",
+      "image": "https://…"
+    }
+  },
+  "auth": {
+    "login": "Daxil ol",
+    "logout": "Çıxış",
+    "manageAccount": "Hesabı idarə et",
+    "panel": "Panelə keç",
+    "roleNone": "Rol təyin edilməyib",
+    "loginFailed": "Giriş uğursuz oldu",
+    "signingIn": "Giriş edilir…",
+    "pleaseWait": "Zəhmət olmasa gözləyin.",
+    "backHome": "Ana səhifəyə qayıt",
+    "callbackNoCode": "Giriş kodu tapılmadı.",
+    "callbackNoSession": "Giriş sessiyası bitib. Zəhmət olmasa yenidən cəhd edin.",
+    "callbackExchangeFailed": "Token mübadiləsi uğursuz oldu."
+  },
+  "notFound": {
+    "metaTitle": "Səhifə tapılmadı",
+    "title": "Səhifə tapılmadı",
+    "text": "Axtardığınız səhifə mövcud deyil, silinib və ya ünvanı dəyişib. Ünvanı yoxlayın və ya ana səhifəyə qayıdın.",
+    "usefulLinks": "Faydalı keçidlər",
+    "backHome": "Ana səhifəyə qayıt"
+  },
+  "error": {
+    "title": "Gözlənilməz xəta baş verdi",
+    "text": "Səhifəni yükləyərkən problem yarandı. Bu, müvəqqəti ola bilər, yenidən cəhd edin. Davam edərsə, idarəyə xəbər verin.",
+    "criticalTitle": "Sistemdə kritik xəta baş verdi",
+    "criticalText": "Səhifə yüklənə bilmədi. Yenidən cəhd edin; davam edərsə, bir qədər sonra qayıdın və ya idarəyə xəbər verin.",
+    "metaTitle": "Gözlənilməz xəta"
+  },
+  "panel": {
+    "users": {
+      "pages": {
+        "list": {
+          "title": "İstifadəçilər",
+          "lead": "Sistemdəki istifadəçiləri idarə edin, rol təyin edin."
+        }
+      },
+      "searchPlaceholder": "Axtar (ad, e-poçt, telefon)…",
+      "newUser": "+ Yeni istifadəçi",
+      "empty": "Nəticə tapılmadı.",
+      "table": {
+        "fullName": "Ad Soyad",
+        "email": "E-poçt",
+        "phone": "Telefon",
+        "status": "Status"
+      },
+      "actions": {
+        "roles": "Rollar"
+      },
+      "pagination": "{count, plural, one {Cəmi # istifadəçi} other {Cəmi # istifadəçi}} — səhifə {page}/{pages}",
+      "status": {
+        "Active": "Aktiv",
+        "Inactive": "Deaktiv",
+        "Blocked": "Bloklanıb",
+        "Pending": "Gözləmədə"
+      },
+      "delete": {
+        "title": "İstifadəçini sil",
+        "confirm": "«{name}» istifadəçisini silmək istədiyinizə əminsiniz?"
+      },
+      "form": {
+        "createTitle": "Yeni istifadəçi",
+        "editTitle": "İstifadəçini redaktə et",
+        "email": "E-poçt",
+        "firstName": "Ad",
+        "lastName": "Soyad",
+        "phone": "Telefon",
+        "password": "Şifrə"
+      },
+      "roles": {
+        "title": "{name} — rollar"
+      }
+    },
+    "roles": {
+      "pages": {
+        "list": {
+          "title": "Rollar",
+          "lead": "Sistem rollarını idarə edin."
+        }
+      },
+      "searchPlaceholder": "Rol axtar…",
+      "newRole": "+ Yeni rol",
+      "empty": "Rol tapılmadı.",
+      "table": {
+        "name": "Ad",
+        "description": "Təsvir",
+        "type": "Növ",
+        "active": "Aktiv"
+      },
+      "active": "Aktiv",
+      "inactive": "Deaktiv",
+      "roleTypes": {
+        "System": "Sistem",
+        "Custom": "Fərdi"
+      },
+      "form": {
+        "title": "Yeni rol",
+        "name": "Ad",
+        "description": "Təsvir"
+      },
+      "delete": {
+        "title": "Rolu sil",
+        "confirm": "«{name}» rolunu silmək istədiyinizə əminsiniz?"
+      }
+    },
+    "groups": {
+      "pages": {
+        "list": {
+          "title": "Qruplar",
+          "lead": "İstifadəçi qruplarını və onların rollarını idarə edin."
+        }
+      },
+      "newGroup": "+ Yeni qrup",
+      "empty": "Qrup tapılmadı.",
+      "table": {
+        "name": "Ad",
+        "description": "Təsvir"
+      },
+      "actions": {
+        "details": "Ətraflı"
+      },
+      "delete": {
+        "title": "Qrupu sil",
+        "confirm": "«{name}» qrupunu silmək istədiyinizə əminsiniz?"
+      },
+      "form": {
+        "title": "Yeni qrup",
+        "name": "Ad",
+        "description": "Təsvir"
+      },
+      "detail": {
+        "roles": "Rollar",
+        "noRoles": "Rol təyin edilməyib.",
+        "selectRole": "Rol seçin…",
+        "members": "Üzvlər",
+        "noMembers": "Üzv yoxdur.",
+        "removeMember": "Çıxar",
+        "selectUser": "İstifadəçi seçin…"
+      }
+    },
+    "news": {
+      "title": "Xəbərlər",
+      "lead": "Xəbər və elanları yaradın, redaktə edin, yayımlayın və silin. Yayımlananlar ictimai saytın “Xəbərlər” səhifəsində və ana səhifədə görünür.",
+      "newArticle": "+ Yeni xəbər",
+      "status": {
+        "Draft": "Qaralama",
+        "Published": "Yayımlanıb",
+        "Archived": "Arxivdə"
+      },
+      "searchPlaceholder": "Başlıq və ya məzmun üzrə axtar…",
+      "denied": "Bu bölməyə icazəniz yoxdur.",
+      "loadFailed": "Xəbər yüklənmədi. Yenidən cəhd edin.",
+      "empty": {
+        "title": "Xəbər yoxdur",
+        "filtered": "Bu süzgəclərə uyğun xəbər tapılmadı.",
+        "none": "İlk xəbəri yaratmaq üçün “+ Yeni xəbər” düyməsini basın."
+      },
+      "filesCount": "{count, plural, one {# fayl} other {# fayl}}",
+      "table": {
+        "article": "Xəbər",
+        "status": "Status",
+        "author": "Müəllif",
+        "publishedAt": "Yayım tarixi",
+        "views": "Baxış",
+        "actions": "Əməliyyat",
+        "language": "Dil"
+      },
+      "actions": {
+        "view": "Bax",
+        "publish": "Yayımla"
+      },
+      "pagination": "{count, plural, one {Cəmi # xəbər} other {Cəmi # xəbər}} — səhifə {page}/{pages}",
+      "delete": {
+        "title": "Xəbəri sil",
+        "confirm": "«{title}» xəbəri silinsin? Bu əməliyyat geri qaytarılmır."
+      },
+      "form": {
+        "createTitle": "Yeni xəbər",
+        "editTitle": "Xəbəri redaktə et",
+        "title": "Başlıq",
+        "summary": "Qısa məzmun",
+        "summaryPlaceholder": "Siyahıda və ana səhifədə göstərilən 1–2 cümlə",
+        "content": "Mətn",
+        "imageHint": "Şəkli mətnin içinə qoymaq üçün alətlər zolağındakı “Şəkil” düyməsindən istifadə edin (şəklin ünvanı ilə).",
+        "attachments": "Əlavə fayllar",
+        "deleteFileConfirm": "Silinsin?",
+        "download": "Endir",
+        "remove": "Çıxar",
+        "noFiles": "Bu xəbərə fayl əlavə olunmayıb.",
+        "addFile": "+ Fayl əlavə et",
+        "filesNoteNew": "Fayllar xəbər saxlanılanda yüklənir.",
+        "filesNoteEdit": "Fayllar “Yadda saxla” basılanda yüklənir.",
+        "filesPublic": "Xəbərə əlavə olunan bütün fayllar ictimaidir: saytda hər kəs endirə bilər.",
+        "tooBig": "«{name}» çox böyükdür (maksimum 20 MB).",
+        "uploadFailed": "Xəbər saxlanıldı, amma «{name}» yüklənmədi: {error}",
+        "saveDraft": "Qaralama kimi saxla",
+        "saveAndPublish": "Saxla və yayımla",
+        "language": "Xəbərin dili",
+        "languageHint": "İctimai saytda xəbər yalnız həmin dil seçildikdə görünür."
+      },
+      "languages": {
+        "az": "Azərbaycan dili",
+        "ru": "Rus dili"
+      }
+    },
+    "profile": {
+      "pages": {
+        "profile": {
+          "title": "Mənim profilim",
+          "lead": "Öz mənzil/qaraj və maliyyə məlumatlarınız."
+        }
+      },
+      "ownerNotFound": "Sizin adınıza bağlı sahib qeydi tapılmadı. Zəhmət olmasa idarəçi ilə əlaqə saxlayın.",
+      "active": "Aktiv",
+      "inactive": "Deaktiv",
+      "totalBalance": "Ümumi balans",
+      "lastPayment": "Son ödəniş",
+      "createdBy": "Əməliyyatı icra etdi: {name}",
+      "tabs": {
+        "apartments": "Mənzillərim",
+        "garages": "Qarajlarım",
+        "charges": "Haqlar",
+        "payments": "Ödənişlər"
+      },
+      "apartments": {
+        "title": "Mənzillərim",
+        "empty": "Adınıza heç bir mənzil qeydə alınmayıb."
+      },
+      "garages": {
+        "title": "Qarajlarım",
+        "empty": "Adınıza heç bir qaraj qeydə alınmayıb."
+      },
+      "table": {
+        "building": "Bina",
+        "number": "Nömrə",
+        "floor": "Mərtəbə",
+        "room": "Otaq",
+        "area": "Sahə (m²)",
+        "status": "Status",
+        "balance": "Balans",
+        "type": "Növ",
+        "note": "Qeyd"
+      },
+      "status": {
+        "Active": "Aktiv",
+        "Vacant": "Boş",
+        "InTransfer": "Köçürmədə",
+        "Inactive": "Deaktiv",
+        "UnderConstruction": "Tikintidə",
+        "UnderMaintenance": "Təmirdə"
+      },
+      "garageTypes": {
+        "OpenParking": "Açıq dayanacaq",
+        "CoveredGarage": "Örtülü qaraj",
+        "Storage": "Anbar yeri"
+      }
+    },
+    "administration": {
+      "pages": {
+        "index": {
+          "title": "Sistem idarəetməsi",
+          "lead": "Tezliklə burada əlavə sistem parametrləri olacaq."
+        }
+      },
+      "errors": {
+        "adminOnly": "Bu əməliyyat yalnız idarəçi (admin) üçündür."
+      },
+      "profile": {
+        "title": "Şirkət profili",
+        "lead": "Bu rekvizitlər əmək haqqı qəbzi, ödəniş qəbzi və əmr PDF-lərində, həmçinin saytın başlığında və altlığında göstərilir."
+      },
+      "notFound": {
+        "title": "Şirkət profili hələ qurulmayıb",
+        "manage": "Aşağıdakı məlumatları doldurub profili yaradın.",
+        "contact": "Profili qurmaq üçün admin ilə əlaqə saxlayın."
+      },
+      "fields": {
+        "companyName": "Şirkət adı",
+        "director": "Direktor",
+        "address": "Ünvan",
+        "email": "E-poçt",
+        "phone": "Telefon",
+        "workHours": "İş saatları"
+      },
+      "placeholders": {
+        "name": "Məs: Vahid MTK",
+        "director": "Ad Soyad Ata adı",
+        "address": "Küçə, bina",
+        "toBeAdded": "Əlavə olunacaq"
+      },
+      "saved": "✓ Dəyişikliklər saxlanıldı",
+      "createProfile": "Profili yarat",
+      "preview": {
+        "title": "SƏNƏDDƏ BELƏ GÖRÜNƏCƏK",
+        "ariaLabel": "Sənəddə görünüş"
+      }
+    },
+    "audit": {
+      "pages": {
+        "log": {
+          "title": "Dəyişiklik tarixçəsi",
+          "lead": "Sistemdə yaradılan, dəyişdirilən və silinən məlumatların tarixçəsi."
+        }
+      },
+      "filters": {
+        "module": "Modul",
+        "entity": "Nə dəyişib",
+        "action": "Əməliyyat",
+        "dateFrom": "Başlanğıc tarix",
+        "dateTo": "Son tarix"
+      },
+      "allEntities": "Nə dəyişib? (hamısı)",
+      "allActions": "Bütün əməliyyatlar",
+      "empty": "Nəticə tapılmadı.",
+      "entityTypeLine": "Obyekt növü: {type}",
+      "pagination": "{count, plural, one {Cəmi # qeyd} other {Cəmi # qeyd}} — səhifə {page}/{pages}",
+      "table": {
+        "date": "Tarix",
+        "entity": "Obyekt",
+        "action": "Əməliyyat",
+        "user": "İstifadəçi",
+        "field": "Sahə",
+        "previous": "Əvvəlki dəyər",
+        "new": "Yeni dəyər",
+        "value": "Dəyər"
+      },
+      "actions": {
+        "Created": "Yaradıldı",
+        "Updated": "Dəyişdirildi",
+        "Deleted": "Silindi"
+      },
+      "modules": {
+        "identity": "İdentifikasiya",
+        "buildings": "Binalar",
+        "payments": "Maliyyə və ödənişlər",
+        "hr": "HR",
+        "warehouse": "İnventar (anbar)"
+      },
+      "entities": {
+        "Charge": "Ödəniş tələbi",
+        "Payment": "Ödəniş",
+        "Contract": "Müqavilə",
+        "Rate": "Tarif",
+        "OwnerBalance": "Sahib balansı",
+        "Owner": "Sahib",
+        "Apartment": "Mənzil",
+        "Garage": "Qaraj",
+        "Building": "Bina",
+        "Section": "Bölmə",
+        "Floor": "Mərtəbə",
+        "Employee": "İşçi",
+        "User": "İstifadəçi",
+        "Role": "Rol",
+        "Invoice": "Hesab",
+        "Nomenclature": "İnventar",
+        "Purchase": "Alış",
+        "PaymentSource": "Ödəniş mənbəyi",
+        "Parent": "Valideyn"
+      },
+      "fields": {
+        "Amount": "Məbləğ",
+        "PaidAmount": "Ödənilmiş məbləğ",
+        "RateAmount": "Tarif məbləği",
+        "RateType": "Tarif növü",
+        "Period": "Dövr",
+        "Status": "Status",
+        "Description": "Açıqlama",
+        "IssuedOn": "Verilmə tarixi",
+        "CreatedAt": "Yaradılma tarixi",
+        "Name": "Ad",
+        "Title": "Başlıq",
+        "Email": "E-poçt",
+        "Phone": "Telefon",
+        "Number": "Nömrə",
+        "Note": "Qeyd",
+        "Date": "Tarix",
+        "StartDate": "Başlanğıc tarixi",
+        "EndDate": "Son tarix",
+        "Balance": "Balans"
+      },
+      "fieldWithId": "{name} (ID)",
+      "diff": {
+        "showTechnical": "Texniki məlumatları göstər",
+        "hideTechnical": "Texniki məlumatları gizlət",
+        "noData": "Əlavə məlumat yoxdur.",
+        "created": "Bu qeyd ilk dəfə yaradılıb. Əvvəlki dəyər yoxdur.",
+        "deleted": "Bu qeyd silinib. Silinməzdən əvvəlki dəyərlər:",
+        "noChanges": "Dəyişən sahə yoxdur.",
+        "changedFields": "Dəyişən sahələr ({count}):"
+      }
+    },
+    "appeals": {
+      "title": "Müraciətlər",
+      "titleMine": "Mənim müraciətlərim",
+      "leadStaff": "Sakinlərin müraciətlərini qəbul edin, həll edin.",
+      "leadOwner": "Problem, təklif və suallarınızı buradan göndərin və gedişatını izləyin.",
+      "newAppeal": "+ Yeni müraciət",
+      "statusAria": "Status",
+      "all": "Hamısı",
+      "allCategories": "Bütün kateqoriyalar",
+      "allPriorities": "Bütün prioritetlər",
+      "clearFilters": "Süzgəcləri təmizlə",
+      "errorTitle": "Xəta",
+      "loading": "Yüklənir…",
+      "emptyFilteredTitle": "Bu süzgəclərə uyğun müraciət yoxdur",
+      "emptyTitle": "Hələ müraciət yoxdur",
+      "emptyFilteredText": "Süzgəcləri dəyişin və ya təmizləyin.",
+      "emptyStaffText": "Sakinlər müraciət göndərəndə burada görünəcək.",
+      "emptyOwnerText": "Ehtiyacınız olanda ilk müraciətinizi göndərin.",
+      "sendFirst": "İlk müraciəti göndər",
+      "columns": {
+        "appeal": "Müraciət",
+        "category": "Kateqoriya",
+        "status": "Status",
+        "priority": "Prioritet",
+        "submitter": "Müraciətçi",
+        "comments": "Şərh",
+        "date": "Tarix"
+      },
+      "pagination": "Cəmi {count, plural, one {# müraciət} other {# müraciət}} — səhifə {page}/{pages}",
+      "status": {
+        "1": "Təqdim edilib",
+        "2": "İşlənir",
+        "3": "Həll edilib",
+        "4": "Bağlanıb",
+        "5": "Rədd edilib"
+      },
+      "category": {
+        "1": "Təmir-bərpa",
+        "2": "Texniki",
+        "3": "Maliyyə",
+        "4": "Təmizlik",
+        "5": "Təhlükəsizlik",
+        "6": "Dayanacaq",
+        "7": "Səs-küy",
+        "8": "Ümumi"
+      },
+      "priority": {
+        "1": "Normal",
+        "2": "Yüksək",
+        "3": "Təcili"
+      },
+      "denied": {
+        "list": "Bu bölməyə icazəniz yoxdur.",
+        "detail": "Bu müraciətə icazəniz yoxdur.",
+        "create": "Müraciət göndərməyə icazəniz yoxdur."
+      },
+      "create": {
+        "title": "Yeni müraciət",
+        "category": "Kateqoriya",
+        "titleLabel": "Başlıq",
+        "titlePlaceholder": "Məs: Liftin işləməməsi",
+        "description": "Təsvir",
+        "descriptionPlaceholder": "Problemi ətraflı izah edin: harada, nə vaxtdan, nə baş verir…",
+        "submitting": "Göndərilir…",
+        "submit": "Göndər"
+      },
+      "detail": {
+        "back": "← Müraciətlərə qayıt",
+        "notOpened": "Müraciət açılmadı",
+        "loading": "Yüklənir…",
+        "sentBy": "{name} tərəfindən {date} tarixində göndərilib",
+        "unknownSubmitter": "Naməlum",
+        "description": "Təsvir",
+        "conversation": "Yazışma ({count})",
+        "noComments": "Hələ şərh yoxdur.",
+        "closed": "Bu müraciət bağlanıb, yeni şərh əlavə etmək olmur.",
+        "commentAria": "Şərh",
+        "commentPlaceholder": "Şərh yazın…",
+        "sending": "Göndərilir…",
+        "send": "Göndər",
+        "fromSubmitter": "Müraciətçi",
+        "fromAdministration": "İdarə",
+        "info": "Məlumat",
+        "assignee": "Məsul şəxs",
+        "object": "Obyekt",
+        "apartment": "Mənzil {label}",
+        "garage": "Qaraj {label}",
+        "updatedAt": "Son yenilənmə",
+        "resolvedAt": "Həll edilib",
+        "closedAt": "Bağlanıb",
+        "manage": "İdarəetmə",
+        "changeStatus": "Statusu dəyiş",
+        "statusChanged": "Status dəyişdirildi"
+      }
+    },
+    "buildings": {
+      "pages": {
+        "apartments": {
+          "title": "Mənzillər",
+          "lead": "Bütün mənzillər və sahiblik məlumatları — bina üzrə filtrləyə bilərsiniz."
+        },
+        "buildingList": {
+          "title": "Binalar",
+          "lead": "Bütün binalar və yeni bina/mənzil yaratmaq."
+        },
+        "buildingDetail": {
+          "title": "Bina",
+          "lead": "Binanın təfərrüatları, mənzilləri və maliyyə vəziyyəti."
+        },
+        "apartmentDetail": {
+          "title": "Mənzil",
+          "lead": "Mənzilin təfərrüatları və mülkiyyət məlumatı."
+        },
+        "garages": {
+          "title": "Qarajlar",
+          "lead": "Bütün qarajlar və sahiblik məlumatları."
+        },
+        "garageDetail": {
+          "title": "Qaraj",
+          "lead": "Qarajın təfərrüatları və mülkiyyət məlumatı."
+        },
+        "owners": {
+          "title": "Sahiblər",
+          "lead": "Bütün mənzil sahibləri və əlaqə məlumatları."
+        },
+        "ownerDetail": {
+          "title": "Sahib",
+          "lead": "Mənzil sahibinin əlaqə məlumatları və mülkiyyət xülasəsi."
+        }
+      },
+      "building": "Bina",
+      "buildings": "Binalar",
+      "apartment": "Mənzil",
+      "apartments": "Mənzillər",
+      "garage": "Qaraj",
+      "garages": "Qarajlar",
+      "owner": "Sahib",
+      "owners": "Sahiblər",
+      "number": "Nömrə",
+      "floor": "Mərtəbə",
+      "room": "Otaq",
+      "roomCount": "Otaq sayı",
+      "area": "Sahə",
+      "areaSqm": "Sahə (m²)",
+      "ownerColumn": "Sahibi",
+      "noOwner": "Sahibsiz",
+      "floorLabel": "{floor}-cü mərtəbə",
+      "roomsLabel": "{count} otaqlı",
+      "areaValue": "{area} m²",
+      "createdBy": "Əməliyyatı icra etdi: {name}",
+      "createdByHeader": "Əməliyyatı icra etdi",
+      "creator": "Yaradan",
+      "balance": "Balans",
+      "totalBalance": "Ümumi balans",
+      "lastPayment": "Son ödəniş",
+      "openDebt": "Açıq borc",
+      "debt": "Borc",
+      "debtTag": "Borc",
+      "action": "Əməliyyat",
+      "percentOnly": "{percent}%",
+      "clearFilters": "Filtrləri təmizlə",
+      "clearFiltersCount": "Filtrləri təmizlə ({count})",
+      "backToApartments": "Mənzillərə qayıt",
+      "backToProfile": "Profilimə qayıt",
+      "backToBuildings": "Binalara qayıt",
+      "goToApartment": "Mənzilə keç →",
+      "denied": "İcazəniz yoxdur",
+      "apartmentNotYours": "Bu mənzil sizin adınıza qeydə alınmayıb.",
+      "garageNotYours": "Bu qaraj sizin adınıza qeydə alınmayıb.",
+      "apartmentNotFound": "Mənzil tapılmadı.",
+      "garageNotFound": "Qaraj tapılmadı.",
+      "ownerNotFound": "Sahib tapılmadı.",
+      "status": {
+        "Active": "Aktiv",
+        "Vacant": "Boş",
+        "InTransfer": "Köçürmədə",
+        "Inactive": "Deaktiv",
+        "UnderConstruction": "Tikintidə",
+        "UnderMaintenance": "Təmirdə"
+      },
+      "garageType": {
+        "OpenParking": "Açıq dayanacaq",
+        "CoveredGarage": "Örtülü qaraj",
+        "Storage": "Anbar yeri"
+      },
+      "buildingsList": {
+        "newBuilding": "+ Yeni bina",
+        "empty": "Hələ heç bir bina qeydə alınmayıb.",
+        "rowTitle": "Bina səhifəsinə keç",
+        "occupancyShort": "{owned} sahibli, {vacant} boş",
+        "noDebt": "Borc yoxdur",
+        "debtorsCount": "{count, plural, one {# borclu mənzil} other {# borclu mənzil}}"
+      },
+      "createBuilding": {
+        "title": "Yeni bina",
+        "street": "Küçə",
+        "city": "Şəhər",
+        "district": "Rayon"
+      },
+      "buildingHero": {
+        "scheme": "Sxem",
+        "apartmentTypes": "Mənzil tipləri",
+        "addApartment": "+ Mənzil",
+        "apartmentsStat": "Mənzil",
+        "ownedVacant": "Sahibli / boş",
+        "totalArea": "Ümumi sahə",
+        "openDebt": "Açıq borc",
+        "debtorApartments": "Borclu mənzil"
+      },
+      "apartmentsList": {
+        "searchPlaceholder": "Axtar (nömrə, bina, sahibi, status…)",
+        "totalPage": "Cəmi {count, plural, one {# mənzil} other {# mənzil}} — səhifə {page}/{pages}"
+      },
+      "apartmentsSection": {
+        "searchPlaceholder": "Axtar (mənzil nömrəsi, sahib…)",
+        "count": "{count, plural, one {# mənzil} other {# mənzil}}",
+        "debtor": "Borclu",
+        "clear": "Borcsuz",
+        "emptyBuilding": "Bu binada hələ mənzil yoxdur."
+      },
+      "scheme": {
+        "title": "{building} — bina sxemi",
+        "loading": "Sxem yüklənir…",
+        "loadFailed": "Mənzillər yüklənmədi.",
+        "empty": "Bu binada hələ mənzil yoxdur — sxem mənzil əlavə edildikdən sonra görünəcək.",
+        "modeAria": "Sxem rejimi",
+        "modeOwnership": "Sahiblik",
+        "modeDebt": "Borc",
+        "modeRooms": "Otaq sayı",
+        "categoryOwned": "Sahibli",
+        "categoryVacant": "Boş",
+        "categoryNoDebt": "Borcsuz",
+        "categoryLowDebt": "Az borc",
+        "categoryHighDebt": "Çox borc",
+        "debtBelow": "Borc < {amount}",
+        "debtAtLeast": "Borc ≥ {amount}",
+        "highlightOnly": "Yalnız bu qrupu vurğula",
+        "occupancy": "Doluluq",
+        "occupancyAria": "{owned} / {total} mənzil sahiblidir",
+        "occupancySummary": "{owned} sahibli · {vacant} boş · {floors} mərtəbə",
+        "debtorsCount": "{count, plural, one {# mənzilin borcu var} other {# mənzilin borcu var}}",
+        "windowTitle": "Mənzil {number} · {rooms} otaq · {area} m²",
+        "windowVacant": "boş",
+        "windowDebt": "borc {amount}",
+        "windowAria": "Mənzil {number}",
+        "selectedTitle": "Mənzil {number}",
+        "roomArea": "Otaq / sahə",
+        "noDebt": "Yoxdur",
+        "hint": "Təfərrüat üçün pəncərəyə (mənzilə) klikləyin."
+      },
+      "apartmentDetail": {
+        "title": "Mənzil {number}",
+        "ownerSection": "Sahibi",
+        "transferOwnership": "Mülkiyyəti köçür",
+        "noOwner": "Bu mənzilin hazırda sahibi yoxdur (boş).",
+        "assignOwner": "Sahib təyin et",
+        "ownershipHistory": "Mülkiyyət tarixçəsi",
+        "noOwnershipHistory": "Hələ mülkiyyət köçürülməsi qeydə alınmayıb.",
+        "previousOwner": "Əvvəlki sahib",
+        "newOwner": "Yeni sahib",
+        "chargesAndPayments": "Borclar və ödənişlər",
+        "assign": "Təyin et",
+        "checkingDebt": "Borc yoxlanılır…",
+        "debtCheckFailed": "Borc yoxlanıla bilmədi: {error}",
+        "retry": "Yenidən cəhd et",
+        "debtBlockTransfer": "Bu mənzil üzrə <strong>{amount}</strong> qalıq borc var. Əvvəlcə borcu ödənilməlidir — borcu olan mənzil köçürülə bilməz.",
+        "debtCheckAborted": "Borc yoxlanıla bilmədi, əməliyyat dayandırıldı.",
+        "transferBlocked": "Bu mənzil üzrə {amount} qalıq borc var — köçürmə mümkün deyil.",
+        "transfer": "Köçür"
+      },
+      "apartmentForm": {
+        "title": "{building} — yeni mənzil",
+        "created": "Mənzil uğurla yaradıldı.",
+        "numberLabel": "Mənzil nömrəsi",
+        "typeLabel": "Mənzil tipi",
+        "noTypesInBuilding": "Bu binada tip yoxdur",
+        "selectPlaceholder": "Seçin…",
+        "addTypeFirst": "Əvvəlcə “Mənzil tipləri” bölməsindən tip əlavə edin.",
+        "typeOption": "{rooms} otaq — {area} m²"
+      },
+      "apartmentTypes": {
+        "title": "{building} — mənzil tipləri",
+        "empty": "Hələ heç bir tip əlavə edilməyib.",
+        "add": "Tip əlavə et"
+      },
+      "garageDetail": {
+        "title": "Qaraj {number}",
+        "noOwner": "Bu qarajın hazırda sahibi yoxdur (boş).",
+        "removeOwner": "Sahibi çıxar",
+        "debtBlockRemove": "Bu qaraj üzrə {amount} qalıq borc var. Əvvəlcə borcu ödənilməlidir — borcu olan qarajın sahibi çıxarıla bilməz.",
+        "debtBlockRemoveRich": "Bu qaraj üzrə <strong>{amount}</strong> qalıq borc var. Əvvəlcə borcu ödənilməlidir — borcu olan qarajın sahibi çıxarıla bilməz.",
+        "confirmRemoveOwner": "<strong>{name}</strong> bu qarajın sahibliyindən çıxarılsın?",
+        "removing": "Yerinə yetirilir…",
+        "remove": "Çıxar",
+        "deleteTitle": "Qarajı sil",
+        "confirmDelete": "<strong>Qaraj {number}</strong> silinsin? Bu əməliyyat geri qaytarıla bilməz.",
+        "deleting": "Silinir…",
+        "editTitle": "{garage} — redaktə"
+      },
+      "garagesList": {
+        "searchPlaceholder": "Axtar (nömrə, növ, sahibi…)",
+        "newGarage": "+ Yeni qaraj",
+        "createTitle": "Yeni qaraj",
+        "ownerOptional": "Sahib (istəyə bağlı)",
+        "totalPage": "Cəmi {count, plural, one {# qaraj} other {# qaraj}} — səhifə {page}/{pages}"
+      },
+      "ownersList": {
+        "searchPlaceholder": "Axtar (ad, e-poçt, telefon…)",
+        "newOwner": "+ Yeni sahib",
+        "fullName": "Ad Soyad",
+        "accountType": "Hesab növü",
+        "registeredUser": "Qeydiyyatlı istifadəçi",
+        "passiveOwner": "Passiv sahib",
+        "active": "Aktiv",
+        "inactive": "Deaktiv",
+        "totalPage": "Cəmi {count, plural, one {# sahib} other {# sahib}} — səhifə {page}/{pages}",
+        "createTitle": "Yeni sahib",
+        "createdTitle": "Hesablı sahib yaradıldı",
+        "createdText": "İstifadəçi hesabı uğurla yaradıldı. Sahib qeydi arxa planda avtomatik yaranır — siyahıda bir neçə saniyə ərzində görünəcək (görünmürsə, səhifəni yeniləyin).",
+        "lastName": "Soyad",
+        "password": "Şifrə",
+        "passiveDescription": "Hesabı olmayan sahib — yalnız məlumat saxlamaq (hesab/borc izləmə) üçündür, sistemə daxil ola bilməz.",
+        "userDescription": "Sistemə daxil ola bilən tam istifadəçi hesabı yaradılır və avtomatik olaraq sahib kimi qeydə alınır."
+      },
+      "ownerDetail": {
+        "tabApartments": "Mənzillər",
+        "tabGarages": "Qarajlar",
+        "tabCharges": "Haqlar",
+        "tabPayments": "Ödənişlər",
+        "passiveOwnerNoAccount": "Passiv sahib (hesabı yoxdur)",
+        "linkToAccount": "Hesaba bağla",
+        "noApartments": "Bu sahibin adına heç bir mənzil qeydə alınmayıb.",
+        "noGarages": "Bu sahibin adına heç bir qaraj qeydə alınmayıb.",
+        "linkText": "Bu passiv sahibi mövcud bir istifadəçi hesabına bağlayın ki, o özü sistemə daxil ola bilsin. Bağladıqdan sonra həmin istifadəçiyə “owner” (Mənzil sahibi) rolunu ayrıca İdentifikasiya → Rollar bölməsindən verməyi unutmayın.",
+        "link": "Bağla"
+      },
+      "pickers": {
+        "change": "Dəyiş",
+        "apartmentOption": "Mənzil {number} — {building}",
+        "apartmentSearchPlaceholder": "Mənzil nömrəsi və ya bina adı ilə axtar…",
+        "ownerSearchPlaceholder": "Ad, email və ya telefonla axtar…"
+      }
+    },
+    "shell": {
+      "title": "İdarəetmə paneli",
+      "openMenu": "Menyunu aç",
+      "closeMenu": "Menyunu bağla",
+      "nav": "Panel naviqasiyası",
+      "viewSite": "Sayta bax",
+      "tabsAria": "{name} bölmələri"
+    },
+    "modules": {
+      "overview": "Ümumi baxış",
+      "buildings": "Binalar",
+      "apartments": "Mənzillər",
+      "garages": "Qarajlar",
+      "owners": "Sahiblər",
+      "inventory": "İnventar",
+      "warehouse": "Anbar",
+      "materials": "Materiallar",
+      "receipts": "Daxilolmalar",
+      "issues": "Çıxarışlar",
+      "operations": "Əməliyyatlar",
+      "finance": "Maliyyə əməliyyatları",
+      "debts": "Borclar",
+      "contracts": "Müqavilələr",
+      "vendors": "Tədarükçülər",
+      "customers": "Müştərilər",
+      "tariffs": "Tariflər",
+      "transactions": "Tranzaksiyalar",
+      "reports": "Hesabatlar",
+      "paymentSchedule": "Ödəniş qrafiki",
+      "overviewReport": "Ümumi hesabat",
+      "appeals": "Müraciətlər",
+      "hr": "HR",
+      "employees": "İşçilər",
+      "requests": "Ərizələr",
+      "orders": "Əmrlər",
+      "timesheet": "Tabel",
+      "calendar": "Təqvim",
+      "dictionaries": "Lüğətlər",
+      "identification": "İdentifikasiya",
+      "users": "İstifadəçilər",
+      "roles": "Rollar",
+      "groups": "Qruplar",
+      "news": "Xəbərlər",
+      "profile": "Mənim profilim",
+      "administration": "İdarəetmə",
+      "systemAdmin": "Sistem idarəetməsi",
+      "auditLog": "Dəyişiklik tarixçəsi"
+    },
+    "overview": {
+      "greeting": "Xoş gəldiniz, {name}",
+      "lead": "Bu, idarəetmə panelinizin ümumi baxışıdır. Aşağıdakı modullar rolunuza uyğun olaraq göstərilir.",
+      "sectionsLabel": "Bölmələr",
+      "defaultHint": "Modul səhifəsinə keçin",
+      "goToModule": "Modula keç",
+      "hints": {
+        "tariffs": "Tarif parametrləri və qiymətlər",
+        "transactions": "Ödəniş və sənəd əməliyyatları",
+        "appeals": "Sakin müraciətlərinin izlənməsi",
+        "news": "Sayt xəbərlərinin idarəsi",
+        "profile": "Şəxsi hesab məlumatları"
+      }
+    },
+    "common": {
+      "save": "Yadda saxla",
+      "saving": "Saxlanılır…",
+      "cancel": "Ləğv et",
+      "close": "Bağla",
+      "delete": "Sil",
+      "edit": "Redaktə et",
+      "add": "Əlavə et",
+      "create": "Yarat",
+      "search": "Axtar",
+      "searchPlaceholder": "Axtar…",
+      "clear": "Təmizlə",
+      "loading": "Yüklənir…",
+      "noResults": "Nəticə tapılmadı",
+      "notFound": "Məlumat tapılmadı",
+      "all": "Hamısı",
+      "total": "Cəmi",
+      "actions": "Əməliyyatlar",
+      "details": "Ətraflı",
+      "view": "Baxış",
+      "download": "Yüklə",
+      "upload": "Yüklə",
+      "back": "Geri",
+      "yes": "Bəli",
+      "no": "Xeyr",
+      "emptyValue": "—",
+      "required": "Bu sahə mütləqdir.",
+      "optional": "istəyə bağlı",
+      "name": "Ad",
+      "code": "Kod",
+      "date": "Tarix",
+      "period": "Dövr",
+      "amount": "Məbləğ",
+      "quantity": "Miqdar",
+      "price": "Qiymət",
+      "unitPrice": "Vahid qiymət",
+      "notes": "Qeyd",
+      "status": "Status",
+      "type": "Növ",
+      "description": "Təsvir",
+      "address": "Ünvan",
+      "phone": "Telefon",
+      "email": "E-poçt",
+      "role": "Rol",
+      "user": "İstifadəçi",
+      "from": "Başlanğıc",
+      "to": "Son",
+      "page": "Səhifə",
+      "rows": "{count} sətir",
+      "totalRows": "Cəmi {count} qeyd",
+      "saveFailed": "Yadda saxlamaq mümkün olmadı.",
+      "loadFailed": "Məlumat alınmadı"
+    },
+    "errors": {
+      "denied": "Bu əməliyyat üçün icazəniz yoxdur.",
+      "deniedTitle": "İcazəniz yoxdur",
+      "deniedRoles": "Bu bölməyə yalnız {roles} roluna sahib istifadəçilər daxil ola bilər.",
+      "connection": "Backend-ə qoşulmaq mümkün olmadı.",
+      "backend": "Backend xətası",
+      "notFound": "Məlumat tapılmadı",
+      "generic": "Gözlənilməz xəta baş verdi.",
+      "loadTitle": "Məlumat alınmadı",
+      "pageTitle": "Bu səhifədə xəta baş verdi",
+      "pageText": "Məlumat yüklənərkən gözlənilməz problem yarandı. Yenidən cəhd edin; davam edərsə, idarəyə xəbər verin.",
+      "errorCode": "Xəta kodu: {code}"
+    },
+    "ui": {
+      "modalEyebrow": "Panel əməliyyatı",
+      "close": "Bağla",
+      "filter": "Filtr",
+      "searchInList": "Axtar…",
+      "noMatches": "Nəticə yoxdur",
+      "clear": "Təmizlə",
+      "filtersAria": "Filtrlər",
+      "clearCount": "Təmizlə ({count})",
+      "prev": "Əvvəlki",
+      "next": "Növbəti",
+      "pageOf": "Səhifə {page}/{pages}",
+      "pageOfTotal": "Səhifə {page}/{pages} — {count} qeyd"
+    },
+    "documents": {
+      "title": "Sənədlər",
+      "view": "Baxış",
+      "download": "Yüklə",
+      "delete": "Sil",
+      "deleteConfirm": "Bu sənədi silmək istədiyinizə əminsiniz?",
+      "upload": "Sənəd yüklə",
+      "uploading": "Yüklənir…",
+      "openPdf": "PDF-i aç",
+      "close": "Bağla"
+    },
+    "bulk": {
+      "title": "Toplu nomenklatura əlavə et",
+      "available": "Mövcud nomenklaturalar",
+      "selectedTitle": "Seçilmiş nomenklaturalar ({count})",
+      "searchPlaceholder": "Nomenklatura axtar…",
+      "searchAria": "Nomenklatura axtar",
+      "nomenclature": "Nomenklatura",
+      "unit": "Ölçü vahidi",
+      "onHand": "Qalıq",
+      "add": "Əlavə et",
+      "alreadySelected": "Artıq seçilib",
+      "outOfStock": "Stok yoxdur",
+      "outOfStockAria": "{name} üzrə stok yoxdur",
+      "alreadySelectedAria": "{name} artıq seçilib",
+      "addAria": "{name} əlavə et",
+      "quantityAria": "{name} miqdarı",
+      "unitPriceAria": "{name} vahid qiyməti",
+      "noteAria": "{name} qeydi",
+      "removeAria": "{name} sil",
+      "empty": "Nomenklatura tapılmadı.",
+      "noneSelected": "Nomenklatura seçilməyib",
+      "selectedCount": "Seçilmiş: {count}",
+      "total": "Cəmi {amount}",
+      "minOne": "Ən azı bir nomenklatura seçin.",
+      "positiveQuantity": "«{name}» üçün müsbət miqdar daxil edin.",
+      "insufficientStock": "«{name}» üzrə qalıq kifayət deyil. Mövcud: {count}.",
+      "invalidUnitPrice": "«{name}» üçün düzgün vahid qiymət daxil edin.",
+      "noteTooLong": "«{name}» üçün qeyd maksimum 500 simvol ola bilər."
+    },
+    "units": {
+      "piece": "Ədəd",
+      "meter": "Metr",
+      "kilogram": "Kiloqram",
+      "liter": "Litr",
+      "set": "Komplekt",
+      "squareMeter": "kv. metr",
+      "cubicMeter": "kub metr",
+      "box": "Qutu",
+      "package": "Paket",
+      "sack": "Şuval"
+    },
+    "contracts": {
+      "title": "Müqavilələr",
+      "lead": "Tədarükçülərlə bağlanan xidmət müqavilələri. Müqavilə üzrə xidmətlər (məs. liftə aylıq texniki xidmət) aktivləşdirildikdən sonra hər ay borc yaradır.",
+      "detailTitle": "Müqavilə",
+      "detailLead": "Müqavilənin şərtləri, xidmətləri və statusu.",
+      "searchPlaceholder": "Axtar (müqavilə nömrəsi, qeyd…)",
+      "partyFilter": "Müqavilə tərəfi",
+      "party": {
+        "all": "Hamısı",
+        "vendor": "Tədarükçü",
+        "customer": "Müştəri"
+      },
+      "newContract": "+ Yeni müqavilə",
+      "columns": {
+        "number": "Nömrə",
+        "party": "Tərəf",
+        "term": "Müddət",
+        "status": "Status"
+      },
+      "noResults": "Nəticə tapılmadı.",
+      "expired": "Müddəti bitib",
+      "expiredInline": "müddəti bitib",
+      "open": "Aç",
+      "pagination": "Cəmi {count} müqavilə — səhifə {page}/{pages}",
+      "status": {
+        "Draft": "Hazırlanır",
+        "Active": "Qüvvədədir",
+        "Suspended": "Dayandırılıb",
+        "Terminated": "Ləğv edilib"
+      },
+      "billingPeriod": {
+        "Monthly": "Aylıq",
+        "Quarterly": "Rüblük",
+        "Yearly": "İllik",
+        "OneTime": "Birdəfəlik"
+      },
+      "create": {
+        "title": "Yeni müqavilə",
+        "number": "Müqavilə nömrəsi",
+        "partyLabel": "Müqavilə tərəfi",
+        "customer": "Müştəri",
+        "vendor": "Tədarükçü",
+        "selectCustomer": "Müştəri seçin.",
+        "selectVendor": "Tədarükçü seçin.",
+        "loadingCustomers": "Müştərilər yüklənir…",
+        "loadingVendors": "Tədarükçülər yüklənir…",
+        "noActiveCustomers": "Aktiv müştəri yoxdur — əvvəlcə «Müştərilər» bölməsindən biri əlavə edin.",
+        "noActiveVendors": "Aktiv tədarükçü yoxdur — əvvəlcə «Tədarükçülər» bölməsindən biri əlavə edin.",
+        "customerPlaceholder": "Müştəri seçin…",
+        "vendorPlaceholder": "Tədarükçü seçin…",
+        "startDate": "Başlanğıc tarixi",
+        "endDate": "Bitmə tarixi",
+        "note": "Qeyd"
+      },
+      "overview": {
+        "editDates": "Müddəti/qeydi dəyiş",
+        "activate": "Aktivləşdir",
+        "suspend": "Dayandır",
+        "terminate": "Ləğv et",
+        "delete": "Sil",
+        "generalInfo": "Ümumi məlumat",
+        "number": "Nömrə",
+        "partyNotFound": "Tərəf tapılmadı",
+        "term": "Müddət",
+        "note": "Qeyd",
+        "executedBy": "Əməliyyatı icra etdi",
+        "monthlyLoad": "Aylıq yük",
+        "periodTotal": "Dövr üzrə cəm",
+        "serviceCount": "Xidmət sayı"
+      },
+      "services": {
+        "title": "Müqavilə üzrə xidmətlər",
+        "add": "+ Xidmət əlavə et",
+        "empty": "Hələ xidmət yoxdur. Müqavilə aktivləşməzdən əvvəl ən azı bir xidmət əlavə edilməlidir.",
+        "columns": {
+          "service": "Xidmət",
+          "type": "Növ",
+          "price": "Qiymət",
+          "status": "Status",
+          "creator": "Yaradan"
+        },
+        "paymentTerm": "ödəniş {days} gün",
+        "notSet": "Təyin olunmayıb",
+        "active": "Aktiv",
+        "suspended": "Dayandırılıb",
+        "edit": "Redaktə",
+        "delete": "Sil",
+        "suspend": "Dayandır",
+        "resume": "Bərpa et",
+        "priceLockNote": "Xidmətlərin qiyməti yalnız «Hazırlanır» mərhələsində dəyişdirilir — aktiv müqavilədə təsdiqlənmiş qiymətin sonradan dəyişməsi auditə ziddir. Tək xidməti dayandırmaq isə mümkündür."
+      },
+      "charges": {
+        "title": "Tədarükçü borcları",
+        "empty": "Bu müqavilə üzrə hələ borc yaranmayıb. Cədvəl üzrə xidmət borcları avtomatik yaradılır.",
+        "columns": {
+          "description": "Təsvir",
+          "amount": "Məbləğ",
+          "paid": "Ödənilib",
+          "outstanding": "Qalıq",
+          "dueDate": "Son tarix",
+          "status": "Status"
+        },
+        "overdue": "gecikib",
+        "pay": "Ödə",
+        "cancel": "Ləğv et"
+      },
+      "dates": {
+        "title": "Müqavilənin müddəti və qeydi",
+        "startDate": "Başlanğıc tarixi",
+        "endDate": "Bitmə tarixi",
+        "note": "Qeyd",
+        "save": "Saxla"
+      },
+      "pay": {
+        "customerTitle": "Müştəridən ödəniş",
+        "vendorTitle": "Tədarükçüyə ödəniş",
+        "remaining": "qalıq borc",
+        "amountLabel": "Məbləğ (₼)",
+        "positiveAmount": "Ödəniş məbləği müsbət olmalıdır.",
+        "incomeNote": "Ödəniş qeydə alınan kimi tranzaksiyalar jurnalına gəlir kimi düşür.",
+        "expenseNote": "Ödəniş qeydə alınan kimi tranzaksiyalar jurnalına xərc kimi düşür.",
+        "submit": "Ödə",
+        "submitting": "Ödənilir…"
+      },
+      "serviceForm": {
+        "editTitle": "Xidməti redaktə et",
+        "createTitle": "Yeni xidmət",
+        "name": "Xidmətin adı",
+        "namePlaceholder": "Liftə aylıq texniki xidmət",
+        "kind": "Xidmət növü",
+        "recurringOption": "Davamlı (dövri) — aylıq/rüblük/illik haqq",
+        "oneTimeOption": "Birdəfəlik — məs. təmir, qiyməti əvvəlcədən bəlli olmaya bilər",
+        "priceOptional": "Qiymət (opsional)",
+        "priceOptionalPlaceholder": "Bilinmirsə boş buraxın — xərc daxil edilərkən göstəriləcək",
+        "price": "Qiymət (₼)",
+        "billingPeriod": "Hesablaşma dövrü",
+        "paymentTerm": "Ödəniş müddəti, gün (opsional)",
+        "startOptional": "Xidmətin başlanğıcı (opsional)",
+        "endOptional": "Xidmətin bitməsi (opsional)",
+        "datesHint": "Tarixlər boş buraxılarsa müqavilənin müddəti tətbiq olunur.",
+        "description": "Təsvir",
+        "negativePrice": "Qiymət mənfi ola bilməz.",
+        "priceRequired": "Davamlı xidmət üçün qiymət tələb olunur.",
+        "save": "Saxla",
+        "add": "Əlavə et"
+      },
+      "terminate": {
+        "title": "Müqaviləni ləğv et",
+        "lead": "Ləğv edilən müqavilədən artıq borc yaranmır və bitmə tarixi aşağıdakı tarixlə əvəz olunur.",
+        "date": "Ləğv tarixi",
+        "reason": "Səbəb / qeyd",
+        "submitting": "Göndərilir…",
+        "submit": "Ləğv et"
+      },
+      "detail": {
+        "back": "Müqavilələrə qayıt",
+        "notFound": "Müqavilə tapılmadı.",
+        "confirmDelete": "{number} müqaviləsi silinsin?",
+        "confirmRemoveService": "«{name}» xidməti silinsin?",
+        "confirmCancelCharge": "«{description}» borcu ləğv edilsin?",
+        "exportPdf": "Sənədi yüklə (PDF)"
+      }
+    },
+    "customers": {
+      "title": "Müştərilər",
+      "lead": "Bizə ödəniş edən kənar tərəflər. Tədarükçülərdən fərqli olaraq, müştərilər bizə borclu olur.",
+      "badge": "Gəlir",
+      "segments": {
+        "label": "Bölmə",
+        "customers": "Müştərilər",
+        "debts": "Borclar"
+      },
+      "type": {
+        "LegalEntity": "Hüquqi şəxs",
+        "Individual": "Fiziki şəxs",
+        "SoleProprietor": "Fərdi sahibkar"
+      },
+      "list": {
+        "searchPlaceholder": "Axtar (ad, VÖEN, rəhbər, e-poçt…)",
+        "newCustomer": "+ Yeni müştəri",
+        "registry": "Müştəri reyestri",
+        "count": "{count} qeyd",
+        "columns": {
+          "customer": "Müştəri",
+          "contact": "Əlaqə",
+          "voen": "VÖEN",
+          "status": "Status"
+        },
+        "noResults": "Nəticə tapılmadı.",
+        "active": "Aktiv",
+        "suspended": "Dayandırılıb",
+        "edit": "Redaktə",
+        "suspend": "Dayandır",
+        "activate": "Aktivləşdir",
+        "delete": "Sil",
+        "confirmDelete": "{name} silinsin? Bu əməliyyat geri qaytarıla bilməz."
+      },
+      "debts": {
+        "summaryAria": "Müştəri borclarının xülasəsi",
+        "openLabel": "Gözlənilən daxilolma",
+        "paidLabel": "Daxil olub",
+        "searchPlaceholder": "Müştəri, xidmət və ya dövr üzrə axtar",
+        "scopeAria": "Borc əhatəsi",
+        "scopeOpen": "Açıq borclar",
+        "scopeAll": "Hamısı",
+        "writeCharge": "+ Borc yaz",
+        "emptyOpenTitle": "Açıq borc yoxdur",
+        "emptyNoneTitle": "Uyğun borc tapılmadı",
+        "emptyText": "Müştəri borcları müqavilə üzrə hər ayın 1-də avtomatik yaranır, istəsəniz «Borc yaz» ilə əl ilə də əlavə edə bilərsiniz.",
+        "groupAria": "{name} borcları",
+        "chargesCount": "{count, plural, one {# haqq} other {# haqq}}",
+        "totalRemaining": "Ümumi qalıq",
+        "receivePayment": "Ödəniş qəbul et",
+        "note": "Müştəri ödənişləri tranzaksiyalar jurnalında gəlir kimi göstərilir. Borcdan artıq ödəniş avans kimi qalır və növbəti borca avtomatik tətbiq olunur.",
+        "confirmCancel": "«{description}» borcu ləğv edilsin?",
+        "customerFallback": "Müştəri"
+      },
+      "form": {
+        "editTitle": "Müştərini redaktə et",
+        "createTitle": "Yeni müştəri",
+        "name": "Ad",
+        "type": "Tip",
+        "voen": "VÖEN",
+        "director": "Rəhbər / təmsilçi",
+        "phone": "Telefon",
+        "email": "E-poçt",
+        "address": "Ünvan",
+        "note": "Qeyd",
+        "save": "Saxla",
+        "create": "Yarat"
+      },
+      "chargeModal": {
+        "title": "Müştəriyə borc yaz",
+        "customer": "Müştəri",
+        "selectRequired": "Müştəri seçin.",
+        "positiveAmount": "Məbləğ müsbət olmalıdır.",
+        "loadingCustomers": "Müştərilər yüklənir…",
+        "noActiveCustomers": "Aktiv müştəri yoxdur.",
+        "customerPlaceholder": "Müştəri seçin…",
+        "description": "Təsvir",
+        "descriptionPlaceholder": "məs. Əlavə xidmət haqqı",
+        "amountLabel": "Məbləğ (₼)",
+        "dueDate": "Son ödəniş tarixi",
+        "submit": "Yaz"
+      },
+      "receiveModal": {
+        "title": "Müştəridən ödəniş",
+        "remaining": "qalıq borc",
+        "amountLabel": "Məbləğ (₼)",
+        "positiveAmount": "Ödəniş məbləği müsbət olmalıdır.",
+        "method": "Ödəniş üsulu",
+        "methods": {
+          "Cash": "Nağd",
+          "BankTransfer": "Bank köçürməsi",
+          "Card": "Kart"
+        },
+        "notes": "Qeyd",
+        "hint": "Ödəniş ən köhnə borcdan başlayaraq bağlanır, artıq hissə avans kimi qalır.",
+        "submit": "Qəbul et"
+      },
+      "detail": {
+        "title": "Müştəri",
+        "lead": "Müştərinin əlaqə məlumatları, müqavilələri, borcları və ödəniş tarixçəsi.",
+        "notFound": "Müştəri tapılmadı.",
+        "back": "← Müştərilərə qayıt",
+        "voen": "VÖEN: {value}",
+        "executedBy": "Əməliyyatı icra etdi",
+        "writeCharge": "+ Borc yaz",
+        "receivePayment": "Ödəniş qəbul et",
+        "active": "Aktiv",
+        "suspended": "Dayandırılıb",
+        "openDebt": "Açıq borc",
+        "advance": "Avans",
+        "overdue": "Gecikmiş",
+        "lastPayment": "Son ödəniş",
+        "contractsTitle": "Müqavilələr",
+        "noContracts": "Bu müştəri ilə hələ müqavilə bağlanmayıb.",
+        "contractColumns": {
+          "number": "Nömrə",
+          "term": "Müddət",
+          "status": "Status"
+        },
+        "debtsTitle": "Borclar",
+        "noDebts": "Hələ heç bir borc yaranmayıb.",
+        "debtColumns": {
+          "description": "Təsvir",
+          "period": "Dövr",
+          "amount": "Məbləğ (₼)",
+          "paid": "Ödənilib (₼)",
+          "outstanding": "Qalıq (₼)",
+          "status": "Status"
+        },
+        "overdueNote": "Son tarix {date} — gecikib",
+        "cancel": "Ləğv et",
+        "confirmCancel": "«{description}» borcu ləğv edilsin?",
+        "paymentsTitle": "Daxil olan ödənişlər",
+        "related": {
+          "debts": "Borclar",
+          "payments": "Ödənişlər",
+          "advance": "Avans",
+          "contracts": "Müqavilələr"
+        }
+      }
+    },
+    "debts": {
+      "title": "Borclar",
+      "eyebrow": "MALİYYƏ İZLƏMƏSİ",
+      "lead": "Sakinlər üzrə açıq haqları, ödənişləri və qalıq borcları izləyin.",
+      "generateForPeriod": "Dövr üçün borcları yarat",
+      "addCharge": "+ Yeni haqq əlavə et",
+      "loadingList": "Borclar yüklənir",
+      "empty": {
+        "openTitle": "Açıq borc yoxdur",
+        "openText": "Bütün haqlar ödənilib.",
+        "noneTitle": "Uyğun borc tapılmadı",
+        "noneText": "Axtarışı dəyişin və ya başqa filtri seçin."
+      },
+      "pagination": "{count, plural, one {# haqq} other {# haqq}} · Səhifə {page}/{pages}",
+      "previous": "Əvvəlki",
+      "next": "Növbəti",
+      "residentFallback": "Sakin",
+      "chargesCount": "{count, plural, one {# haqq} other {# haqq}}",
+      "groupAria": "{name} borcları",
+      "addPaymentToAccount": "Hesaba ödəniş əlavə et",
+      "pageRemaining": "Səhifədə qalıq",
+      "columns": {
+        "property": "Əmlak",
+        "period": "Dövr",
+        "amount": "Məbləğ",
+        "paid": "Ödənilib",
+        "outstanding": "Qalıq",
+        "status": "Status"
+      },
+      "paidFromAdvance": "Avansdan ödənilib",
+      "allocations": "Bölgü",
+      "status": {
+        "Unpaid": "Ödənilməyib",
+        "PartiallyPaid": "Qismən ödənilib",
+        "Paid": "Ödənilib",
+        "Cancelled": "Ləğv edilib"
+      },
+      "filter": {
+        "aria": "Borc axtarışı və filtrləri",
+        "title": "Borc siyahısı",
+        "count": "{count, plural, one {# haqq} other {# haqq}}",
+        "searchPlaceholder": "Sakin, mənzil/qaraj nömrəsi və ya dövr üzrə axtar",
+        "statusAria": "Borc vəziyyəti",
+        "open": "Açıq borclar",
+        "paid": "Ödənilib",
+        "all": "Hamısı"
+      },
+      "addModal": {
+        "title": "Yeni haqq əlavə et",
+        "ownerRequired": "Sahib və əmlak seçilməlidir.",
+        "amountPositive": "Məbləğ 0-dan böyük olmalıdır.",
+        "property": "Əmlak",
+        "selectPlaceholder": "Seçin…",
+        "apartmentOption": "Mənzil {number} — {building}",
+        "garageOption": "Qaraj {number} ({type})",
+        "amountLabel": "Məbləğ (₼)",
+        "descriptionLabel": "Təsvir (məs. «Zədə haqqı»)"
+      },
+      "garageType": {
+        "OpenParking": "Açıq dayanacaq",
+        "CoveredGarage": "Örtülü qaraj",
+        "Storage": "Anbar yeri"
+      },
+      "allocation": {
+        "title": "Ödəniş bölgüsü",
+        "createdBy": "Haqqı yaradan",
+        "chargeInfo": "Haqq məlumatı",
+        "resident": "Sakin",
+        "propertyAndPeriod": "Əmlak və dövr",
+        "chargeAmount": "Haqqın məbləği",
+        "outstanding": "Qalıq borc",
+        "payments": "Ödənişlər",
+        "loadingPayments": "Ödəniş məlumatları yüklənir…",
+        "noPayments": "Bu haqqa hələ ödəniş tətbiq olunmayıb.",
+        "paymentDate": "Ödəniş tarixi",
+        "amount": "Məbləğ",
+        "source": "Mənbə",
+        "executedBy": "İcra edən",
+        "fromAdvance": "Avansdan",
+        "direct": "Birbaşa ödəniş"
+      },
+      "generate": {
+        "title": "Dövr üçün borcları yarat",
+        "intro": "Seçilmiş ay üçün hələ borcu olmayan mənzil, qaraj və müqavilə xidmətlərinə borc yaradılır. Artıq borcu olanlara toxunulmur, ona görə əməliyyatı təkrar etmək zərərsizdir. Ləğv edilmiş borcun əmlakı üçün borc yenidən yaradılır.",
+        "month": "Ay",
+        "year": "İl",
+        "months": {
+          "1": "Yanvar",
+          "2": "Fevral",
+          "3": "Mart",
+          "4": "Aprel",
+          "5": "May",
+          "6": "İyun",
+          "7": "İyul",
+          "8": "Avqust",
+          "9": "Sentyabr",
+          "10": "Oktyabr",
+          "11": "Noyabr",
+          "12": "Dekabr"
+        },
+        "submit": "{period} üçün yarat",
+        "creating": "Yaradılır…",
+        "adminOnly": "Bu əməliyyat yalnız idarəçi (admin) üçündür.",
+        "createdNotice": "<strong>{period}</strong> dövrü üçün {count} borc yaradıldı.",
+        "residentCharges": "Sakin borcları",
+        "vendorCharges": "Tədarükçü borcları",
+        "nothingCreated": "Bu dövr üçün bütün borclar artıq yaradılıb, yeni borc lazım olmadı.",
+        "skippedNoRate": "Tarif tapılmadığı üçün borc yazılmayanlar: {apartments} mənzil. Tarifi əlavə edib əməliyyatı təkrar edin.",
+        "skippedNoRateWithGarages": "Tarif tapılmadığı üçün borc yazılmayanlar: {apartments} mənzil, {garages} qaraj. Tarifi əlavə edib əməliyyatı təkrar edin."
+      }
+    },
+    "finance": {
+      "home": {
+        "title": "Maliyyə əməliyyatları",
+        "lead": "Aşağıdakı əməliyyat qruplarından birini seçin.",
+        "incomeExpense": "Gəlir və xərc əməliyyatları",
+        "payments": "Ödənişlərin daxil edilməsi",
+        "expenses": "Xərclərin daxil edilməsi",
+        "extraIncome": "Əlavə gəlirlərin daxil edilməsi",
+        "supplyTariffs": "Təchizat və tariflər",
+        "tariffs": "Tariflər",
+        "purchases": "Satınalmalar",
+        "payroll": "Əmək haqqı idarəetməsi",
+        "payrollPage": "Əmək haqqı",
+        "vacationPays": "Məzuniyyət ödənişləri"
+      },
+      "payments": {
+        "title": "Ödənişlərin daxil edilməsi",
+        "lead": "Sahibi və ya birbaşa mənzili axtararaq seçin, istəsəniz konkret mənzil/qaraja hədəfləyin, sonra ödənişi qeyd edin. Əmlaka hədəflənmiş ödəniş yalnız həmin əmlakın qalıq borcunu ödəyə bilər — avans üçün «Ümumi» seçin.",
+        "searchTitle": "Axtarış",
+        "searchModeLabel": "Axtarış üsulu",
+        "searchByOwner": "Sahibə görə",
+        "searchByApartment": "Mənzilə görə",
+        "paymentTitle": "Ödəniş",
+        "target": "Hədəf",
+        "targetGeneral": "Ümumi (konkret mənzil/qaraja bağlı deyil)",
+        "apartmentOption": "Mənzil {number} — {building}",
+        "garageOption": "Qaraj {number} ({type})",
+        "noOwner": "Bu mənzilin hazırda sahibi yoxdur.",
+        "recentPayments": "Son ödənişlər — {name}",
+        "historyHint": "Bütün tarixçə üçün <link>sahibin profilinə</link> baxın.",
+        "garageType": {
+          "OpenParking": "Açıq dayanacaq",
+          "CoveredGarage": "Örtülü qaraj",
+          "Storage": "Anbar yeri"
+        }
+      },
+      "purchases": {
+        "title": "Satınalmalar",
+        "badge": "Təchizat",
+        "lead": "Alınan mal və xidmətləri, tədarükçü və qaimə məlumatları ilə birlikdə qeydiyyata alın.",
+        "searchPlaceholder": "Axtar (qaimə nömrəsi, alış təsviri…)",
+        "newPurchase": "+ Yeni salınma",
+        "colInvoice": "Qaimə",
+        "colVendor": "Tədarükçi",
+        "colDate": "Tarix",
+        "colReceived": "Qəbul tarixi",
+        "colStatus": "Status",
+        "colTotal": "Toplam",
+        "empty": "Heç bir salınma yoxdur.",
+        "openDetailsAria": "{invoice} detalını aç",
+        "purchaseFallback": "Satınalma",
+        "details": "Detal",
+        "cancelling": "Ləğv edilir…",
+        "cancelConfirm": "Hazırlanan satınalma ləğv edilsin?",
+        "totalCount": "Cəmi {count} salınma — səhifə {page}/{pages}",
+        "purchaseStatus": {
+          "0": "Hazırlanır",
+          "1": "Qəbul edilib",
+          "2": "Ləğv edilib"
+        },
+        "purchaseStatusUnknown": "Naməlum",
+        "modal": {
+          "titleEdit": "Satınalmanı redaktə et",
+          "titleNew": "Yeni satınalma",
+          "vendor": "Tədarükçi",
+          "vendorsLoading": "Tədarükçülər yüklənir…",
+          "noActiveVendors": "Aktiv tədarükçü yoxdur — əvvəlcə Tədarükçülər bölməsindən əlavə edin.",
+          "vendorPlaceholder": "Tədarükçü seçin…",
+          "purchaseDate": "Satınalma tarixi",
+          "note": "Qeyd",
+          "linesAria": "Satınalma sətirləri",
+          "linesTitle": "Satınalma sətirləri",
+          "linesHint": "Nomenklaturaları toplu şəkildə seçib miqdar və vahid qiyməti daxil edin.",
+          "addNomenclature": "+ Nomenklatura əlavə et",
+          "nomenclaturesLoading": "Nomenklaturalar yüklənir…",
+          "colNomenclature": "Nomenklatura",
+          "colUnit": "Ölçü vahidi",
+          "colQuantity": "Miqdar",
+          "colUnitPrice": "Vahid qiymət",
+          "colAmount": "Məbləğ",
+          "rowActionsAria": "Sətir əməliyyatı",
+          "quantityAria": "{name} miqdarı",
+          "unitPriceAria": "{name} vahid qiyməti",
+          "deleteRowAria": "{name} sətrini sil",
+          "linesEmpty": "Satınalmaya əlavə edilmiş nomenklatura yoxdur — «Nomenklatura əlavə et» düyməsi ilə seçin.",
+          "total": "Yekun məbləğ",
+          "saveChanges": "Dəyişiklikləri saxla",
+          "create": "Satınalmanı yarat",
+          "pickerTitle": "Satınalma üçün nomenklatura seç"
+        },
+        "errors": {
+          "vendorRequired": "Tədarükçü seçin.",
+          "dateRequired": "Satınalma tarixini qeyd edin.",
+          "linesRequired": "Ən azı bir nomenklatura əlavə edin.",
+          "lineInvalid": "Hər sətirdə nomenklatura, müsbət miqdar və düzgün qiymət seçin."
+        },
+        "detailTitle": "Satınalma detalları",
+        "backToList": "← Salınmalara qayıt",
+        "detailLead": "Satınalma, tədarükçü və mal sətirləri üzrə məlumat.",
+        "detail": {
+          "errors": {
+            "denied": "Bu əməliyyata baxmaq üçün icazəniz yoxdur.",
+            "notFound": "Satınalma tapılmadı.",
+            "loadFailed": "Məlumat yüklənmədi",
+            "title": "Satınalma məlumatı alınmadı"
+          },
+          "loading": "Satınalma məlumatı yüklənir…",
+          "pdfPreparing": "PDF hazırlanır…",
+          "downloadPdf": "Satınalma sənədini PDF yüklə",
+          "cancelPurchase": "Satınalmanı ləğv et",
+          "receiving": "Qəbul edilir…",
+          "receive": "Qəbul et və anbara göndər",
+          "generalInfo": "Ümumi məlumat",
+          "invoiceNumber": "Qaimə nömrəsi",
+          "totalAmount": "Yekun məbləğ",
+          "lines": "Satınalma sətirləri",
+          "noLines": "Bu satınalma üçün sətir məlumatı yoxdur.",
+          "colMaterial": "Material / xidmət",
+          "backToList": "Siyahıya qayıt",
+          "notices": {
+            "received": "Satınalma qəbul edildi və anbara göndərildi.",
+            "cancelled": "Satınalma ləğv edildi.",
+            "updated": "Satınalma məlumatları yeniləndi."
+          }
+        }
+      },
+      "expenses": {
+        "title": "Xərclərin daxil edilməsi",
+        "leadContract": "Tədarükçünün müqaviləsindəki birdəfəlik xidmətə görə xərc daxil edin — borc və ödəniş avtomatik bağlanır, tədarükçü balansında görünür.",
+        "leadFreeform": "Heç bir müqaviləyə/tədarükçüyə bağlı olmayan kiçik, gözlənilməz xərclər burada qeydə alınır. Təkrarlanan xərclər üçün Tədarükçülər bölməsindən müqavilə yaradın.",
+        "readOnly": "Bu səhifədə yalnız yeni xərc daxil etmək mümkündür, baxış üçün heç nə yoxdur — keçmiş xərclər Tranzaksiyalar bölməsində görünür.",
+        "modeAria": "Xərc növü",
+        "tabContract": "Müqavilə xidməti",
+        "tabFreeform": "Sərbəst xərc",
+        "contractTitle": "Müqavilə xidmətinə görə xərc",
+        "vendor": "Tədarükçü",
+        "vendorsLoading": "Tədarükçülər yüklənir…",
+        "noVendors": "Aktiv tədarükçü yoxdur — əvvəlcə «Tədarükçülər» bölməsindən biri əlavə edin.",
+        "vendorPlaceholder": "Tədarükçü seçin…",
+        "oneTimeService": "Birdəfəlik xidmət",
+        "servicesLoading": "Xidmətlər yüklənir…",
+        "noServices": "Bu tədarükçü üçün birdəfəlik xidmət tapılmadı — Müqavilələr bölməsindən əlavə edin.",
+        "servicePlaceholder": "Xidmət seçin…",
+        "amountLabel": "Məbləğ (₼)",
+        "notesOptional": "Qeyd (istəyə bağlı)",
+        "invoiceDoc": "Qaimə/sənəd (istəyə bağlı)",
+        "submit": "Xərci qeyd et",
+        "savedContract": "{name} — {amount} qeydə alındı və ödənildi.",
+        "freeformTitle": "Yeni sərbəst xərc",
+        "category": "Kateqoriya",
+        "categoryName": "Kateqoriya adı",
+        "customCategoryPlaceholder": "məs. Domofon xidməti",
+        "savedFreeform": "{category} — {amount} qeydə alındı.",
+        "errors": {
+          "serviceRequired": "Xidmət seçin.",
+          "amountPositive": "Məbləğ 0-dan böyük olmalıdır.",
+          "categoryRequired": "Kateqoriya tələb olunur."
+        },
+        "categories": {
+          "electricity": "AzərIşıq (elektrik)",
+          "water": "Sukanal (su)",
+          "gas": "Azəriqaz (qaz)",
+          "heating": "İstilik",
+          "garbage": "Zibil daşınması",
+          "cleaning": "Təmizlik xidməti",
+          "security": "Mühafizə / təhlükəsizlik",
+          "elevator": "Lift xidməti",
+          "currentRepair": "Cari təmir",
+          "majorRepair": "Əsaslı təmir",
+          "yard": "Həyətin abadlaşdırılması",
+          "bankFee": "Bank xidmət haqqı",
+          "insurance": "Sığorta",
+          "legal": "Hüquqi / mühasibat xidməti",
+          "office": "Ofis xərcləri",
+          "other": "Digər"
+        }
+      },
+      "extraIncome": {
+        "title": "Əlavə gəlirlərin daxil edilməsi",
+        "lead": "Sakinlərin mənzil/qaraj haqqı ödənişləri avtomatik qeydə alınır (Ödənişlərin daxil edilməsi bölməsi). Bununla əlaqəsi olmayan əlavə gəlirlər (icarə, cərimə, faiz və s.) burada qeydə alınır. Qeydə alınmış gəlirləri Tranzaksiyalar bölməsində görə bilərsiniz.",
+        "readOnly": "Bu səhifədə yalnız yeni gəlir daxil etmək mümkündür, baxış üçün heç nə yoxdur — qeydə alınmış gəlirlər Tranzaksiyalar bölməsində görünür.",
+        "sectionTitle": "Yeni gəlir",
+        "category": "Kateqoriya",
+        "categoryName": "Kateqoriya adı",
+        "customCategoryPlaceholder": "məs. Dam üzərində avadanlıq icarəsi",
+        "amountLabel": "Məbləğ (₼)",
+        "notesOptional": "Qeyd (istəyə bağlı)",
+        "docOptional": "Sənəd (istəyə bağlı)",
+        "submit": "Gəliri qeyd et",
+        "saved": "{category} — {amount} qeydə alındı.",
+        "errors": {
+          "categoryRequired": "Kateqoriya tələb olunur.",
+          "amountPositive": "Məbləğ 0-dan böyük olmalıdır."
+        },
+        "categories": {
+          "commonAreaRent": "Ümumi sahələrin icarəsi",
+          "parking": "Avtodayanacaq (qonaq) haqqı",
+          "advertising": "Reklam / antena yerləşdirilməsi",
+          "fine": "Cərimə",
+          "bankInterest": "Bank faizi",
+          "sponsorship": "Sponsorluq / ianə",
+          "soldMaterial": "Satılan materialın dəyəri",
+          "other": "Digər"
+        }
+      },
+      "tariffs": {
+        "title": "Tariflər",
+        "lead": "Aylıq haqq generasiyası bu tariflərə əsaslanır: mənzillər üçün m² üzrə, qarajlar üçün sabit (istəyə görə qaraj növünə xüsusi).",
+        "newRate": "+ Yeni tarif",
+        "modalTitle": "Yeni tarif",
+        "currentTitle": "Hazırkı tariflər",
+        "empty": "Hələ heç bir tarif təyin edilməyib.",
+        "appliesFrom": "{date} tarixindən tətbiq olunur",
+        "noCurrent": "Hələ qüvvədə olan tarif yoxdur.",
+        "upcoming": "Gələcəkdə",
+        "upcomingFrom": "{date} tarixindən: <b>{amount} / {unit}</b>",
+        "history": "Tarixçə ({count})",
+        "apartmentLabel": "Mənzil — m² üzrə",
+        "garageLabel": "Qaraj — {type}",
+        "allGarageTypes": "Bütün növlər (defolt)",
+        "unitGarage": "qaraj",
+        "unitM2": "m²",
+        "rateTypes": {
+          "PerSquareMeter": "m² üzrə (mənzil)",
+          "FixedGarage": "Sabit (qaraj)"
+        },
+        "garageTypes": {
+          "OpenParking": "Açıq dayanacaq",
+          "CoveredGarage": "Örtülü qaraj",
+          "Storage": "Anbar yeri"
+        },
+        "form": {
+          "type": "Tip",
+          "garageType": "Qaraj növü",
+          "amount": "Məbləğ (₼)",
+          "effectiveFrom": "Qüvvəyə minmə tarixi",
+          "description": "Təsvir",
+          "submit": "Tarif yarat"
+        },
+        "errors": {
+          "amountPositive": "Məbləğ 0-dan böyük olmalıdır."
+        }
+      },
+      "payroll": {
+        "title": "Əmək haqqı",
+        "lead": "Aylıq əmək haqqını bütün işçilər üçün hesablayın. Bonus və düzəlişlər HR-dan avtomatik əlavə olunur.",
+        "previousMonth": "Əvvəlki ay",
+        "nextMonth": "Növbəti ay",
+        "period": "Dövr",
+        "calculating": "Hesablanır...",
+        "calculated": "Hesablanıb",
+        "calculate": "Hesabla",
+        "locked": "Bağlıdır",
+        "periodNote": "Əmək haqqı ay bitdikdən sonra hesablanır — indi yalnız <strong>{period}</strong> üçün yeni hesablama yaradıla bilər. Köhnə aylara baxmaq mümkündür.",
+        "empty": {
+          "title": "{period} üçün əmək haqqı hesablanmayıb",
+          "hint": "«Hesabla» düyməsinə basın — əmək haqqı bütün işçilər üçün avtomatik hesablanacaq.",
+          "locked": "Bu dövr üçün yeni hesablama yaradıla bilməz. Hesablamaq üçün {period} dövrünü seçin."
+        },
+        "stats": {
+          "gross": "Gross cəmi",
+          "grossCaption": "Baza maaş + bonus + düzəlişlər",
+          "net": "Net cəmi",
+          "netCaption": "Vergi və ayırmalardan sonra ödəniləcək",
+          "cost": "İşəgötürən xərci",
+          "costCaption": "Net məbləğ + işəgötürən vergi və ayırmaları",
+          "count": "İşçi sayı",
+          "countCaption": "{period} dövrü"
+        },
+        "table": {
+          "employees": "İşçilər",
+          "approve": "Təsdiqlə",
+          "approving": "Təsdiq edilir...",
+          "paymentMethod": "Ödəniş üsulu",
+          "payAll": "Hamısını ödə",
+          "payingAll": "Ödənilir...",
+          "recalculate": "Yenidən hesabla",
+          "recalculating": "Hesablanır...",
+          "recalculateHint": "Sonradan əlavə olunan bonus/düzəlişləri də daxil etmək üçün hesablamanı yenidən qurur",
+          "exportAll": "PDF (Hamısı)",
+          "exporting": "Export edilir...",
+          "colEmployee": "İşçi",
+          "colBase": "Əsas maaş",
+          "colBonus": "Bonus",
+          "colAdjustment": "Düzəliş",
+          "colGross": "Gross",
+          "colNet": "Net",
+          "colPayment": "Ödəniş",
+          "paid": "Ödənilib",
+          "paidWithMethod": "Ödənilib ({method})",
+          "unpaid": "Ödənilməyib",
+          "pay": "Ödə",
+          "pdf": "PDF"
+        },
+        "runStatus": {
+          "1": "Qaralama",
+          "2": "Hesablanıb",
+          "3": "Təsdiqlənib",
+          "4": "Ödənilib"
+        },
+        "method": {
+          "Cash": "Nağd",
+          "BankTransfer": "Bank köçürməsi",
+          "Card": "Kart"
+        },
+        "confirms": {
+          "approve": "Əmək haqqı hesablamasını təsdiqləyirsiniz?",
+          "payAll": "Bütün əmək haqqlarını ödənilmiş qeyd edirsiniz?",
+          "recalculate": "Hesablama yenidən qurulacaq və sonradan əlavə olunan bonus/düzəlişlər nəzərə alınacaq. Davam edilsin?",
+          "paySlip": "Bu işçinin əmək haqqını ödənilmiş qeyd edirsiniz?"
+        }
+      },
+      "vacationPays": {
+        "title": "Məzuniyyət ödənişləri",
+        "lead": "Bütün işçilər üzrə məzuniyyət haqqı ödənişlərinin siyahısı və idarəetməsi.",
+        "errorTitle": "Xəta",
+        "periodRange": "{start} - {end}",
+        "totalCount": "Cəmi {count} ödəniş — səhifə {page}/{pages}",
+        "filters": {
+          "employeePlaceholder": "İşçi adı...",
+          "allStatuses": "Bütün statuslar",
+          "clear": "Filtrləri təmizlə ({count})"
+        },
+        "table": {
+          "employee": "İşçi",
+          "period": "Məzuniyyət dövrü",
+          "days": "Günlər",
+          "avgMonthly": "Orta aylıq",
+          "avgDaily": "Orta günlük",
+          "amount": "Məbləğ",
+          "dueDate": "Son ödəmə",
+          "overdue": "(vaxtı keçib)",
+          "pay": "Ödə",
+          "paid": "✓ Ödənilib"
+        },
+        "status": {
+          "1": "Gözləyir",
+          "2": "Ödənilib"
+        },
+        "method": {
+          "Cash": "Nağd",
+          "BankTransfer": "Bank köçürməsi",
+          "Card": "Kart"
+        },
+        "payModal": {
+          "title": "Məzuniyyət haqqını ödə",
+          "employee": "İşçi:",
+          "period": "Dövr:",
+          "days": "Günlər:",
+          "amount": "Məbləğ:",
+          "dueDate": "Son ödəmə tarixi:",
+          "paymentMethod": "Ödəniş üsulu",
+          "paying": "Ödənilir…",
+          "pay": "Ödə"
+        }
+      }
+    },
+    "sharedFinance": {
+      "common": {
+        "date": "Tarix",
+        "amount": "Məbləğ",
+        "status": "Status",
+        "method": "Üsul",
+        "note": "Qeyd",
+        "property": "Əmlak"
+      },
+      "status": {
+        "Unpaid": "Ödənilməyib",
+        "PartiallyPaid": "Qismən ödənilib",
+        "Paid": "Ödənilib",
+        "Cancelled": "Ləğv edilib",
+        "Pending": "Gözləyir",
+        "Completed": "Tamamlanıb"
+      },
+      "method": {
+        "Cash": "Nağd",
+        "BankTransfer": "Bank köçürməsi",
+        "Card": "Kart"
+      },
+      "balance": {
+        "debt": "{amount} borc",
+        "credit": "{amount} avans",
+        "settled": "Hesablaşıb"
+      },
+      "charge": {
+        "perSquareMeter": "Aylıq mənzil haqqı ({period}): {area} m² × {rate}/m²",
+        "fixedGarage": "Aylıq qaraj haqqı ({period}): sabit {amount}",
+        "fallback": "Haqq ({period})"
+      },
+      "charges": {
+        "title": "Haqqlar",
+        "empty": "Hələ heç bir haqq yaranmayıb.",
+        "colProperty": "Əmlak",
+        "colDate": "Hesablanma tarixi",
+        "colDescription": "Təsvir",
+        "colAmount": "Məbləğ",
+        "colPaid": "Ödənilib",
+        "colRemaining": "Qalıq borc",
+        "colStatus": "Status"
+      },
+      "payments": {
+        "title": "Ödənişlər",
+        "empty": "Hələ heç bir ödəniş edilməyib.",
+        "colDate": "Ödəniş tarixi",
+        "colAmount": "Məbləğ",
+        "colMethod": "Üsul",
+        "colStatus": "Status"
+      },
+      "pay": {
+        "button": "Ödə",
+        "modalTitle": "Ödəniş qeyd et",
+        "amountLabel": "Məbləğ (₼)",
+        "amountWithDebt": " — borc: {amount}",
+        "notes": "Qeyd",
+        "receiptOptional": "Qəbz/sənəd (istəyə bağlı)",
+        "submit": "Qeyd et",
+        "amountPositive": "Məbləğ 0-dan böyük olmalıdır.",
+        "exceedsDebt": "Əmlak üzrə ödəniş qalıq borcdan böyük ola bilməz (borc: {amount}). Avans üçün əmlak seçmədən ümumi sahib ödənişi edin."
+      },
+      "chargeDetail": {
+        "title": "Haqq təfərrüatı",
+        "paid": "Ödənilib",
+        "description": "Açıqlama",
+        "createdBy": "Əməliyyatı icra etdi: <strong>{name}</strong>",
+        "allocationTitle": "Bölgü — bu haqqı hansı ödənişlər qarşılayıb",
+        "allocationLoading": "Bölgü məlumatı yüklənir…",
+        "allocationEmpty": "Bu haqqa hələ heç bir ödəniş tətbiq olunmayıb.",
+        "colPaymentDate": "Ödəniş tarixi",
+        "colApplied": "Bu haqqa tətbiq (₼)",
+        "colRemaining": "Qalıq (₼)",
+        "colExecutor": "İcra edən",
+        "remainingDebt": "Qalıq borc:"
+      },
+      "paymentDetail": {
+        "title": "Ödəniş sənədi",
+        "downloading": "Yüklənir…",
+        "downloadReceipt": "Qəbzi yüklə (PDF)",
+        "downloadFailed": "Qəbz yüklənə bilmədi.",
+        "errorStatus": "Xəta ({status})",
+        "pendingNote": "Bu ödəniş hələ gözləmə statusundadır, tamamlanmayıb.",
+        "allocationTitle": "Bölgü — bu ödəniş haraya getdi",
+        "allocationEmpty": "Bu ödəniş hələ heç bir haqqa tətbiq olunmayıb — tam {amount} sahibin hesabında avans kimi saxlanılır.",
+        "colCharge": "Haqq",
+        "colAmount": "Məbləğ (₼)",
+        "colApplied": "Tətbiq (₼)",
+        "colRemaining": "Qalıq (₼)",
+        "leftover": "Qalan <strong>{amount}</strong> sahibin hesabında avans kimi saxlanılır və növbəti haqqa avtomatik tətbiq olunacaq."
+      },
+      "ownerCharges": {
+        "searchPlaceholder": "Axtar (təsvir, dövr…)",
+        "loading": "Yüklənir…",
+        "empty": "Nəticə tapılmadı.",
+        "total": "Cəmi {count} haqq — səhifə {page}/{pages}",
+        "prev": "Əvvəlki",
+        "next": "Növbəti"
+      },
+      "ownerPayments": {
+        "searchPlaceholder": "Axtar (qeyd…)",
+        "total": "Cəmi {count} ödəniş — səhifə {page}/{pages}"
+      },
+      "ownerPanels": {
+        "loading": "Yüklənir…",
+        "empty": "Nəticə tapılmadı."
+      }
+    },
+    "hr": {
+      "requests": {
+        "title": "Ərizələr",
+        "lead": "İşçilərin məzuniyyət, icazə, vəzifə dəyişikliyi və digər ərizələri.",
+        "newRequest": "Yeni ərizə",
+        "clearFiltersCount": "Filtrləri təmizlə ({count})",
+        "applicationNo": "Ərizə №",
+        "employeeOrApplicant": "İşçi / namizəd",
+        "createdBy": "Yaradan",
+        "openRelatedOrder": "Əlaqəli əmri aç",
+        "convertedToOrderWithNumber": "Əmrə çevrilib · №{number}",
+        "convertedToOrder": "Əmrə çevrilib",
+        "types": {
+          "JobApplication": "Vakansiyaya müraciət",
+          "ChangeOfPosition": "Vəzifə dəyişikliyi",
+          "VacationCompensation": "Məzuniyyət əvəzi",
+          "UnpaidLeave": "Ödənişsiz məzuniyyət",
+          "Vacation": "Əmək məzuniyyəti",
+          "EducationLeave": "Təhsil məzuniyyəti",
+          "EmploymentStatusChange": "İş rejimi dəyişikliyi",
+          "VacationReturn": "Məzuniyyətdən geri çağırma"
+        },
+        "status": {
+          "PendingApproval": "Gözləmədə",
+          "ConvertedToOrder": "Əmrə çevrilib"
+        }
+      },
+      "orders": {
+        "title": "Əmrlər",
+        "lead": "İşə qəbul, məzuniyyət, mükafat, cərimə və digər əmrlərin siyahısı.",
+        "newOrder": "Yeni əmr",
+        "clearFiltersCount": "Filtrləri təmizlə ({count})",
+        "orderNo": "Əmr №",
+        "employeeOrApplicant": "İşçi / namizəd",
+        "createdBy": "Yaradan",
+        "allEmployees": "Bütün işçilər",
+        "types": {
+          "Employment": "İşə qəbul",
+          "ChangeOfPosition": "Vəzifə dəyişikliyi",
+          "UnexcusedAbsence": "İcazəsiz qeyb",
+          "Warning": "Xəbərdarlıq",
+          "VacationCompensation": "Məzuniyyət əvəzi",
+          "UnpaidLeave": "Ödənişsiz məzuniyyət",
+          "Vacation": "Əmək məzuniyyəti",
+          "EducationLeave": "Təhsil məzuniyyəti",
+          "Reprimand": "Töhmət",
+          "SevereReprimand": "Ciddi töhmət",
+          "Bonus": "Mükafat",
+          "WorkOnNonWorkday": "İstirahət/bayram günü işi",
+          "EmploymentStatusChange": "İş rejimi dəyişikliyi",
+          "VacationReturn": "Məzuniyyətdən geri çağırma"
+        }
+      },
+      "timesheet": {
+        "title": "Tabel",
+        "lead": "İşçilərin aylıq iş vaxtının uçotu tabeli.",
+        "prevMonth": "Əvvəlki ay",
+        "nextMonth": "Növbəti ay",
+        "month": "Ay",
+        "year": "İl",
+        "thisMonth": "Bu ay",
+        "exportExcel": "Excel-ə yüklə",
+        "exporting": "Hazırlanır…",
+        "employees": "İşçi",
+        "calendarDays": "Təqvim günü",
+        "weekendDays": "Şənbə və bazar",
+        "normWorkingDays": "İş günü norması",
+        "employee": "İşçi",
+        "normHeader": "Norma",
+        "actualHeader": "Faktiki",
+        "vacationHeader": "Məzuniyyət",
+        "daysHours": "gün / saat",
+        "days": "gün",
+        "noEmployees": "Bu ay üçün işçi yoxdur.",
+        "cellTitle": "{date} · {hours} saat",
+        "legend": {
+          "workRest": "İş və istirahət",
+          "leaves": "Məzuniyyətlər",
+          "other": "Digər",
+          "weekendTitle": "Həftə sonu",
+          "weekendChip": "Şən · B",
+          "weekendHint": "Şənbə və bazar sütunları narıncı fonla seçilir"
+        },
+        "codes": {
+          "İ": "İş günü (altında iş saatı)",
+          "Q": "Qeyri-iş günü (istirahət)",
+          "B": "Bayram / hüzn günü",
+          "H": "Bayram / hüzn günü",
+          "M": "Əmək məzuniyyəti",
+          "TM": "Təhsil məzuniyyəti",
+          "ÖM": "Ödənişsiz məzuniyyət",
+          "Y": "Sosial məzuniyyət",
+          "X": "Xəstəlik vərəqəsi",
+          "E": "Ezamiyyət",
+          "İG": "İşə gəlməmə (üzrsüz)"
+        },
+        "months": [
+          "Yanvar",
+          "Fevral",
+          "Mart",
+          "Aprel",
+          "May",
+          "İyun",
+          "İyul",
+          "Avqust",
+          "Sentyabr",
+          "Oktyabr",
+          "Noyabr",
+          "Dekabr"
+        ],
+        "weekdays": [
+          "B",
+          "B.e",
+          "Ç.a",
+          "Çər",
+          "C.a",
+          "Cüm",
+          "Şən"
+        ]
+      },
+      "calendar": {
+        "title": "İstehsalat təqvimi",
+        "lead": "Bayram və qeyri-iş günləri. Tabel və məzuniyyət müddəti bu təqvimə əsasən hesablanır.",
+        "prevYear": "Əvvəlki il",
+        "nextYear": "Növbəti il",
+        "workWeekAria": "İş həftəsi",
+        "scheduleTab": "{days} günlük iş həftəsi",
+        "bulkAdd": "Toplu əlavə et",
+        "addDay": "Gün əlavə et",
+        "workingDays": "İş günü",
+        "nonWorkingDays": "Qeyri-iş günü",
+        "markedDays": "Qeyd olunmuş gün",
+        "workingDaysSchedules": "İş günü: {five} / {six} günlük",
+        "confirmDelete": "{date} — «{name}» silinsin?",
+        "legend": {
+          "holiday": "Bayram",
+          "replacement": "Əvəz iş günü",
+          "nonWorking": "Qeyri-iş günü (qeyd)",
+          "weekend": "Həftə sonu",
+          "hint": "Gün üzərinə klikləyərək əlavə edin və ya redaktə edin"
+        },
+        "monthSummary": "<b>{working}</b> iş günü · {nonWorking} qeyri-iş",
+        "entryTitle": "{name} · {type}",
+        "noEntries": "Qeyd yoxdur",
+        "scheduleDays": "{days} gün",
+        "dayTypes": {
+          "1": {
+            "label": "Bayram",
+            "hint": "Bayram və ya hüzn günü — qeyri-iş günü"
+          },
+          "2": {
+            "label": "İş günü",
+            "hint": "İstirahət gününün əvəzinə işlənən gün"
+          },
+          "3": {
+            "label": "Qeyri-iş günü",
+            "hint": "Əlavə istirahət günü"
+          }
+        },
+        "dayType": "Gün növü",
+        "dayTypeAria": "Gün növü",
+        "scheduleAria": "İş qrafiki",
+        "scheduleAll": "Hamıya",
+        "scheduleOnly": "Yalnız {days} günlük",
+        "editDayTitle": "Təqvim gününü redaktə et",
+        "newDayTitle": "Yeni təqvim günü",
+        "namePlaceholder": "Məs. Novruz bayramı",
+        "appliesTo": "Hansı iş qrafikinə tətbiq olunur",
+        "reasonOptional": "Səbəb (ixtiyari)",
+        "bulkTitle": "Təqvim günlərini toplu əlavə et",
+        "start": "Başlanğıc",
+        "endOptional": "Bitmə (boşdursa 1 gün)",
+        "end": "Bitmə",
+        "addRow": "Sətir əlavə et",
+        "deleteRow": "Sətri sil",
+        "totalDays": "Cəmi {count} gün",
+        "skipNote": "Artıq mövcud tarixlər atlanır.",
+        "endBeforeStart": "Bitmə tarixi başlanğıc tarixindən əvvəl ola bilməz",
+        "bulkSaved": "{created} gün əlavə edildi.",
+        "bulkSavedSkipped": "{created} gün əlavə edildi, {skipped} gün artıq mövcud olduğu üçün atlandı.",
+        "months": [
+          "Yanvar",
+          "Fevral",
+          "Mart",
+          "Aprel",
+          "May",
+          "İyun",
+          "İyul",
+          "Avqust",
+          "Sentyabr",
+          "Oktyabr",
+          "Noyabr",
+          "Dekabr"
+        ],
+        "weekdays": [
+          "B.e",
+          "Ç.a",
+          "Çər",
+          "C.a",
+          "Cüm",
+          "Şən",
+          "Baz"
+        ]
+      },
+      "dictionaries": {
+        "title": "Lüğətlər",
+        "lead": "İşçi kartı, ərizə və əmrlərdə seçim kimi istifadə olunan vəzifələr və təhsil ocaqları.",
+        "navAria": "Lüğətlər",
+        "sections": {
+          "jobs": {
+            "title": "Vəzifələr",
+            "hint": "İşçi kartı, ərizə və əmrlərdə seçilən vəzifələr"
+          },
+          "institutions": {
+            "title": "Təhsil ocaqları",
+            "hint": "Universitet və kolleclər — işçinin təhsil qeydləri üçün"
+          }
+        },
+        "newJob": "Yeni vəzifə",
+        "newInstitution": "Yeni təhsil ocağı",
+        "searchJobs": "Vəzifə axtar…",
+        "searchInstitutions": "Təhsil ocağı axtar…",
+        "resultsCount": "{count} nəticə",
+        "noResults": "Nəticə tapılmadı",
+        "changeSearch": "Axtarış sözünü dəyişin.",
+        "jobsEmptyTitle": "Vəzifələr siyahısı boşdur",
+        "institutionsEmptyTitle": "Təhsil ocaqları siyahısı boşdur",
+        "emptyHint": "İlk qeydi əlavə etmək üçün yuxarıdakı düymədən istifadə edin.",
+        "confirmDeleteJob": "«{name}» vəzifəsi silinsin?",
+        "confirmDeleteInstitution": "«{name}» silinsin?",
+        "editJob": "Vəzifəni redaktə et",
+        "editInstitution": "Təhsil ocağını redaktə et",
+        "jobName": "Vəzifənin adı",
+        "institutionName": "Təhsil ocağının adı",
+        "institutionTypes": {
+          "1": "Ali məktəb",
+          "2": "Kollec"
+        }
+      },
+      "common": {
+        "loading": "Yüklənir…",
+        "confirmDeleteTitle": "Silməni təsdiqləyin",
+        "selectEmployee": "İşçi seçin…",
+        "selectJob": "Vəzifə seçin…",
+        "selectInstitution": "Təhsil ocağı seçin…"
+      },
+      "enums": {
+        "months": {
+          "1": "Yanvar",
+          "2": "Fevral",
+          "3": "Mart",
+          "4": "Aprel",
+          "5": "May",
+          "6": "İyun",
+          "7": "İyul",
+          "8": "Avqust",
+          "9": "Sentyabr",
+          "10": "Oktyabr",
+          "11": "Noyabr",
+          "12": "Dekabr"
+        },
+        "gender": {
+          "1": "Kişi",
+          "2": "Qadın"
+        },
+        "text": {
+          "Male": "Kişi",
+          "Female": "Qadın",
+          "FullTime": "Tam ştat",
+          "HalfTime": "Yarım ştat"
+        },
+        "maritalStatuses": {
+          "0": "Subay",
+          "1": "Evli"
+        },
+        "militaryServices": {
+          "1": "Xidmət etməyib",
+          "2": "Xidmət edib",
+          "3": "Hərbi xidmətdən azaddır"
+        },
+        "educationLevels": {
+          "0": "Yoxdur",
+          "1": "Ali (bakalavr)",
+          "2": "Ali (magistr)",
+          "3": "Ali (doktorantura)",
+          "4": "Ümumi orta",
+          "5": "Tam orta",
+          "6": "İlk peşə-ixtisas",
+          "7": "Orta ixtisas",
+          "8": "Orta ixtisas (ümumi orta əsasında)",
+          "9": "Orta ixtisas (tam orta əsasında)",
+          "10": "Ali (natamam, 1993-dən əvvəl)",
+          "11": "Ali (tam, 1997-dən əvvəl)"
+        },
+        "employmentTypes": {
+          "1": "Tam ştat",
+          "2": "Yarım ştat"
+        },
+        "employeeStatuses": {
+          "1": "Aktiv",
+          "2": "Qeyri-aktiv"
+        },
+        "workingDays": {
+          "1": "5 günlük iş həftəsi",
+          "2": "6 günlük iş həftəsi"
+        },
+        "disciplinaryTypes": {
+          "1": "Xəbərdarlıq",
+          "2": "Töhmət",
+          "3": "Ciddi töhmət"
+        },
+        "paymentMethods": {
+          "Cash": "Nağd",
+          "BankTransfer": "Bank köçürməsi",
+          "Card": "Kart"
+        },
+        "payrollStatus": {
+          "1": "Qaralama",
+          "2": "Hesablanıb",
+          "3": "Təsdiqlənib",
+          "4": "Ödənilib"
+        },
+        "salaryPaymentStatus": {
+          "1": "Qaralama",
+          "2": "Ödənilib"
+        },
+        "vacationPayStatus": {
+          "1": "Gözləyir",
+          "2": "Ödənilib"
+        },
+        "applicationStatus": {
+          "PendingApproval": "Gözləmədə",
+          "ConvertedToOrder": "Əmrə çevrilib"
+        }
+      },
+      "forms": {
+        "selectPlaceholder": "Seçin…",
+        "fieldRequired": "«{field}» sahəsi doldurulmalıdır.",
+        "applicationKinds": {
+          "JobApplication": "Vakansiyaya müraciət",
+          "ChangeOfPosition": "Vəzifə dəyişikliyi",
+          "VacationCompensation": "Məzuniyyət əvəzi",
+          "UnpaidLeave": "Ödənişsiz məzuniyyət",
+          "Vacation": "Əmək məzuniyyəti",
+          "EducationLeave": "Təhsil məzuniyyəti",
+          "EmploymentStatusChange": "İş rejimi dəyişikliyi",
+          "VacationReturn": "Məzuniyyətdən geri çağırma"
+        },
+        "orderKinds": {
+          "Employment": "İşə qəbul",
+          "ChangeOfPosition": "Vəzifə dəyişikliyi",
+          "UnexcusedAbsence": "İcazəsiz qeyb",
+          "Warning": "Xəbərdarlıq / töhmət",
+          "VacationCompensation": "Məzuniyyət əvəzi",
+          "UnpaidLeave": "Ödənişsiz məzuniyyət",
+          "Vacation": "Əmək məzuniyyəti",
+          "EducationLeave": "Təhsil məzuniyyəti",
+          "Reprimand": "Töhmət",
+          "SevereReprimand": "Ciddi töhmət",
+          "Bonus": "Mükafat",
+          "WorkOnNonWorkday": "İstirahət / bayram günü işi",
+          "EmploymentStatusChange": "İş rejimi dəyişikliyi",
+          "VacationReturn": "Məzuniyyətdən geri çağırma"
+        },
+        "labels": {
+          "surname": "Soyad",
+          "name": "Ad",
+          "fathersName": "Ata adı",
+          "gender": "Cins",
+          "telephone": "Telefon",
+          "homePhone": "Ev telefonu",
+          "address": "Ünvan",
+          "job": "Vəzifə",
+          "jobStartDate": "İşə başlama tarixi",
+          "employee": "İşçi",
+          "newJob": "Yeni vəzifə",
+          "changeDate": "Dəyişiklik tarixi",
+          "compensationDays": "Kompensasiya ediləcək gün sayı",
+          "notes": "Qeyd",
+          "startDate": "Başlanğıc tarixi",
+          "endDate": "Bitmə tarixi",
+          "daysCount": "Gün sayı",
+          "reason": "Səbəb",
+          "newEmploymentType": "Yeni iş rejimi",
+          "orderSupervisor": "Əmrin icrasına nəzarət edən",
+          "returnDate": "İşə qayıtma tarixi",
+          "bonusAmount": "Mükafat məbləği (₼)",
+          "salaryMonth": "Maaş ayı",
+          "salaryYear": "Maaş ili",
+          "absenceDate": "Qeyb tarixi",
+          "type": "Növ",
+          "date": "Tarix"
+        },
+        "hints": {
+          "vacationEnd": "Bitmə tarixi və ya gün sayından yalnız birini doldurun. Bayram günləri avtomatik çıxılır.",
+          "workOnNonWorkdayEnd": "Boş buraxsanız yalnız başlanğıc günü nəzərdə tutulur."
+        }
+      },
+      "documents": {
+        "createApplication": {
+          "title": "Yeni ərizə",
+          "kind": "Ərizə növü",
+          "pastDateWarning": "⚠️ Keçmiş tarix seçildi. PayrollRun finalized olunmamış olduğundan əmin olun."
+        },
+        "createOrder": {
+          "title": "Yeni əmr",
+          "kind": "Əmr növü",
+          "lead": "Yalnız ərizəsiz verilən əmrlər burada yaradılır. İşə qəbul, məzuniyyət, vəzifə və iş rejimi dəyişikliyi əmrləri müvafiq ərizənin təsdiqi ilə avtomatik yaranır.",
+          "payrollFinalized": "⚠️ {year}/{month} ayı üçün PayrollRun artıq finalized-dır (status: {status}). Bonus əlavə edilə bilməz!"
+        },
+        "detail": {
+          "application": "Ərizə",
+          "order": "Əmr",
+          "title": "{kind} · {type}",
+          "titleWithNumber": "{kind} №{number} · {type}",
+          "back": "← Geri",
+          "noData": "Əlavə məlumat yoxdur.",
+          "relatedDocument": "Əlaqəli sənəd",
+          "related": {
+            "orderNumber": "Əmr №{number}",
+            "applicationNumber": "Ərizə №{number}",
+            "application": "Əlaqəli ərizə"
+          },
+          "convertedNotice": "Ərizə əmrə çevrildi.",
+          "deleteConfirm": "{what} №{number} silinsin?",
+          "deleteConfirmNoNumber": "{what} silinsin?",
+          "deleting": "Silinir…",
+          "delete": "Sil",
+          "preparing": "Hazırlanır…",
+          "converting": "Çevrilir…",
+          "convert": "Əmrə çevir",
+          "downloadPdf": "Sənədi yüklə (PDF)",
+          "candidate": "Namizəd",
+          "percentValue": "{value}%",
+          "daysCount": "{count, plural, one {# gün} other {# gün}}",
+          "laborCase": {
+            "withArticle": "Əmək Məcəlləsi, maddə {article} · bənd {clause}",
+            "withoutArticle": "Əmək Məcəlləsi · bənd {clause}"
+          },
+          "fields": {
+            "employee": "İşçi",
+            "currentJob": "Cari vəzifə",
+            "newJob": "Yeni vəzifə",
+            "job": "Vəzifə",
+            "jobApplication": "Vakansiyaya müraciət",
+            "laborCodeCase": "Müqavilənin əsası",
+            "orderExecutionSupervisor": "Əmrin icrasına nəzarət edən",
+            "startDate": "Başlanğıc tarixi",
+            "endDate": "Bitmə tarixi",
+            "setDate": "Tarix",
+            "returnDate": "İşə qayıtma tarixi",
+            "returnToWorkDate": "İşə çıxma tarixi",
+            "unusedDaysReturned": "Balansa qaytarılan gün",
+            "requestedDays": "Gün sayı",
+            "totalRequestedDays": "Gün sayı",
+            "vacationDays": "Məzuniyyət günləri",
+            "compensatedDays": "Kompensasiya günləri",
+            "workYearStart": "İş ilinin başlanğıcı",
+            "workYearEnd": "İş ilinin sonu",
+            "notes": "Qeyd",
+            "reason": "Səbəb",
+            "currentEmploymentType": "Cari iş rejimi",
+            "newEmploymentType": "Yeni iş rejimi",
+            "bonusQuantity": "Mükafat məbləği",
+            "salaryMonth": "Maaş ayı",
+            "salaryYear": "Maaş ili",
+            "district": "Rayon / məhkəmə",
+            "judgementNo": "Qərar №",
+            "judgementDate": "Qərar tarixi",
+            "percentageSalary": "Tutulma faizi",
+            "stateFee": "Dövlət rüsumu",
+            "creditor": "Alıcı (kreditor)",
+            "debt": "Borc",
+            "totalPaid": "Ödənilmiş məbləğ",
+            "remainingDebt": "Qalan borc",
+            "disciplinaryType": "İntizam növü",
+            "name": "Ad",
+            "surname": "Soyad",
+            "fathersName": "Ata adı",
+            "gender": "Cins",
+            "telephone": "Telefon",
+            "homeTelephoneNumber": "Ev telefonu",
+            "address": "Ünvan",
+            "createdBy": "Yaradan",
+            "createdAt": "Yaradılma tarixi",
+            "updatedAt": "Son dəyişiklik"
+          }
+        },
+        "signed": {
+          "title": "İmzalanmış sənəd",
+          "note": "Sənədi PDF kimi yükləyin, çap edib imzalayın və skan etdiyiniz nüsxəni bura əlavə edin.",
+          "upload": "+ İmzalı sənəd yüklə",
+          "uploading": "Yüklənir…",
+          "empty": "Hələ imzalanmış sənəd yüklənməyib.",
+          "view": "Baxış",
+          "download": "Yüklə",
+          "delete": "Sil",
+          "deleteConfirm": "“{name}” silinsin?",
+          "popupBlocked": "Brauzer yeni tabın açılmasını blokladı. Pop-up icazəsi verin və ya “Yüklə” düyməsindən istifadə edin.",
+          "tooLarge": "Faylın ölçüsü 20 MB-dan çox ola bilməz."
+        },
+        "convertJobApplication": {
+          "title": "{name} — işə qəbul əmri",
+          "contractStart": "Müqavilənin başlanğıcı",
+          "contractEnd": "Müqavilənin bitməsi",
+          "basis": "Müddətli müqavilənin əsası",
+          "basisHint": "Azərbaycan Respublikasının Əmək Məcəlləsinin müvafiq maddəsi və bəndi seçilməlidir.",
+          "caseRequired": "Müddətli müqavilənin əsası seçilməlidir.",
+          "submit": "Əmrə çevir"
+        },
+        "laborCase": {
+          "placeholder": "Maddə və bəndi seçin…",
+          "searchPlaceholder": "Bənd üzrə axtar…",
+          "noResults": "Nəticə tapılmadı",
+          "article": "Maddə {code}",
+          "shortArticle": "m. {code}"
+        }
+      },
+      "employees": {
+        "experience": "{years, plural, one {# il} other {# il}}, {months, plural, one {# ay} other {# ay}}, {days, plural, one {# gün} other {# gün}}",
+        "list": {
+          "title": "İşçilər",
+          "lead": "İşçilərin siyahısı, vəzifə və maaş məlumatları.",
+          "searchPlaceholder": "Ad, soyad və ya ata adı üzrə axtar…",
+          "clearFilters": "Filtrləri təmizlə",
+          "clearFiltersCount": "Filtrləri təmizlə ({count})",
+          "add": "+ Yeni işçi",
+          "filtersAria": "Filtrlər",
+          "sortAria": "Çeşidlə",
+          "columns": {
+            "no": "№",
+            "employee": "İşçi",
+            "job": "Vəzifə",
+            "fin": "FİN",
+            "phone": "Telefon",
+            "employmentType": "İş rejimi",
+            "startWork": "İşə başlama",
+            "status": "Status"
+          },
+          "sort": {
+            "registerAsc": "Tabel № ↑",
+            "registerDesc": "Tabel № ↓",
+            "surnameAsc": "Soyad A→Z",
+            "surnameDesc": "Soyad Z→A",
+            "newest": "Ən yeni işə qəbul",
+            "oldest": "Ən köhnə işə qəbul"
+          },
+          "emptyNotFoundTitle": "Nəticə tapılmadı",
+          "emptyFilterHint": "Axtarışı və ya filtrləri dəyişin.",
+          "emptyTitle": "Hələ işçi yoxdur",
+          "emptyHint": "İlk işçini əlavə etmək üçün “+ Yeni işçi” düyməsindən istifadə edin.",
+          "open": "Aç",
+          "deleteConfirm": "{name} silinsin?",
+          "tenureYears": "{count} il",
+          "tenureMonths": "{count} ay",
+          "tenureLessThanMonth": "1 aydan az",
+          "loadFailedTitle": "Məlumat alınmadı",
+          "createTitle": "Yeni işçi",
+          "jobRequired": "Vəzifə seçilməlidir."
+        },
+        "detail": {
+          "title": "İşçi kartı",
+          "lead": "Şəxsi məlumatlar, iş qrafiki, əvvəlki iş yerləri və təhsil.",
+          "back": "← İşçilərə qayıt",
+          "errorTitle": "İşçi alınmadı",
+          "jobNotAssigned": "Vəzifə təyin edilməyib",
+          "registerNumber": "Tabel №{number}",
+          "startedAt": "İşə başlama",
+          "inThisOrganization": "Bu təşkilatda",
+          "employmentType": "İş rejimi",
+          "tabs": {
+            "info": "Məlumatlar",
+            "schedule": "İş qrafiki",
+            "work": "İş tarixçəsi",
+            "education": "Təhsil",
+            "vacation": "Məzuniyyət balansı",
+            "documents": "Ərizə və əmrlər",
+            "payments": "Maaş ödənişləri"
+          }
+        },
+        "fields": {
+          "surname": "Soyad",
+          "name": "Ad",
+          "fathersName": "Ata adı",
+          "gender": "Cins",
+          "birthDate": "Doğum tarixi",
+          "nationality": "Milliyyət",
+          "finCode": "FİN kod",
+          "idCardNumber": "Şəxsiyyət vəsiqəsinin nömrəsi",
+          "socialSecurityNumber": "Sosial sığorta nömrəsi (SSN)",
+          "maritalStatus": "Ailə vəziyyəti",
+          "numberOfChildren": "Uşaqların sayı",
+          "childrenUnder14Count": "14 yaşadək uşaqların sayı",
+          "militaryService": "Hərbi xidmət",
+          "education": "Təhsil",
+          "veteran": "Veteran",
+          "disability": "Əlillik",
+          "karabakhWorker": "Qarabağ və azad olunmuş ərazilərdə çalışır",
+          "singleParent": "Tək valideyn",
+          "disabledChild": "Əlil uşağı var",
+          "phoneNumber": "Mobil telefon",
+          "homePhoneNumber": "Ev telefonu",
+          "email": "E-poçt",
+          "registeredAddress": "Qeydiyyat ünvanı",
+          "currentAddress": "Faktiki ünvan",
+          "job": "Vəzifə",
+          "startWorkDate": "İşə başlama tarixi",
+          "employmentType": "İş rejimi",
+          "workingDays": "İş həftəsi",
+          "vacationDays": "İllik əsas məzuniyyət (gün)",
+          "status": "Status",
+          "contractNumber": "Əmək müqaviləsinin nömrəsi",
+          "baseSalary": "Əsas əmək haqqı (₼)",
+          "salaryBank": "Maaş bankı",
+          "bankAccount": "Bank hesabı"
+        },
+        "sections": {
+          "personal": "Şəxsi məlumatlar",
+          "family": "Ailə və sosial vəziyyət",
+          "contact": "Əlaqə",
+          "work": "İş məlumatları",
+          "bank": "Müqavilə və bank",
+          "jobChangeNote": "Vəzifə dəyişikliyi müvafiq ərizə və əmr vasitəsilə aparılır."
+        },
+        "info": {
+          "gender": "Cins",
+          "birthDate": "Doğum tarixi",
+          "nationality": "Milliyyət",
+          "finCode": "FİN kod",
+          "idCardNumber": "Şəxsiyyət vəsiqəsi",
+          "ssn": "SSN",
+          "maritalStatus": "Ailə vəziyyəti",
+          "numberOfChildren": "Uşaqların sayı",
+          "childrenUnder14Count": "14 yaşadək uşaqlar",
+          "militaryService": "Hərbi xidmət",
+          "education": "Təhsil",
+          "veteran": "Veteran",
+          "disability": "Əlillik",
+          "karabakhWorker": "Qarabağ və azad olunmuş ərazilərdə",
+          "singleParent": "Tək valideyn",
+          "disabledChild": "Əlil uşağı var",
+          "phoneNumber": "Mobil telefon",
+          "homePhoneNumber": "Ev telefonu",
+          "email": "E-poçt",
+          "registeredAddress": "Qeydiyyat ünvanı",
+          "currentAddress": "Faktiki ünvan",
+          "job": "Vəzifə",
+          "employmentType": "İş rejimi",
+          "workingDays": "İş həftəsi",
+          "annualVacation": "İllik əsas məzuniyyət",
+          "totalExperience": "Ümumi iş stajı",
+          "organizationExperience": "Bu təşkilatdakı staj",
+          "contractNumber": "Əmək müqaviləsi №",
+          "baseSalary": "Əsas əmək haqqı",
+          "salaryBank": "Maaş bankı",
+          "bankAccount": "Bank hesabı",
+          "createdBy": "Qeydə alan",
+          "daysCount": "{count, plural, one {# gün} other {# gün}}"
+        },
+        "schedule": {
+          "title": "Həftəlik iş qrafiki",
+          "note": "Hər gün üçün iş saatını təyin edin, istirahət günlərini söndürün. Yeni qrafik saxlandığı gündən qüvvəyə minir, tabel isə işçinin qrafikinə görə hesablanır",
+          "currentScheduleFrom": " (cari qrafik {date} tarixindən).",
+          "presetsLabel": "Hazır şablon",
+          "presets": {
+            "fiveDays": "5 günlük · 8 saat",
+            "sixDays": "6 günlük · 8 saat",
+            "partTime": "Yarım ştat · 4 saat"
+          },
+          "days": {
+            "monday": "Bazar ertəsi",
+            "tuesday": "Çərşənbə axşamı",
+            "wednesday": "Çərşənbə",
+            "thursday": "Cümə axşamı",
+            "friday": "Cümə",
+            "saturday": "Şənbə",
+            "sunday": "Bazar"
+          },
+          "workDay": "İş günü",
+          "restDay": "İstirahət",
+          "dayHoursAria": "{day} iş saatı",
+          "hoursUnit": "saat",
+          "workDaysStat": "İş günü",
+          "weeklyHoursStat": "Həftəlik saat",
+          "saved": "Qrafik saxlanıldı ✓",
+          "save": "Qrafiki yadda saxla"
+        },
+        "vacation": {
+          "title": "Məzuniyyət balansı",
+          "recalculate": "Yenidən hesabla",
+          "recalculating": "Hesablanır…",
+          "recalculated": "✓ Balans yenidən hesablandı",
+          "emptyTitle": "Məzuniyyət balansı yoxdur",
+          "emptyText": "İşçi üçün hələ məzuniyyət balansı yaradılmayıb.",
+          "summaryTitle": "Bütün illər üzrə cəmi",
+          "workYears": "{count} iş ili",
+          "totals": {
+            "entitled": "Ümumi hüquq",
+            "used": "İstifadə",
+            "compensated": "Kompensasiya",
+            "remaining": "Qalıq"
+          },
+          "byYears": "İş illəri üzrə ({count} il)",
+          "columns": {
+            "workYear": "İş ili",
+            "base": "Əsas",
+            "experience": "Staj",
+            "karabakh": "Qarabağ",
+            "child": "Uşaq",
+            "disabled": "Əlil",
+            "yearTotal": "İl üzrə cəmi",
+            "used": "İstifadə",
+            "comp": "Komp.",
+            "remaining": "Qalıq"
+          },
+          "note": "İşçinin məzuniyyət balansı işə başlama tarixinin ildönümünə əsasən hesablanır. İstifadə olunmayan günlər növbəti ilə keçir. Yaşıl nöqtə cari iş ilini göstərir."
+        },
+        "workHistory": {
+          "title": "Əvvəlki iş yerləri",
+          "add": "+ İş yeri əlavə et",
+          "note": "İşçinin bu təşkilatdan əvvəlki iş yerləri. Burada daxil edilən müddətlər ümumi iş stajının hesablanmasına daxil olur.",
+          "emptyTitle": "Əvvəlki iş yeri qeydə alınmayıb",
+          "emptyText": "Staj düzgün hesablansın deyə işçinin əvvəlki iş yerlərini əlavə edin.",
+          "ongoing": "davam edir",
+          "deleteConfirm": "{name} qeydi silinsin?",
+          "modalTitle": "Əvvəlki iş yeri",
+          "company": "Təşkilat",
+          "position": "Vəzifə",
+          "startDate": "Başlanğıc tarixi",
+          "endDate": "Bitmə tarixi",
+          "notes": "Qeyd"
+        },
+        "education": {
+          "title": "Təhsil",
+          "add": "+ Təhsil əlavə et",
+          "note": "İşçinin bitirdiyi və ya davam etdirdiyi təhsil müəssisələri, diplom məlumatları.",
+          "emptyTitle": "Təhsil qeydi yoxdur",
+          "emptyText": "İşçinin təhsil müəssisəsini və diplom məlumatlarını əlavə edin.",
+          "ongoing": "davam edir",
+          "fallback": "Təhsil",
+          "deleteConfirm": "{name} qeydi silinsin?",
+          "diploma": "Diplom:",
+          "registerNumber": "Qeydiyyat №:",
+          "modalTitle": "Təhsil məlumatı",
+          "institution": "Təhsil ocağı",
+          "level": "Təhsil səviyyəsi",
+          "faculty": "Fakültə",
+          "specialty": "İxtisas",
+          "startDate": "Başlanğıc",
+          "endDate": "Bitmə",
+          "diplomaNumber": "Diplomun seriya və nömrəsi",
+          "registerNumberLabel": "Qeydiyyat nömrəsi",
+          "institutionRequired": "Təhsil ocağı seçilməlidir."
+        },
+        "documents": {
+          "applications": "Ərizələr",
+          "addApplication": "+ Yeni ərizə",
+          "noApplicationsTitle": "Ərizə yoxdur",
+          "noApplicationsText": "Bu işçiyə aid ərizə hələ yaradılmayıb.",
+          "orders": "Əmrlər",
+          "addOrder": "+ Yeni əmr",
+          "noOrdersTitle": "Əmr yoxdur",
+          "noOrdersText": "Bu işçiyə aid əmr hələ yaradılmayıb.",
+          "columns": {
+            "no": "№",
+            "kind": "Növ",
+            "date": "Tarix",
+            "status": "Status"
+          },
+          "pending": "Gözləmədə",
+          "converted": "Əmrə çevrilib",
+          "convertedWithOrder": "Əmrə çevrilib · №{number} →",
+          "openOrder": "Əlaqəli əmri aç"
+        },
+        "payments": {
+          "title": "Maaş Ödənişləri",
+          "note": "{name} üçün bütün maaş ödənişləri: avtomatik payroll, manual ödənişlər və məzuniyyət haqqı.",
+          "payslipTab": "Maaş Ödənişləri (Payslip)",
+          "vacationTab": "Məzuniyyət Ödənişləri",
+          "payslips": {
+            "emptyTitle": "Payslip yoxdur",
+            "emptyText": "Bu işçi üçün hələ əmək haqqı hesablanmayıb.",
+            "columns": {
+              "period": "Dövr",
+              "baseSalary": "Baza maaş",
+              "bonus": "Bonus",
+              "adjustment": "Düzəliş",
+              "gross": "Gross",
+              "net": "Xalis",
+              "employerCost": "İşəgötürən xərci",
+              "status": "Status",
+              "actions": "Əməliyyatlar"
+            },
+            "paid": "Ödənilib",
+            "pay": "Ödə",
+            "payTitle": "Əmək Haqqını Ödə",
+            "baseSalaryLabel": "Baza maaş:",
+            "bonusLabel": "Bonus:",
+            "adjustmentLabel": "Düzəliş:",
+            "grossLabel": "Gross:",
+            "netLabel": "Xalis:",
+            "employerCostLabel": "İşəgötürən xərci:",
+            "paymentMethod": "Ödəniş üsulu",
+            "paying": "Ödənilir…",
+            "paySubmit": "Ödəniş et"
+          },
+          "vacationPays": {
+            "emptyTitle": "Məzuniyyət ödənişi yoxdur",
+            "emptyText": "İşçiyə hələ məzuniyyət əmri verilməyib və ya məzuniyyət ödənişi yaradılmayıb.",
+            "columns": {
+              "vacationPeriod": "Məzuniyyət dövrü",
+              "days": "Günlər",
+              "avgMonthly": "Orta aylıq",
+              "avgDaily": "Orta günlük",
+              "amount": "Məbləğ",
+              "dueDate": "Son ödəmə",
+              "status": "Status",
+              "actions": "Əməliyyatlar"
+            },
+            "overdue": "(gecikdi)",
+            "pay": "Ödə",
+            "payTitle": "Məzuniyyət Haqqını Ödə",
+            "vacationLabel": "Məzuniyyət:",
+            "daysLabel": "Günlər:",
+            "avgMonthlyLabel": "Orta aylıq maaş:",
+            "avgDailyLabel": "Orta günlük:",
+            "dueDateLabel": "Son ödəmə:",
+            "amountLabel": "Məbləğ:",
+            "paymentMethod": "Ödəniş üsulu",
+            "paying": "Ödənilir…",
+            "paySubmit": "Ödəniş et"
+          },
+          "salaryPayments": {
+            "emptyTitle": "Manual ödəniş yoxdur",
+            "emptyText": "İşçiyə hələ fərdi maaş ödənişi edilməyib.",
+            "columns": {
+              "date": "Tarix",
+              "period": "Dövr (Ay/İl)",
+              "baseSalary": "Baza maaş",
+              "bonuses": "Bonuslar",
+              "adjustments": "Düzəlişlər",
+              "total": "Ümumi məbləğ",
+              "paymentMethod": "Ödəniş üsulu",
+              "status": "Status"
+            },
+            "monthYear": "{month}/{year}"
+          }
+        }
+      }
+    },
+    "inventory": {
+      "categories": {
+        "Material": "Material",
+        "Equipment": "Avadanlıq",
+        "Service": "Xidmət",
+        "Supply": "Təchizat",
+        "Other": "Digər"
+      },
+      "purchaseStatus": {
+        "0": "Hazırlanır",
+        "1": "Qəbul edilib",
+        "2": "Ləğv edilib",
+        "unknown": "Naməlum"
+      },
+      "recordStatus": {
+        "active": "Aktiv",
+        "inactive": "Deaktiv"
+      },
+      "fields": {
+        "material": "Material",
+        "nomenclature": "Nomenklatura",
+        "invoice": "Qaimə",
+        "document": "Sənəd",
+        "total": "Ümumi",
+        "currentStock": "Cari qalıq",
+        "unit": "Ölçü vahidi",
+        "category": "Kateqoriya",
+        "minStock": "Min. ehtiyat",
+        "minStockFull": "Minimum ehtiyat",
+        "lastTransaction": "Son əməliyyat",
+        "stock": "Qalıq",
+        "deficit": "Çatışmır",
+        "purchasePrice": "Alış qiyməti",
+        "unitPurchasePrice": "Vahid alış qiyməti",
+        "lineTotal": "Sətir məbləği",
+        "vendor": "Tədarükçü",
+        "lineCount": "Sətir sayı",
+        "issueNumber": "Sənəd nömrəsi",
+        "onHand": "Anbarda olan",
+        "description": "Təsvir"
+      },
+      "pages": {
+        "warehouse": {
+          "title": "Anbar",
+          "badge": "Anbar",
+          "lead": "Materialların real vaxt qalıqları. Daxilolma qalığı artırır, çıxarış azaldır."
+        },
+        "materials": {
+          "title": "Materiallar",
+          "badge": "Nomenklatura",
+          "lead": "Anbarda istifadə olunan mal və xidmətlərin nomenklatura reyestri. Hər materialın unikal kodu, kateqoriyası və ölçü vahidi var."
+        },
+        "receipts": {
+          "title": "Daxilolmalar",
+          "badge": "Daxilolma",
+          "lead": "Anbara daxil olan mallar. Məhsullar Payments bölməsindəki alışlarda alınır və orada qəbul edilir — bu səhifə yalnız həmin qəbulların tarixçəsini göstərir."
+        },
+        "issues": {
+          "title": "Çıxarışlar",
+          "badge": "Çıxarış",
+          "lead": "Çıxarış sənədləri və anbar jurnalı. Sənəd yaradılan kimi stok azalır."
+        },
+        "issueDetail": {
+          "title": "Çıxarış sənədi",
+          "back": "← Çıxarışlara qayıt",
+          "lead": "Sənəd, sətirlər və çıxarılan nomenklaturalar."
+        },
+        "nomenclatureDetail": {
+          "title": "Nomenklatura məlumatı",
+          "back": "← Materiallara qayıt",
+          "lead": "Materialın məlumatları və əvvəlki alış qiymətləri."
+        }
+      },
+      "actions": {
+        "newIssue": "+ Yeni çıxarış",
+        "newMaterial": "+ Yeni material",
+        "addNomenclature": "+ Nomenklatura əlavə et",
+        "record": "Qeyd et",
+        "recording": "Qeyd edilir…",
+        "recordIssue": "Çıxarışı qeyd et",
+        "details": "Detal"
+      },
+      "movement": {
+        "typeReceipt": "Daxilolma",
+        "typeIssue": "Çıxarış",
+        "totalEntries": "ümumi qeyd",
+        "thisMonth": "Bu ay",
+        "materialKinds": "{count, plural, one {# material növü} other {# material növü}}",
+        "totalAmount": "Ümumi məbləğ",
+        "materialKindLabel": "Material növü",
+        "distinctIssued": "fərqli material çıxarılıb",
+        "searchReceipt": "Axtar (kod, material, qaimə, qeyd…)",
+        "searchIssue": "Axtar (kod, material, kateqoriya, qeyd…)",
+        "receiptsTitle": "Daxilolmalar",
+        "issuesTitle": "Çıxarışlar",
+        "visibleCount": "{count, plural, one {# qeyd} other {# qeyd}}",
+        "emptyReceipts": "Hələ daxilolma yoxdur — alışlar Payments bölməsində qəbul edilir.",
+        "emptyIssues": "Hələ çıxarış yoxdur.",
+        "viewInvoice": "Qaiməyə bax",
+        "viewDocument": "Sənədə bax",
+        "noMaterials": "Material yoxdur",
+        "newIssue": "Yeni çıxarış",
+        "materialRequired": "Material seçilməlidir.",
+        "quantityPositive": "Miqdar 0-dan böyük olmalıdır.",
+        "issueRecorded": "Çıxarış qeydə alındı."
+      },
+      "warehouse": {
+        "segmentsLabel": "Bölmə",
+        "stockTab": "Qalıqlar",
+        "lowTab": "Az qalan",
+        "inStock": "Anbarda olan",
+        "inStockCaption": "material qalıqdadır",
+        "low": "Az qalan",
+        "lowCaption": "minimum ehtiyatdan aşağı",
+        "out": "Bitib",
+        "outCaption": "qalığı sıfırdır",
+        "searchPlaceholder": "Axtar (kod, ad…)",
+        "stockTitle": "Anbar qalıqları",
+        "materialCount": "{count, plural, one {# material} other {# material}}",
+        "notFoundTitle": "Material tapılmadı",
+        "notFoundSearch": "Bu axtarışa uyğun material tapılmadı.",
+        "notFoundEmpty": "Hələ heç bir material əlavə edilməyib.",
+        "lowTitle": "Minimum ehtiyatdan aşağı",
+        "allSufficientTitle": "Bütün ehtiyatlar kifayətdir",
+        "allSufficientText": "Heç bir material minimum ehtiyat səviyyəsindən aşağı deyil.",
+        "stockStatus": {
+          "ok": "Kifayətdir",
+          "low": "Az qalıb",
+          "out": "Bitib",
+          "none": "Daxil edilməyib"
+        }
+      },
+      "materials": {
+        "searchPlaceholder": "Axtar (kod, ad…)",
+        "registerTitle": "Material reyestri",
+        "count": "{count, plural, one {# qeyd} other {# qeyd}}",
+        "noResults": "Nəticə tapılmadı.",
+        "purchaseHistory": "Alış tarixçəsi",
+        "deleteConfirm": "«{name}» silinsin?",
+        "historyTitle": "{name} — alış tarixçəsi",
+        "historyEmpty": "Bu material üzrə alış qeydi yoxdur.",
+        "viewInvoice": "Qaiməyə bax",
+        "formNew": "Yeni material",
+        "formEdit": "Materialı redaktə et",
+        "minStockNegative": "Minimum ehtiyat səviyyəsi mənfi ola bilməz."
+      },
+      "nomenclature": {
+        "errorDenied": "Bu məlumatlara baxmaq üçün icazəniz yoxdur.",
+        "errorNotFound": "Nomenklatura tapılmadı.",
+        "loadFailed": "Məlumat yüklənmədi",
+        "backToList": "Materiallara qayıt",
+        "loading": "Məlumat yüklənir…",
+        "generalInfo": "Ümumi məlumat",
+        "lastPurchasePrice": "Son alış qiyməti",
+        "vendorUnknown": "Tədarükçü məlum deyil",
+        "noAcceptedPurchase": "Qəbul edilmiş alış qeydi yoxdur.",
+        "previousPrices": "Əvvəlki alış qiymətləri",
+        "neverPurchased": "Bu nomenklatura hələ satın alınmayıb.",
+        "viewPurchase": "Satınalmaya bax",
+        "issuesTitle": "Bu nomenklatura üzrə çıxarışlar",
+        "noIssues": "Hələ bu nomenklatura üzrə çıxarış qeydi yoxdur."
+      },
+      "issues": {
+        "tabsLabel": "Çıxarış bölmələri",
+        "tabDocuments": "Sənədlər",
+        "tabJournal": "Jurnal",
+        "searchPlaceholder": "Axtar (sənəd nömrəsi, qeyd…)",
+        "noResults": "Nəticə tapılmadı.",
+        "empty": "Hələ çıxarış sənədi yoxdur — «Yeni çıxarış» ilə yaradın.",
+        "rowAria": "{number} sənədinin detalını aç",
+        "pagination": "Cəmi {count} sənəd — səhifə {page}/{pages}",
+        "newDocument": "Yeni çıxarış sənədi",
+        "issueDate": "Çıxarış tarixi",
+        "dateRequired": "Çıxarış tarixini qeyd edin.",
+        "linesRequired": "Ən azı bir nomenklatura əlavə edin.",
+        "invalidLines": "Hər sətirdə nomenklatura və müsbət miqdar seçin.",
+        "insufficientStock": "«{name}» üzrə qalıq kifayət deyil. Mövcud: {count}.",
+        "nomenclatureFallback": "Nomenklatura",
+        "linesAria": "Çıxarış sətirləri",
+        "linesTitle": "Çıxarış sətirləri",
+        "linesHint": "Nomenklaturaları toplu şəkildə seçib miqdar və qeydi daxil edin. Sənəd yaradılan kimi stokdan çıxılır.",
+        "loadingNomenclatures": "Nomenklaturalar yüklənir…",
+        "lineActionsAria": "Sətir əməliyyatı",
+        "quantityAria": "{name} miqdarı",
+        "noteAria": "{name} qeydi",
+        "removeAria": "{name} sətrini sil",
+        "emptyLines": "Çıxarışa əlavə edilmiş nomenklatura yoxdur — «Nomenklatura əlavə et» düyməsi ilə seçin.",
+        "bulkTitle": "Toplu çıxarış əlavə et"
+      },
+      "issueDetail": {
+        "loadFailed": "Çıxarış sənədi alınmadı",
+        "errorDenied": "Bu sənədə baxmaq üçün icazəniz yoxdur.",
+        "errorNotFound": "Çıxarış sənədi tapılmadı.",
+        "statusPrefix": "Məlumat yüklənmədi",
+        "backToList": "Siyahıya qayıt",
+        "loading": "Çıxarış sənədi yüklənir…",
+        "generalInfo": "Ümumi məlumat",
+        "status": "Status",
+        "registered": "Qeydə alınıb",
+        "linesTitle": "Çıxarış sətirləri",
+        "noLines": "Bu sənəd üçün sətir məlumatı yoxdur."
+      }
+    },
+    "reports": {
+      "title": "Hesabatlar",
+      "lead": "Bütün mənzil və qarajların illik ödəniş qrafiki — hər ay üçün ödənilib/ödənilməyib.",
+      "overviewLead": "Seçilmiş ayın gəlir/xərc hesabatı — çap edilə bilən formatda.",
+      "months": {
+        "short": {
+          "1": "Yan",
+          "2": "Fev",
+          "3": "Mar",
+          "4": "Apr",
+          "5": "May",
+          "6": "İyn",
+          "7": "İyl",
+          "8": "Avq",
+          "9": "Sen",
+          "10": "Okt",
+          "11": "Noy",
+          "12": "Dek"
+        },
+        "long": {
+          "1": "Yanvar",
+          "2": "Fevral",
+          "3": "Mart",
+          "4": "Aprel",
+          "5": "May",
+          "6": "İyun",
+          "7": "İyul",
+          "8": "Avqust",
+          "9": "Sentyabr",
+          "10": "Oktyabr",
+          "11": "Noyabr",
+          "12": "Dekabr"
+        }
+      },
+      "chart": {
+        "tableTitle": "İllik ödəniş qrafiki",
+        "propertyCount": "{count, plural, one {# əmlak} other {# əmlak}}",
+        "exportExcel": "Excel-ə ixrac",
+        "exporting": "Yüklənir…",
+        "propertyTypeAria": "Əmlak növü",
+        "apartmentsTab": "Mənzillər",
+        "garagesTab": "Qarajlar",
+        "searchPlaceholder": "Axtar (mənzil, bina, qaraj…)",
+        "clearFilters": "Filtrləri təmizlə ({count})",
+        "filterBuilding": "Bina",
+        "filterProperty": "Əmlak",
+        "filterDebt": "Borc",
+        "debtWith": "Borcu var",
+        "debtClear": "Borcu yoxdur",
+        "emptyTitle": "Əmlak tapılmadı",
+        "emptyText": "Bu axtarışa/filterə uyğun mənzil və ya qaraj yoxdur.",
+        "apartmentRow": "Mənzil {number}",
+        "garageRow": "Qaraj {number}",
+        "tooltipNoCharge": "Bu ay üçün haqq yaradılmayıb",
+        "tooltipStatus": "Vəziyyət: {status}",
+        "tooltipMonthlyFee": "Aylıq haqq: {amount}",
+        "tooltipPaid": "Ödənilib: {amount}",
+        "tooltipRemaining": "Qalıq borc: {amount}",
+        "chargeStatus": {
+          "0": "Ödənilməyib",
+          "1": "Qismən ödənilib",
+          "2": "Ödənilib"
+        }
+      },
+      "summary": {
+        "prevMonth": "Əvvəlki ay",
+        "nextMonth": "Növbəti ay",
+        "officialBalance": "Rəsmi balans:",
+        "print": "Çap et",
+        "pdfPreparing": "PDF hazırlanır…",
+        "downloadPdf": "PDF endir",
+        "reportTitle": "{month} ayının hesabatı ({year})",
+        "incomeBand": "Aylıq gəlirlər barədə hesabat (manatla)",
+        "expenseBand": "Aylıq xərclər barədə hesabat (manatla)",
+        "summaryBand": "Yekun hesabat (manatla)",
+        "columns": {
+          "collected": "Cari ay faktiki yığım",
+          "otherIncome": "Digər gəlirlər",
+          "previousBalance": "Əvvəlki balans",
+          "monthlyIncome": "Cari ay ümumi gəlir",
+          "category": "Kateqoriya",
+          "description": "Təsvir",
+          "amount": "Məbləğ",
+          "currentMonthlyIncome": "Cari aylıq gəlir",
+          "monthlyBalance": "Aylıq cəmi balans",
+          "totalMonthlyExpense": "Cəmi aylıq xərc",
+          "finalBalance": "Yekun balans"
+        },
+        "emptyExpenses": "Bu ay üzrə xərc qeydə alınmayıb.",
+        "totalExpense": "Cəmi xərc",
+        "preparedOn": "Hazırlanma tarixi: {date}",
+        "officialBalanceAll": "Rəsmi balans (bütün tarix üzrə):"
+      }
+    },
+    "sharedDebts": {
+      "columns": {
+        "service": "Xidmət",
+        "period": "Dövr",
+        "dueDate": "Son tarix",
+        "amount": "Məbləğ",
+        "paid": "Ödənilib",
+        "outstanding": "Qalıq",
+        "status": "Status"
+      },
+      "serviceCharge": "Xidmət borcu",
+      "overdue": "gecikib",
+      "overdueBadge": "Gecikib",
+      "status": {
+        "Unpaid": "Ödənilməyib",
+        "PartiallyPaid": "Qismən ödənilib",
+        "Paid": "Ödənilib",
+        "Cancelled": "Ləğv edilib"
+      },
+      "summary": {
+        "overdueLabel": "Gecikmiş",
+        "openCount": "{count, plural, one {# ödənilməmiş haqq} other {# ödənilməmiş haqq}}",
+        "overdueCount": "{count, plural, one {# borcun son tarixi keçib} other {# borcun son tarixi keçib}}",
+        "allPeriods": "Bütün dövrlər üzrə"
+      }
+    },
+    "transactions": {
+      "title": "Tranzaksiyalar",
+      "badge": "Avtomatik jurnal",
+      "lead": "Sakin ödənişləri avtomatik gəlir qeydi kimi düşür, ləğv edilən ödəniş isə geri qaytarma qeydi yaradır.",
+      "note": "Sakin/tədarükçü ödənişindən yaranan qeydlər avtomatikdir və silinə bilməz — ödəniş ləğv edildikdə əvvəlki qeyd silinmir, ona əks (geri qaytarma) qeydi əlavə olunur. Vendor/müqaviləyə bağlı olmayan birbaşa xərc və gəlirlər isə Xərclərin daxil edilməsi / Əlavə gəlirlər bölmələrindən əlavə olunur.",
+      "summary": {
+        "income": "Daxilolma",
+        "expense": "Xərc",
+        "net": "Xalis",
+        "count": "{count, plural, one {# əməliyyat} other {# əməliyyat}}",
+        "periodAll": "Bütün tarix",
+        "periodFromBeginning": "əvvəldən",
+        "periodUntilToday": "bu günə",
+        "periodRange": "{from} – {to}"
+      },
+      "quickRange": {
+        "currentMonth": "Bu ay",
+        "previousMonth": "Keçən ay",
+        "currentYear": "Bu il",
+        "all": "Hamısı"
+      },
+      "filters": {
+        "startDate": "Başlanğıc",
+        "endDate": "Son",
+        "search": "Axtarış",
+        "searchPlaceholder": "Kateqoriya və ya qeyd üzrə…",
+        "kindAria": "Tranzaksiya növü",
+        "category": "Kateqoriya",
+        "kind": {
+          "all": "Hamısı",
+          "income": "Gəlir",
+          "expense": "Xərc"
+        }
+      },
+      "table": {
+        "title": "Əməliyyatlar",
+        "clearCategory": "Kateqoriya filtrini təmizlə ({count})",
+        "count": "{count, plural, one {# qeyd} other {# qeyd}}",
+        "emptyTitle": "Bu aralıqda tranzaksiya yoxdur",
+        "emptyText": "Tarix aralığını genişləndirin və ya axtarışı təmizləyin.",
+        "openDocument": "Əlaqəli sənədə bax",
+        "columns": {
+          "date": "Tarix",
+          "kind": "Növ",
+          "category": "Kateqoriya",
+          "note": "Qeyd",
+          "amount": "Məbləğ (₼)",
+          "creator": "Yaradan"
+        },
+        "monthMeta": "{count, plural, one {# əməliyyat} other {# əməliyyat}} · Daxilolma {income} · Xərc {expense}",
+        "monthNet": "Xalis {amount}"
+      },
+      "direction": {
+        "Income": "Gəlir",
+        "Expense": "Xərc"
+      },
+      "method": {
+        "Cash": "Nağd",
+        "BankTransfer": "Bank köçürməsi",
+        "Card": "Kart"
+      },
+      "paymentStatus": {
+        "Pending": "Gözləyir",
+        "Completed": "Tamamlanıb"
+      },
+      "purchaseStatus": {
+        "0": "Hazırlanır",
+        "1": "Qəbul edilib",
+        "2": "Ləğv edilib"
+      },
+      "purchaseStatusUnknown": "Naməlum",
+      "modal": {
+        "titlePurchase": "Satınalma qaiməsi",
+        "titleVendorPayment": "Tədarükçü ödənişi",
+        "titleResidentPayment": "Sakin ödənişi",
+        "titleTransaction": "Tranzaksiya sənədi",
+        "transactionHeading": "Tranzaksiya məlumatı",
+        "date": "Tarix",
+        "kind": "Növ",
+        "category": "Kateqoriya",
+        "amount": "Məbləğ",
+        "description": "Açıqlama",
+        "loading": "Əlaqəli sənəd yüklənir…",
+        "purchaseHeading": "Satınalma qaiməsi {number}",
+        "preparingPdf": "PDF hazırlanır…",
+        "downloadPdf": "PDF yüklə",
+        "purchaseDetails": "Satınalma detalı",
+        "vendor": "Tədarükçü",
+        "vendorFallback": "Tədarükçü",
+        "status": "Status",
+        "total": "Yekun",
+        "note": "Qeyd",
+        "purchaseColumns": {
+          "nomenclature": "Nomenklatura",
+          "quantity": "Miqdar",
+          "unitPrice": "Vahid qiymət",
+          "amount": "Məbləğ"
+        },
+        "nomenclatureFallback": "Nomenklatura",
+        "paymentHeading": "Ödəniş məlumatı",
+        "openingReceipt": "Qəbz açılır…",
+        "viewReceipt": "Qəbzə bax",
+        "receiptNumber": "Qəbz №",
+        "payer": "Ödəyən",
+        "property": "Əlaqəli əmlak",
+        "generalPayment": "Ümumi ödəniş",
+        "paymentDate": "Tarix",
+        "paymentMethod": "Ödəniş üsulu",
+        "allocationColumns": {
+          "property": "Əmlak",
+          "period": "Dövr",
+          "charge": "Haqq",
+          "paid": "Ödənilən"
+        },
+        "monthlyFee": "Aylıq haqq"
+      }
+    },
+    "vendors": {
+      "title": "Tədarükçülər",
+      "lead": "Müqavilə bağladığımız mal və xidmət tədarükçüləri və onların qarşısında borcumuz. Müqavilə üzrə xidmət borcları avtomatik yaradılır, mal borcları isə qaimə ilə.",
+      "badge": "Təchizat",
+      "segments": {
+        "label": "Bölmə",
+        "vendors": "Tədarükçülər",
+        "debts": "Borclar"
+      },
+      "type": {
+        "LegalEntity": "Hüquqi şəxs",
+        "Individual": "Fiziki şəxs",
+        "SoleProprietor": "Fərdi sahibkar"
+      },
+      "list": {
+        "searchPlaceholder": "Axtar (ad, VÖEN, rəhbər, e-poçt…)",
+        "newVendor": "+ Yeni tədarükçü",
+        "registry": "Tədarükçü reyestri",
+        "count": "{count} qeyd",
+        "columns": {
+          "vendor": "Tədarükçü",
+          "contact": "Əlaqə",
+          "voen": "VÖEN",
+          "status": "Status"
+        },
+        "noResults": "Nəticə tapılmadı.",
+        "active": "Aktiv",
+        "suspended": "Dayandırılıb",
+        "edit": "Redaktə",
+        "suspend": "Dayandır",
+        "activate": "Aktivləşdir",
+        "delete": "Sil",
+        "confirmDelete": "{name} silinsin? Bu əməliyyat geri qaytarıla bilməz."
+      },
+      "debts": {
+        "eyebrow": "TƏDARÜKÇÜLƏR · MALİYYƏ",
+        "title": "Tədarükçü borcları",
+        "lead": "Açıq xidmət haqları, gecikmələr və tədarükçülərə edilən ödənişlər.",
+        "summaryAria": "Tədarükçü borclarının xülasəsi",
+        "openLabel": "Açıq borc",
+        "paidLabel": "Ödənilmiş",
+        "filterAria": "Tədarükçü borclarının axtarışı və filtrləri",
+        "filterTitle": "Borc siyahısı",
+        "visibleCount": "{count} haqq göstərilir",
+        "searchPlaceholder": "Tədarükçü, xidmət və ya dövr üzrə axtar",
+        "scopeAria": "Borc əhatəsi",
+        "scopeOpen": "Açıq borclar",
+        "scopeAll": "Hamısı",
+        "emptyOpenTitle": "Açıq borc yoxdur",
+        "emptyOpenText": "Bütün borclar ödənilib və ya ləğv edilib.",
+        "emptyNoneTitle": "Uyğun borc tapılmadı",
+        "emptyNoneText": "Axtarışı dəyişin və ya başqa filtri seçin.",
+        "loadingList": "Borclar yüklənir",
+        "groupAria": "{name} borcları",
+        "chargesCount": "{count, plural, one {# haqq} other {# haqq}}",
+        "totalRemaining": "Ümumi qalıq",
+        "note": "Xidmət borcları (texniki baxış, sığorta və s.) hər ayın 1-də avtomatik yaranır. Ödənişlər tranzaksiyalar jurnalında xərc kimi göstərilir.",
+        "pay": "Ödə",
+        "allocations": "Bölgü",
+        "confirmCancel": "«{description}» borcu ləğv edilsin?",
+        "vendorFallback": "Tədarükçü",
+        "allocation": {
+          "title": "Ödəniş bölgüsü",
+          "chargeInfo": "Haqq məlumatı",
+          "vendor": "Tədarükçü",
+          "serviceAndPeriod": "Xidmət və dövr",
+          "chargeAmount": "Haqqın məbləği",
+          "outstanding": "Qalıq borc",
+          "payments": "Ödənişlər",
+          "loadingPayments": "Ödəniş məlumatları yüklənir…",
+          "noPayments": "Bu borca hələ ödəniş tətbiq olunmayıb.",
+          "paymentDate": "Ödəniş tarixi",
+          "amount": "Məbləğ",
+          "source": "Mənbə",
+          "executedBy": "İcra edən",
+          "fromAdvance": "Avansdan",
+          "direct": "Birbaşa ödəniş"
+        }
+      },
+      "form": {
+        "editTitle": "Tədarükçünü redaktə et",
+        "createTitle": "Yeni tədarükçü",
+        "name": "Ad",
+        "type": "Tip",
+        "voen": "VÖEN",
+        "director": "Rəhbər / təmsilçi",
+        "phone": "Telefon",
+        "email": "E-poçt",
+        "address": "Ünvan",
+        "note": "Qeyd",
+        "save": "Saxla",
+        "create": "Yarat"
+      },
+      "detail": {
+        "title": "Tədarükçü",
+        "lead": "Tədarükçünün əlaqə məlumatları, borcları və ödəniş tarixçəsi.",
+        "notFound": "Tədarükçü tapılmadı.",
+        "back": "← Tədarükçülərə qayıt",
+        "voen": "VÖEN: {value}",
+        "executedBy": "Əməliyyatı icra etdi",
+        "pay": "Ödəniş et",
+        "active": "Aktiv",
+        "suspended": "Dayandırılıb",
+        "openDebt": "Açıq borc",
+        "overdue": "Gecikmiş",
+        "lastPayment": "Son ödəniş",
+        "debtsTitle": "Borclar",
+        "noDebts": "Hələ heç bir borc yaranmayıb.",
+        "columns": {
+          "description": "Təsvir",
+          "period": "Dövr",
+          "amount": "Məbləğ (₼)",
+          "paid": "Ödənilib (₼)",
+          "outstanding": "Qalıq (₼)",
+          "status": "Status"
+        },
+        "overdueNote": "Son tarix {date} — gecikib",
+        "payRow": "Ödə",
+        "cancel": "Ləğv et",
+        "confirmCancel": "«{description}» borcu ləğv edilsin?"
+      },
+      "payModal": {
+        "title": "Tədarükçüyə ödəniş",
+        "remaining": "qalıq borc",
+        "totalOpen": "Ümumi açıq borc",
+        "autoApply": "— ödəniş açıq borclara ən köhnədən avtomatik tətbiq olunacaq.",
+        "amountLabel": "Məbləğ (₼)",
+        "positiveAmount": "Ödəniş məbləği müsbət olmalıdır.",
+        "submit": "Ödə",
+        "submitting": "Ödənilir…"
+      }
+    }
+  }
+}

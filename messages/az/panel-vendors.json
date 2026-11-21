@@ -1,0 +1,135 @@
+{
+  "panel": {
+    "vendors": {
+      "title": "Tədarükçülər",
+      "lead": "Müqavilə bağladığımız mal və xidmət tədarükçüləri və onların qarşısında borcumuz. Müqavilə üzrə xidmət borcları avtomatik yaradılır, mal borcları isə qaimə ilə.",
+      "badge": "Təchizat",
+      "segments": {
+        "label": "Bölmə",
+        "vendors": "Tədarükçülər",
+        "debts": "Borclar"
+      },
+      "type": {
+        "LegalEntity": "Hüquqi şəxs",
+        "Individual": "Fiziki şəxs",
+        "SoleProprietor": "Fərdi sahibkar"
+      },
+      "list": {
+        "searchPlaceholder": "Axtar (ad, VÖEN, rəhbər, e-poçt…)",
+        "newVendor": "+ Yeni tədarükçü",
+        "registry": "Tədarükçü reyestri",
+        "count": "{count} qeyd",
+        "columns": {
+          "vendor": "Tədarükçü",
+          "contact": "Əlaqə",
+          "voen": "VÖEN",
+          "status": "Status"
+        },
+        "noResults": "Nəticə tapılmadı.",
+        "active": "Aktiv",
+        "suspended": "Dayandırılıb",
+        "edit": "Redaktə",
+        "suspend": "Dayandır",
+        "activate": "Aktivləşdir",
+        "delete": "Sil",
+        "confirmDelete": "{name} silinsin? Bu əməliyyat geri qaytarıla bilməz."
+      },
+      "debts": {
+        "eyebrow": "TƏDARÜKÇÜLƏR · MALİYYƏ",
+        "title": "Tədarükçü borcları",
+        "lead": "Açıq xidmət haqları, gecikmələr və tədarükçülərə edilən ödənişlər.",
+        "summaryAria": "Tədarükçü borclarının xülasəsi",
+        "openLabel": "Açıq borc",
+        "paidLabel": "Ödənilmiş",
+        "filterAria": "Tədarükçü borclarının axtarışı və filtrləri",
+        "filterTitle": "Borc siyahısı",
+        "visibleCount": "{count} haqq göstərilir",
+        "searchPlaceholder": "Tədarükçü, xidmət və ya dövr üzrə axtar",
+        "scopeAria": "Borc əhatəsi",
+        "scopeOpen": "Açıq borclar",
+        "scopeAll": "Hamısı",
+        "emptyOpenTitle": "Açıq borc yoxdur",
+        "emptyOpenText": "Bütün borclar ödənilib və ya ləğv edilib.",
+        "emptyNoneTitle": "Uyğun borc tapılmadı",
+        "emptyNoneText": "Axtarışı dəyişin və ya başqa filtri seçin.",
+        "loadingList": "Borclar yüklənir",        "groupAria": "{name} borcları",
+        "chargesCount": "{count, plural, one {# haqq} other {# haqq}}",
+        "totalRemaining": "Ümumi qalıq",
+        "note": "Xidmət borcları (texniki baxış, sığorta və s.) hər ayın 1-də avtomatik yaranır. Ödənişlər tranzaksiyalar jurnalında xərc kimi göstərilir.",
+        "pay": "Ödə",
+        "allocations": "Bölgü",
+        "confirmCancel": "«{description}» borcu ləğv edilsin?",
+        "vendorFallback": "Tədarükçü",
+        "allocation": {
+          "title": "Ödəniş bölgüsü",
+          "chargeInfo": "Haqq məlumatı",
+          "vendor": "Tədarükçü",
+          "serviceAndPeriod": "Xidmət və dövr",
+          "chargeAmount": "Haqqın məbləği",
+          "outstanding": "Qalıq borc",
+          "payments": "Ödənişlər",
+          "loadingPayments": "Ödəniş məlumatları yüklənir…",
+          "noPayments": "Bu borca hələ ödəniş tətbiq olunmayıb.",
+          "paymentDate": "Ödəniş tarixi",
+          "amount": "Məbləğ",
+          "source": "Mənbə",
+          "executedBy": "İcra edən",
+          "fromAdvance": "Avansdan",
+          "direct": "Birbaşa ödəniş"
+        }
+      },
+      "form": {
+        "editTitle": "Tədarükçünü redaktə et",
+        "createTitle": "Yeni tədarükçü",
+        "name": "Ad",
+        "type": "Tip",
+        "voen": "VÖEN",
+        "director": "Rəhbər / təmsilçi",
+        "phone": "Telefon",
+        "email": "E-poçt",
+        "address": "Ünvan",
+        "note": "Qeyd",
+        "save": "Saxla",
+        "create": "Yarat"
+      },
+      "detail": {
+        "title": "Tədarükçü",
+        "lead": "Tədarükçünün əlaqə məlumatları, borcları və ödəniş tarixçəsi.",
+        "notFound": "Tədarükçü tapılmadı.",
+        "back": "← Tədarükçülərə qayıt",
+        "voen": "VÖEN: {value}",
+        "executedBy": "Əməliyyatı icra etdi",
+        "pay": "Ödəniş et",
+        "active": "Aktiv",
+        "suspended": "Dayandırılıb",
+        "openDebt": "Açıq borc",
+        "overdue": "Gecikmiş",
+        "lastPayment": "Son ödəniş",
+        "debtsTitle": "Borclar",
+        "noDebts": "Hələ heç bir borc yaranmayıb.",
+        "columns": {
+          "description": "Təsvir",
+          "period": "Dövr",
+          "amount": "Məbləğ (₼)",
+          "paid": "Ödənilib (₼)",
+          "outstanding": "Qalıq (₼)",
+          "status": "Status"
+        },
+        "overdueNote": "Son tarix {date} — gecikib",
+        "payRow": "Ödə",
+        "cancel": "Ləğv et",
+        "confirmCancel": "«{description}» borcu ləğv edilsin?"
+      },
+      "payModal": {
+        "title": "Tədarükçüyə ödəniş",
+        "remaining": "qalıq borc",
+        "totalOpen": "Ümumi açıq borc",
+        "autoApply": "— ödəniş açıq borclara ən köhnədən avtomatik tətbiq olunacaq.",
+        "amountLabel": "Məbləğ (₼)",
+        "positiveAmount": "Ödəniş məbləği müsbət olmalıdır.",
+        "submit": "Ödə",
+        "submitting": "Ödənilir…"
+      }
+    }
+  }
+}

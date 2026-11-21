@@ -4,12 +4,17 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "predev": "npm run i18n:build",
     "build": "next build",
+    "prebuild": "npm run i18n:build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "i18n:build": "node scripts/i18n-build.mjs",
+    "i18n:check": "npm run i18n:build && node scripts/i18n-check.mjs"
   },
   "dependencies": {
     "next": "^16.4.5",
+    "next-intl": "^4.15.3",
     "react": "19.2.8",
     "react-dom": "19.2.8"
   },

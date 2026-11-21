@@ -1,20 +1,49 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
+
+type Lang = "az" | "ru";
+
+const COPY: Record<Lang, { title: string; text: string; retry: string; home: string; digest: string }> = {
+  az: {
+    title: "Sistemdə kritik xəta baş verdi",
+    text: "Səhifə yüklənə bilmədi. Yenidən cəhd edin; davam edərsə, bir qədər sonra qayıdın və ya idarəyə xəbər verin.",
+    retry: "Yenidən cəhd et",
+    home: "Ana səhifə",
+    digest: "Xəta kodu",
+  },
+  ru: {
+    title: "В системе произошла критическая ошибка",
+    text: "Страница не загрузилась. Попробуйте снова; если ошибка повторяется, вернитесь позже или сообщите администратору.",
+    retry: "Повторить",
+    home: "Главная",
+    digest: "Код ошибки",
+  },
+};
 
 /**
  * Kök layout-un özündə baş verən xəta (500). Bu fayl layout-u əvəz edir: öz <html>/<body>-si və
  * stilləri olmalıdır, qlobal CSS və mövzu (tund rejim) bura çatmır — rəng sistem mövzusuna görə seçilir.
+ *
+ * Dil provider-i də mövcud deyil (layout işləmədi) — dil birbaşa URL-dən, mount-dan sonra götürülür.
  */
 export default function GlobalError({ error, retry }: { error: Error & { digest?: string }; retry: () => void }) {
+  const [lang, setLang] = useState<Lang>("az");
+
   useEffect(() => {
     console.error(error);
+    // Dil yalnız mount-dan sonra oxuna bilər: layout/provider işləmədiyi üçün
+    // `useLocale()` yoxdur, URL isə SSR-də əlçatan deyil.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    if (window.location.pathname.split("/")[1] === "ru") setLang("ru");
   }, [error]);
 
+  const t = COPY[lang];
+
   return (
-    <html lang="az">
+    <html lang={lang}>
       <head>
-        <title>Gözlənilməz xəta</title>
+        <title>{t.title}</title>
         <style>{`
           :root{color-scheme:light dark;--bg:#f7f8f4;--ink:#162522;--muted:#6b7771;--green:#345c4a;--card:#fff;--line:#d6ddd0}
           @media (prefers-color-scheme:dark){:root{--bg:#0e1713;--ink:#e8efe9;--muted:#9fb0a6;--green:#2f6b4d;--card:#1d2d27;--line:#3a5045}}
@@ -32,17 +61,20 @@ export default function GlobalError({ error, retry }: { error: Error & { digest?
       <body>
         <main>
           <div className="code">500</div>
-          <h1>Sistemdə kritik xəta baş verdi</h1>
-          <p>Səhifə yüklənə bilmədi. Yenidən cəhd edin; davam edərsə, bir qədər sonra qayıdın və ya idarəyə xəbər verin.</p>
+          <h1>{t.title}</h1>
+          <p>{t.text}</p>
           <div className="actions">
             <button type="button" className="primary" onClick={() => retry()}>
-              Yenidən cəhd et
+              {t.retry}
             </button>
             {/* Tam yükləmə: layout xətası halında client naviqasiyası etibarlı deyil */}
-            {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
-            <a href="/">Ana səhifə</a>
+            <a href={`/${lang}`}>{t.home}</a>
           </div>
-          {error.digest && <small>Xəta kodu: {error.digest}</small>}
+          {error.digest && (
+            <small>
+              {t.digest}: {error.digest}
+            </small>
+          )}
         </main>
       </body>
     </html>
