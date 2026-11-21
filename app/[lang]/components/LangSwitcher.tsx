@@ -72,11 +72,12 @@ export function LangSwitcher({ className }: { className?: string }) {
   const rootRef = useRef<HTMLDivElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
 
-  // Ekran oxuyucusu "AZ" əvəzinə dilin tam adını eşitsin.
+  // Dil adları heç vaxt tərcümə olunmur — hər dil öz adı ilə göstərilir
+  // (məs. KK seçildikdə də “Azərbaycanca” / “Русский” kimi qalır).
   const names: Record<string, string> = {
-    az: t("azName"),
-    ru: t("ruName"),
-    kk: t("kkName"),
+    az: "Azərbaycanca",
+    ru: "Русский",
+    kk: "Қазақша",
   };
 
   const closeMenu = () => setOpen(false);

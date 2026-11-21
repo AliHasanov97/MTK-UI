@@ -23,10 +23,7 @@
     "label": "Dil",
     "az": "AZ",
     "ru": "RU",
-    "kk": "KK",
-    "azName": "Azərbaycanca",
-    "ruName": "Русский",
-    "kkName": "Qazaxca"
+    "kk": "KK"
   },
   "nav": {
     "mainMenu": "Əsas menyu",

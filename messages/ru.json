@@ -23,10 +23,7 @@
     "label": "Язык",
     "az": "AZ",
     "ru": "RU",
-    "kk": "KK",
-    "azName": "Azərbaycanca",
-    "ruName": "Русский",
-    "kkName": "Казахский"
+    "kk": "KK"
   },
   "nav": {
     "mainMenu": "Главное меню",
